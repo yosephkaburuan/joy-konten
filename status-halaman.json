@@ -16,7 +16,12 @@
   "edu-lot-fraksi-harga-ara-arb-01": "2026-11-28",
   "edu-manajemen-risiko-saham-pemula-01": "2026-11-28",
   "edu-pajak-dan-biaya-transaksi-saham-01": "2026-11-28",
-  "edu-right-issue-stock-split-buyback-01": "2026-11-28"
+  "edu-right-issue-stock-split-buyback-01": "2026-11-28",
+  "edu-saham-konglomerat-indonesia-01": "2026-11-29",
+  "edu-apa-itu-ihsg-lq45-idx30-02": "2026-11-29",
+  "edu-apa-itu-saham-02": "2026-11-29",
+  "edu-apa-itu-saham-hsc-02": "2026-11-29",
+  "edu-arti-per-pbv-roe-der-02": "2026-11-29"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -55,7 +60,17 @@
   "lonjakan-2026-11-27": "jelasberita",
   "f-mc-IDXNONCYC-30oktober2026": "monas",
   "asing-beli-2026-11-27": "monas",
-  "f-mc-IDXBASIC-30oktober2026": "monas"
+  "f-mc-IDXBASIC-30oktober2026": "monas",
+  "asing-jual-2026-11-27": "jelasberita",
+  "f-roe-IDXBASIC-30oktober2026": "jelasberita",
+  "turun-2026-11-27": "jelasberita",
+  "f-laba-IDXBASIC-30oktober2026": "jelasberita",
+  "konglo-2026-11-27": "jelasberita",
+  "f-per-IDXBASIC-30oktober2026": "jelasberita",
+  "naik-2026-11-27": "monas",
+  "naik-IDXENERGY-2026-11-27": "monas",
+  "aktif-2026-11-27": "monas",
+  "f-laba-IDXENERGY-30oktober2026": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
