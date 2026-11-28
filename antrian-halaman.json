@@ -1161,12 +1161,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-INCO-2026-11-27",
   "jadwal": "2026-11-28T12:12:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat INCO · Sabtu, 28 November 2026\n\nINCO · Vale Indonesia Tbk.\n\nBisnis solid, harga bergerak datar, tetapi asing jual bersih.\nSejak penutupan 26 Nov: asing berbalik beli bersih · volume mereda · harga naik 2,9%.\n\nYang baru berubah:\n• Harga naik 7,7% dalam 5 sesi (s.d. 27 Nov 2026)\n• Laba bersih naik 195% (12 bulan hingga Q2 2026 dibanding 2025)\n• Dalam daftar pemegang >1% (reksa dana, dana pensiun, asuransi): 1 institusi mengurangi jumlah saham (terbesar: Employees Provident Fund Board, −5,2% lembar) (akhir Okt 2026 dibanding akhir Sep 2026)\n\nBukti dan risiko:\n✅ Laba bersih naik 194,9% (Rp1,3 T → Rp3,7 T), marjin bersih naik dari 7,7% ke 19,2%.\n✅ PBV 0,00× di bawah median historisnya 1,34×.\n✅ DER 0,00× dan tidak ada tahun rugi dalam 8 periode.\n⚠️ Asing jual bersih Rp144 M dalam 20 sesi (14,4% dari nilai transaksi).\n⚠️ PER 9,67× di atas median subsektor 4,61× (9 emiten).\n\nHarga 7,2% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp3.770 (10 Nov) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp3.418 per 27 Nov.\n\nData: harga 27 Nov 2026 · laporan 12 bulan hingga Q2 2026 · kepemilikan >1% akhir Okt 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #INCO #AnalisaSaham",
   "komentar": "Ringkasan lengkap INCO (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=INCO&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_INCO_2026-11-27#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-11-28/monas-06.jpg",
   "dibuat": "2026-11-27T22:31:31.184Z",
-  "alt": "Ringkasan Cepat INCO. Bisnis solid, harga bergerak datar, tetapi asing jual bersih."
+  "alt": "Ringkasan Cepat INCO. Bisnis solid, harga bergerak datar, tetapi asing jual bersih.",
+  "fbId": "739273872776036_1495551942678979",
+  "tayangAt": "2026-11-28T12:41:07.591Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-11-28_monas_07",
