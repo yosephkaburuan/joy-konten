@@ -21,7 +21,12 @@
   "edu-apa-itu-ihsg-lq45-idx30-02": "2026-11-29",
   "edu-apa-itu-saham-02": "2026-11-29",
   "edu-apa-itu-saham-hsc-02": "2026-11-29",
-  "edu-arti-per-pbv-roe-der-02": "2026-11-29"
+  "edu-arti-per-pbv-roe-der-02": "2026-11-29",
+  "edu-cara-melihat-pemegang-saham-02": "2026-11-30",
+  "edu-cara-membaca-arus-dana-asing-02": "2026-11-30",
+  "edu-cara-membaca-moving-average-02": "2026-11-30",
+  "edu-cara-membaca-pemegang-saham-di-atas-1-persen-02": "2026-11-30",
+  "edu-cara-membaca-skor-joy-02": "2026-11-30"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -70,7 +75,17 @@
   "naik-2026-11-27": "monas",
   "naik-IDXENERGY-2026-11-27": "monas",
   "aktif-2026-11-27": "monas",
-  "f-laba-IDXENERGY-30oktober2026": "monas"
+  "f-laba-IDXENERGY-30oktober2026": "monas",
+  "beruntun-2026-11-27": "jelasberita",
+  "aktif-IDXBASIC-2026-11-27": "jelasberita",
+  "naik-IDXNONCYC-2026-11-27": "jelasberita",
+  "f-per-IDXNONCYC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "f-per-IDXBASIC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "f-roe-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "f-mc-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "f-roe-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "f-laba-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "aktif-IDXNONCYC-2026-11-27": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -89,6 +104,11 @@
   "CSMI": "2026-11-28",
   "DSSA": "2026-11-28",
   "AKRA": "2026-11-28",
-  "INCO": "2026-11-28"
+  "INCO": "2026-11-28",
+  "AMMN": "2026-11-30",
+  "GULA": "2026-11-30",
+  "INKP": "2026-11-30",
+  "BREN": "2026-11-30",
+  "ANTM": "2026-11-30"
  }
 }
