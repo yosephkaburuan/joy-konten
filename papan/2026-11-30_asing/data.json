@@ -1,0 +1,78 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-11-30",
+ "asof": "Data per 30 Nov 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp1,3 T"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BRMS",
+   "v": "−Rp553 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "PWON",
+   "v": "9 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "SMRA",
+   "v": "21 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "30 Nov +Rp66 M · 20 hari +Rp2,9 T",
+   "+Rp1,3 T",
+   "5 hari",
+   "6 hari beruntun",
+   "Harga +4,8%"
+  ],
+  [
+   "BM",
+   "BMRI Bank Mandiri (Persero)",
+   "30 Nov +Rp376 M · 20 hari +Rp283 M",
+   "+Rp727 M",
+   "5 hari",
+   "Harga +6,4%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "30 Nov +Rp100 M · 20 hari +Rp1,1 T",
+   "+Rp214 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga +6,5%"
+  ],
+  [
+   "AM",
+   "AMRT Sumber Alfaria Trijaya",
+   "30 Nov +Rp49 M · 20 hari +Rp83 M",
+   "+Rp137 M",
+   "5 hari",
+   "6 hari beruntun",
+   "Harga −1,4%"
+  ],
+  [
+   "BB",
+   "BBNI Bank Negara Indonesia (Persero)",
+   "30 Nov +Rp97 M · 20 hari +Rp32 M",
+   "+Rp110 M",
+   "5 hari",
+   "Harga +3,7%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (24 Nov – 30 Nov 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}

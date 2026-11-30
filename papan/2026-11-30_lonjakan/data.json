@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-11-30",
+ "asof": "Data per 30 Nov 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "CTRA",
+   "v": "17,4×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp2,4 T"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "ENRG",
+   "v": "+22,2%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "MMIX",
+   "v": "−7,0%"
+  }
+ ],
+ "rows": [
+  [
+   "CT",
+   "CTRA Ciputra Development",
+   "Transaksi Rp154 M · rata-rata 19 hari Rp8,8 M",
+   "17,4×",
+   "dari rata-rata",
+   "Harga −3,4%"
+  ],
+  [
+   "MT",
+   "MTEL Dayamitra Telekomunikasi",
+   "Transaksi Rp103 M · rata-rata 19 hari Rp6,8 M",
+   "15,0×",
+   "dari rata-rata",
+   "Harga −3,1%"
+  ],
+  [
+   "JS",
+   "JSMR Jasa Marga (Persero)",
+   "Transaksi Rp151 M · rata-rata 19 hari Rp12 M",
+   "12,4×",
+   "dari rata-rata",
+   "Harga −3,5%"
+  ],
+  [
+   "PA",
+   "PART Cipta Perdana Lancar",
+   "Transaksi Rp23 M · rata-rata 19 hari Rp2,4 M",
+   "9,5×",
+   "dari rata-rata",
+   "Harga +22,2%"
+  ],
+  [
+   "BR",
+   "BRMS Bumi Resources Minerals",
+   "Transaksi Rp1,9 T · rata-rata 19 hari Rp213 M",
+   "8,8×",
+   "dari rata-rata",
+   "Harga datar −1,2%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 30 Nov 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

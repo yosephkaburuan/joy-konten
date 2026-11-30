@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-11-30",
+ "asof": "Sesi Selasa, 1 Desember 2026 · data penutupan 30 Nov 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Selasa, 1 Desember 2026 · data penutupan 30 Nov 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "PWON",
+   "▲ 3,3%",
+   "Beli 332–338"
+  ],
+  [
+   "BUY",
+   "EXCL",
+   "▲ 4,8%",
+   "Beli 1.810–1.855"
+  ],
+  [
+   "BUY",
+   "MDKA",
+   "▲ 5,8%",
+   "Beli 1.995–2.050"
+  ],
+  [
+   "BUY",
+   "ENRG",
+   "▲ 8,6%",
+   "Beli 685–715"
+  ],
+  [
+   "BUY",
+   "PTRO",
+   "▲ 8,9%",
+   "Beli 2.460–2.570"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}
