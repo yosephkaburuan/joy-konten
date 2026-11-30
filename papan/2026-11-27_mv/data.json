@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-11-27",
+ "asof": "Data per 27 Nov 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "DSSA",
+   "PT DIAN SWASTATIKA SENTOSA TBK",
+   "Mengurangi 3,85 miliar lbr · ≈ Rp2,4 T",
+   "▼ Kurang",
+   "24 Nov"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 402,9 jt lbr · ≈ Rp276 M",
+   "▼ Kurang",
+   "23 Nov"
+  ],
+  [
+   "ENRG",
+   "PT TRIMEGAH SEKURITAS INDONESIA TBK",
+   "Mengurangi 502,4 jt lbr · ≈ Rp266 M",
+   "▼ Kurang",
+   "25 Nov"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+8 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
