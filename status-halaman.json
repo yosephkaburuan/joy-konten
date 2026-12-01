@@ -31,7 +31,12 @@
   "edu-cum-date-ex-date-dividen-02": "2026-12-01",
   "edu-free-float-saham-02": "2026-12-01",
   "edu-laporan-kepemilikan-saham-5-persen-02": "2026-12-01",
-  "edu-lot-fraksi-harga-ara-arb-02": "2026-12-01"
+  "edu-lot-fraksi-harga-ara-arb-02": "2026-12-01",
+  "edu-manajemen-risiko-saham-pemula-02": "2026-12-02",
+  "edu-pajak-dan-biaya-transaksi-saham-02": "2026-12-02",
+  "edu-right-issue-stock-split-buyback-02": "2026-12-02",
+  "edu-saham-konglomerat-indonesia-02": "2026-12-02",
+  "edu-apa-itu-ihsg-lq45-idx30-03": "2026-12-02"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -100,7 +105,17 @@
   "lonjakan-2026-11-30": "monas",
   "aktif-IDXCYCLIC-2026-11-30": "monas",
   "konglo-2026-11-30": "monas",
-  "aktif-IDXINFRA-2026-11-30": "monas"
+  "aktif-IDXINFRA-2026-11-30": "monas",
+  "gambaran-2026-12-01": "jelasberita",
+  "naik-IDXFINANCE-2026-12-01": "jelasberita",
+  "beruntun-2026-12-01": "jelasberita",
+  "aktif-IDXCYCLIC-2026-12-01": "jelasberita",
+  "asing-beli-2026-12-01": "jelasberita",
+  "aktif-IDXINFRA-2026-12-01": "jelasberita",
+  "lonjakan-2026-12-01": "monas",
+  "aktif-IDXNONCYC-2026-12-01": "monas",
+  "konglo-2026-12-01": "monas",
+  "f-per-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -129,6 +144,11 @@
   "TINS": "2026-12-01",
   "AVIA": "2026-12-01",
   "BRIS": "2026-12-01",
-  "TMPO": "2026-12-01"
+  "TMPO": "2026-12-01",
+  "INDY": "2026-12-02",
+  "BBRI": "2026-12-02",
+  "INET": "2026-12-02",
+  "VKTR": "2026-12-02",
+  "FUTR": "2026-12-02"
  }
 }
