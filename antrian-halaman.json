@@ -2096,12 +2096,15 @@
   "jenis": "ringkasan",
   "sumberId": "konglo-2026-11-30",
   "jadwal": "2026-12-01T12:32:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏢 Konglo Terkuat dan Terlemah · Senin, 30 November 2026\n\nPerubahan harga rata-rata saham anggota tiap grup konglomerasi pada penutupan Senin, 30 November 2026: tiga grup tertinggi dan tiga terendah dari 17 grup yang punya minimal 3 saham.\n▲ Grup Barito · +6,07% (6 saham, terbaik BREN +18,43%)\n▲ Saratoga · +3,39% (4 saham, terbaik MDKA +10,22%)\n▲ Grup Bakrie · +2,69% (13 saham, terbaik ENRG +22,22%)\n▼ Grup Djarum · −0,57% (5 saham, terbaik TOWR +2,67%)\n▼ Sinar Mas · −0,71% (12 saham, terbaik DSSA +5,31%)\n▼ Grup Triputra · −1,90% (3 saham, terbaik ASSA +1,23%)\n\nArtinya: angka grup = rata-rata sederhana perubahan harga saham anggotanya (bobot sama), bukan indeks resmi. Pengelompokan berdasarkan afiliasi yang diberitakan, bukan pernyataan hukum tentang pengendalian.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#Konglomerasi #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) dan daftar grup konglomerasi JOY, diolah JOY. Data per 30 Nov 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Senin, 30 November 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-11-30?utm_source=facebook&utm_medium=social&utm_campaign=harian-konglo&utm_content=monas_konglo_2026-11-30\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-01/monas-07.jpg",
   "dibuat": "2026-11-30T22:31:40.131Z",
-  "alt": "Konglo Terkuat dan Terlemah. Penutupan Senin, 30 November 2026. Grup Barito 6 saham · terbaik BREN +18,43% +6,07%; Saratoga 4 saham · terbaik MDKA +10,22% +3,39%; Grup Bakrie 13 saham · terbaik ENRG +22,22% +2,69%; Grup Djarum 5 saham · terbaik TOWR +2,67% −0,57%; Sinar Mas 12 saham · terbaik DSSA +5,31% −0,71%; Grup Triputra 3 saham · terbaik ASSA +1,23% −1,90%"
+  "alt": "Konglo Terkuat dan Terlemah. Penutupan Senin, 30 November 2026. Grup Barito 6 saham · terbaik BREN +18,43% +6,07%; Saratoga 4 saham · terbaik MDKA +10,22% +3,39%; Grup Bakrie 13 saham · terbaik ENRG +22,22% +2,69%; Grup Djarum 5 saham · terbaik TOWR +2,67% −0,57%; Sinar Mas 12 saham · terbaik DSSA +5,31% −0,71%; Grup Triputra 3 saham · terbaik ASSA +1,23% −1,90%",
+  "fbId": "739273872776036_1498706569030183",
+  "tayangAt": "2026-12-01T12:41:05.234Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-01_monas_08",
