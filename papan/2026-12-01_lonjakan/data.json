@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-01",
+ "asof": "Data per 1 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "FUTR",
+   "v": "16,3×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp864 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "FUTR",
+   "v": "+31,4%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "ASGR",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "FU",
+   "FUTR Futura Energi Global",
+   "Transaksi Rp49 M · rata-rata 19 hari Rp3,0 M",
+   "16,3×",
+   "dari rata-rata",
+   "Harga +31,4%"
+  ],
+  [
+   "CT",
+   "CTRA Ciputra Development",
+   "Transaksi Rp59 M · rata-rata 19 hari Rp16 M",
+   "3,7×",
+   "dari rata-rata",
+   "Harga +1,7%"
+  ],
+  [
+   "RA",
+   "RAJA Rukun Raharja",
+   "Transaksi Rp295 M · rata-rata 19 hari Rp81 M",
+   "3,7×",
+   "dari rata-rata",
+   "Harga +17,0%"
+  ],
+  [
+   "MT",
+   "MTEL Dayamitra Telekomunikasi",
+   "Transaksi Rp37 M · rata-rata 19 hari Rp12 M",
+   "3,1×",
+   "dari rata-rata",
+   "Harga +6,3%"
+  ],
+  [
+   "AD",
+   "ADRO Alamtri Resources Indonesia",
+   "Transaksi Rp217 M · rata-rata 19 hari Rp72 M",
+   "3,0×",
+   "dari rata-rata",
+   "Harga +5,3%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 1 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

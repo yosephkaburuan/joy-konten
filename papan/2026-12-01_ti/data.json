@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-01",
+ "asof": "Sesi Rabu, 2 Desember 2026 · data penutupan 1 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Rabu, 2 Desember 2026 · data penutupan 1 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "UNTR",
+   "▲ 2,5%",
+   "Beli 24.400–24.700"
+  ],
+  [
+   "BUY",
+   "ADRO",
+   "▲ 2,7%",
+   "Beli 2.560–2.600"
+  ],
+  [
+   "BUY",
+   "INCO",
+   "▲ 4,9%",
+   "Beli 3.800–3.900"
+  ],
+  [
+   "BUY",
+   "BULL",
+   "▲ 6,9%",
+   "Beli 258–266"
+  ],
+  [
+   "BUY",
+   "MBMA",
+   "▲ 6,9%",
+   "Beli 382–396"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}
