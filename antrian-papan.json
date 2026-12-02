@@ -824,7 +824,10 @@
   "files": [
    "slide1_daftar.png"
   ],
-  "status": "baru",
-  "dibuat": "2026-12-02T12:06:56.665Z"
+  "status": "tayang",
+  "dibuat": "2026-12-02T12:06:56.665Z",
+  "tayangAt": "2026-12-02T13:06:55.748Z",
+  "fbId": "183161251789465_1840896118039756",
+  "komentar": true
  }
 ]
