@@ -36,7 +36,12 @@
   "edu-pajak-dan-biaya-transaksi-saham-02": "2026-12-02",
   "edu-right-issue-stock-split-buyback-02": "2026-12-02",
   "edu-saham-konglomerat-indonesia-02": "2026-12-02",
-  "edu-apa-itu-ihsg-lq45-idx30-03": "2026-12-02"
+  "edu-apa-itu-ihsg-lq45-idx30-03": "2026-12-02",
+  "edu-apa-itu-saham-03": "2026-12-03",
+  "edu-apa-itu-saham-hsc-03": "2026-12-03",
+  "edu-arti-per-pbv-roe-der-03": "2026-12-03",
+  "edu-cara-melihat-pemegang-saham-03": "2026-12-03",
+  "edu-cara-membaca-arus-dana-asing-03": "2026-12-03"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -115,7 +120,17 @@
   "lonjakan-2026-12-01": "monas",
   "aktif-IDXNONCYC-2026-12-01": "monas",
   "konglo-2026-12-01": "monas",
-  "f-per-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
+  "f-per-all-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "gambaran-2026-12-02": "jelasberita",
+  "naik-IDXFINANCE-2026-12-02": "jelasberita",
+  "beruntun-2026-12-02": "jelasberita",
+  "pemegang-kurang-2026-12-02": "jelasberita",
+  "asing-beli-2026-12-02": "jelasberita",
+  "aktif-IDXCYCLIC-2026-12-02": "jelasberita",
+  "lonjakan-2026-12-02": "monas",
+  "aktif-IDXINFRA-2026-12-02": "monas",
+  "konglo-2026-12-02": "monas",
+  "aktif-IDXNONCYC-2026-12-02": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -149,6 +164,11 @@
   "BBRI": "2026-12-02",
   "INET": "2026-12-02",
   "VKTR": "2026-12-02",
-  "FUTR": "2026-12-02"
+  "FUTR": "2026-12-02",
+  "MANG": "2026-12-03",
+  "ASLI": "2026-12-03",
+  "PGAS": "2026-12-03",
+  "MDKA": "2026-12-03",
+  "BIPI": "2026-12-03"
  }
 }
