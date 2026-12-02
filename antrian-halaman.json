@@ -2221,12 +2221,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-BBRI-2026-12-01",
   "jadwal": "2026-12-02T06:52:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat BBRI · Rabu, 2 Desember 2026\n\nBBRI · Bank Rakyat Indonesia (Persero) Tbk.\n\nBisnis solid dan harga naik.\nSejak penutupan 30 Nov: asing berbalik beli bersih · volume membaik · harga naik 1,6%.\n\nYang baru berubah:\n• Pengendali Danantara Asset Management menambah porsi 0,4 poin persentase (akhir Okt 2026 dibanding akhir Sep 2026)\n• Dalam daftar pemegang >1% (reksa dana, dana pensiun, asuransi): 1 institusi mengurangi jumlah saham (terbesar: Employees Provident Fund Board, −9,5% lembar) (akhir Okt 2026 dibanding akhir Sep 2026)\n• Laba bersih naik 12% (12 bulan hingga Q3 2026 dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 12,2% (Rp56,7 T → Rp63,6 T).\n✅ Harga naik 17,3% dalam 20 sesi dan di atas MA20 (Rp2.991).\n✅ PBV 1,37× di bawah median historisnya 2,48×.\n⚠️ RSI 74: sudah jenuh beli, rawan koreksi.\n⚠️ Volume 5 sesi terakhir 0,8× rata-rata 20 sesi sebelumnya; belum ada lonjakan yang menguatkan kenaikan harga (butuh ≥ 1,2×).\n\nHarga 2,5% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp3.200 (17 Nov) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp2.991 per 1 Des.\n\nData: harga 1 Des 2026 · laporan 12 bulan hingga Q3 2026 · kepemilikan >1% akhir Okt 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #BBRI #AnalisaSaham",
   "komentar": "Ringkasan lengkap BBRI (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=BBRI&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_BBRI_2026-12-01#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-02/jelasberita-06.jpg",
   "dibuat": "2026-12-01T22:31:30.364Z",
-  "alt": "Ringkasan Cepat BBRI. Bisnis solid dan harga naik."
+  "alt": "Ringkasan Cepat BBRI. Bisnis solid dan harga naik.",
+  "fbId": "705420199566762_1463014465989652",
+  "tayangAt": "2026-12-02T07:11:06.789Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-02_jelasberita_07",
