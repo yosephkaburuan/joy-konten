@@ -2436,12 +2436,15 @@
   "jenis": "ringkasan",
   "sumberId": "konglo-2026-12-01",
   "jadwal": "2026-12-02T12:32:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏢 Konglo Terkuat dan Terlemah · Selasa, 1 Desember 2026\n\nPerubahan harga rata-rata saham anggota tiap grup konglomerasi pada penutupan Selasa, 1 Desember 2026: tiga grup tertinggi dan tiga terendah dari 17 grup yang punya minimal 3 saham.\n▲ Grup Adaro · +4,15% (3 saham, terbaik ADRO +5,26%)\n▲ Grup Emtek · +3,28% (4 saham, terbaik EMTK +7,46%)\n▲ Saratoga · +3,06% (4 saham, terbaik MBMA +8,20%)\n▼ Grup Mayapada · +0,27% (4 saham, terbaik MAYA +0,63%)\n▼ Grup Salim · −0,17% (12 saham, terbaik AMMN +2,82%)\n▼ Grup Astra · −0,21% (5 saham, terbaik UNTR +4,55%)\n\nArtinya: angka grup = rata-rata sederhana perubahan harga saham anggotanya (bobot sama), bukan indeks resmi. Pengelompokan berdasarkan afiliasi yang diberitakan, bukan pernyataan hukum tentang pengendalian.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#Konglomerasi #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) dan daftar grup konglomerasi JOY, diolah JOY. Data per 1 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Selasa, 1 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-01?utm_source=facebook&utm_medium=social&utm_campaign=harian-konglo&utm_content=monas_konglo_2026-12-01\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-02/monas-07.jpg",
   "dibuat": "2026-12-01T22:31:30.364Z",
-  "alt": "Konglo Terkuat dan Terlemah. Penutupan Selasa, 1 Desember 2026. Grup Adaro 3 saham · terbaik ADRO +5,26% +4,15%; Grup Emtek 4 saham · terbaik EMTK +7,46% +3,28%; Saratoga 4 saham · terbaik MBMA +8,20% +3,06%; Grup Mayapada 4 saham · terbaik MAYA +0,63% +0,27%; Grup Salim 12 saham · terbaik AMMN +2,82% −0,17%; Grup Astra 5 saham · terbaik UNTR +4,55% −0,21%"
+  "alt": "Konglo Terkuat dan Terlemah. Penutupan Selasa, 1 Desember 2026. Grup Adaro 3 saham · terbaik ADRO +5,26% +4,15%; Grup Emtek 4 saham · terbaik EMTK +7,46% +3,28%; Saratoga 4 saham · terbaik MBMA +8,20% +3,06%; Grup Mayapada 4 saham · terbaik MAYA +0,63% +0,27%; Grup Salim 12 saham · terbaik AMMN +2,82% −0,17%; Grup Astra 5 saham · terbaik UNTR +4,55% −0,21%",
+  "fbId": "739273872776036_1499755082258665",
+  "tayangAt": "2026-12-02T12:41:03.277Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-02_monas_08",
