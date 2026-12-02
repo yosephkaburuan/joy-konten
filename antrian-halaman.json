@@ -2272,12 +2272,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-INET-2026-12-01",
   "jadwal": "2026-12-02T10:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat INET · Rabu, 2 Desember 2026\n\nINET · Sinergi Inti Andalan Prima Tbk.\n\nHarga naik, tetapi belum didukung volume.\nSejak penutupan 30 Nov: harga naik 1,6%.\n\nBukti dan risiko:\n✅ Harga naik 14,8% dalam 20 sesi dan di atas MA20 (Rp177).\n✅ PBV 1,08× di bawah median historisnya 8,66×.\n⚠️ Volume 5 sesi terakhir hanya 0,6× rata-rata 20 sesi sebelumnya.\n⚠️ Data pendapatan tidak sebanding antar periode; kesimpulan bisnis belum bisa diberikan.\n\nHarga 8,8% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp204 (16 Nov) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp177 per 1 Des.\n\nData: harga 1 Des 2026 · laporan 12 bulan hingga Q3 2026 · kepemilikan >1% akhir Okt 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #INET #AnalisaSaham",
   "komentar": "Ringkasan lengkap INET (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=INET&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_INET_2026-12-01#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-02/jelasberita-09.jpg",
   "dibuat": "2026-12-01T22:31:30.364Z",
-  "alt": "Ringkasan Cepat INET. Harga naik, tetapi belum didukung volume."
+  "alt": "Ringkasan Cepat INET. Harga naik, tetapi belum didukung volume.",
+  "fbId": "705420199566762_1463157402642025",
+  "tayangAt": "2026-12-02T10:41:11.576Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-02_jelasberita_10",
@@ -2413,12 +2416,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-FUTR-2026-12-01",
   "jadwal": "2026-12-02T10:34:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat FUTR · Rabu, 2 Desember 2026\n\nFUTR · Futura Energi Global Tbk.\n\nHarga menembus rentang 20 sesi, didukung volume, tetapi bisnis berbalik rugi.\nSejak penutupan 30 Nov: harga menembus rentang 20 sesi · asing berbalik jual bersih · volume meningkat.\n\nYang baru berubah:\n• Harga baru melewati rentang 20 sesi sebelumnya (batas Rp134) (tutup 1 Des 2026)\n• Volume 5 sesi terakhir 3,4× rata-rata 20 sesi sebelumnya (25 Nov–1 Des 2026)\n• Laba berbalik menjadi rugi: −Rp10 M dibanding laba Rp8,6 M (12 bulan hingga Q3 2026 dibanding 2025)\n\nBukti dan risiko:\n✅ PBV 4,24× di bawah median historisnya 5,05×.\n⚠️ Berbalik rugi: −Rp10 M dari laba Rp8,6 M.\n⚠️ Harga sudah naik 37,2% dalam 20 sesi; sebagian kenaikan sudah terjadi.\n\nBatas penembusan masih bertahan · harga 15,7% di atas batas.\nPantau: apakah harga bertahan di atas batas penembusan Rp134 (puncak 13 Nov, ditembus 1 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga kembali menutup di bawah Rp134.\n\nData: harga 1 Des 2026 · laporan 12 bulan hingga Q3 2026 · kepemilikan >1% akhir Okt 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #FUTR #AnalisaSaham",
   "komentar": "Ringkasan lengkap FUTR (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=FUTR&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_FUTR_2026-12-01#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-02/monas-06.jpg",
   "dibuat": "2026-12-01T22:31:30.364Z",
-  "alt": "Ringkasan Cepat FUTR. Harga menembus rentang 20 sesi, didukung volume, tetapi bisnis berbalik rugi."
+  "alt": "Ringkasan Cepat FUTR. Harga menembus rentang 20 sesi, didukung volume, tetapi bisnis berbalik rugi.",
+  "fbId": "739273872776036_1499657275601779",
+  "tayangAt": "2026-12-02T10:41:11.576Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-02_monas_07",
