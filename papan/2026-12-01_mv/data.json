@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-01",
+ "asof": "Data per 1 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "ENRG",
+   "PT TRIMEGAH SEKURITAS INDONESIA TBK",
+   "Mengurangi 502,4 jt lbr · ≈ Rp266 M",
+   "▼ Kurang",
+   "25 Nov"
+  ],
+  [
+   "DGIK",
+   "PT GLOBAL DINAMIKA KENCANA",
+   "Mengurangi 1,38 miliar lbr · ≈ Rp233 M",
+   "▼ Kurang",
+   "27 Nov"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Menambah 315,9 jt lbr · ≈ Rp221 M",
+   "▲ Tambah",
+   "27 Nov"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+5 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
