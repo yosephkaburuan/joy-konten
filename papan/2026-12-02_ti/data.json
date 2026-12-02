@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-02",
+ "asof": "Sesi Kamis, 3 Desember 2026 · data penutupan 2 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Kamis, 3 Desember 2026 · data penutupan 2 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "INDF",
+   "▲ 2,7%",
+   "Beli 7.275–7.375"
+  ],
+  [
+   "BUY",
+   "PTBA",
+   "▲ 2,9%",
+   "Beli 3.110–3.150"
+  ],
+  [
+   "BUY",
+   "BBCA",
+   "▲ 3,3%",
+   "Beli 6.075–6.175"
+  ],
+  [
+   "BUY",
+   "AYAM",
+   "▲ 3,6%",
+   "Beli 555–565"
+  ],
+  [
+   "BUY",
+   "MEDC",
+   "▲ 4,1%",
+   "Beli 1.270–1.295"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

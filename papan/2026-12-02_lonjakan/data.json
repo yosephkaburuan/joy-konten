@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-02",
+ "asof": "Data per 2 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "MANG",
+   "v": "7,2×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp1,2 T"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "KOTA",
+   "v": "+10,3%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "BRMS",
+   "v": "−6,5%"
+  }
+ ],
+ "rows": [
+  [
+   "MA",
+   "MANG Manggung Polahraya",
+   "Transaksi Rp16 M · rata-rata 19 hari Rp2,2 M",
+   "7,2×",
+   "dari rata-rata",
+   "Harga −2,3%"
+  ],
+  [
+   "FU",
+   "FUTR Futura Energi Global",
+   "Transaksi Rp28 M · rata-rata 19 hari Rp5,5 M",
+   "5,1×",
+   "dari rata-rata",
+   "Harga datar 0,0%"
+  ],
+  [
+   "SS",
+   "SSMS Sawit Sumbermas Sarana",
+   "Transaksi Rp11 M · rata-rata 19 hari Rp2,8 M",
+   "3,9×",
+   "dari rata-rata",
+   "Harga +3,5%"
+  ],
+  [
+   "HM",
+   "HMSP H.M. Sampoerna",
+   "Transaksi Rp14 M · rata-rata 19 hari Rp4,2 M",
+   "3,4×",
+   "dari rata-rata",
+   "Harga +3,8%"
+  ],
+  [
+   "SU",
+   "SUPA Super Bank Indonesia",
+   "Transaksi Rp10 M · rata-rata 19 hari Rp3,1 M",
+   "3,2×",
+   "dari rata-rata",
+   "Harga +5,6%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 2 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

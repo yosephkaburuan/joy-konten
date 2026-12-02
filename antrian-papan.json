@@ -735,5 +735,72 @@
   "tayangAt": "2026-12-02T10:06:51.263Z",
   "fbId": "183161251789465_1840723141390387",
   "komentar": true
+ },
+ {
+  "id": "2026-12-02_ti",
+  "key": "ti",
+  "judul": "Trading Idea JOY",
+  "iso": "2026-12-02",
+  "dir": "papan/2026-12-02_ti",
+  "files": [
+   "slide1_daftar.png"
+  ],
+  "status": "tayang",
+  "dibuat": "2026-12-02T10:36:50.434Z",
+  "tayangAt": "2026-12-02T10:36:50.470Z",
+  "fbId": "183161251789465_1840749598054408",
+  "komentar": true
+ },
+ {
+  "id": "2026-12-02_kg",
+  "key": "kg",
+  "judul": "Konglo Market Board",
+  "iso": "2026-12-02",
+  "dir": "papan/2026-12-02_kg",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ],
+  "status": "baru",
+  "dibuat": "2026-12-02T10:36:50.434Z"
+ },
+ {
+  "id": "2026-12-02_asing",
+  "key": "asing",
+  "judul": "Arus Asing Saham",
+  "iso": "2026-12-02",
+  "dir": "papan/2026-12-02_asing",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ],
+  "status": "baru",
+  "dibuat": "2026-12-02T10:36:50.434Z"
+ },
+ {
+  "id": "2026-12-02_sektor",
+  "key": "sektor",
+  "judul": "Rotasi Sektor",
+  "iso": "2026-12-02",
+  "dir": "papan/2026-12-02_sektor",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ],
+  "status": "baru",
+  "dibuat": "2026-12-02T10:36:50.434Z"
+ },
+ {
+  "id": "2026-12-02_lonjakan",
+  "key": "lonjakan",
+  "judul": "Lonjakan Transaksi",
+  "iso": "2026-12-02",
+  "dir": "papan/2026-12-02_lonjakan",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ],
+  "status": "baru",
+  "dibuat": "2026-12-02T10:36:50.434Z"
  }
 ]
