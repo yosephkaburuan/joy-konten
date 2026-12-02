@@ -2170,12 +2170,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-INDY-2026-12-01",
   "jadwal": "2026-12-02T03:03:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat INDY · Rabu, 2 Desember 2026\n\nINDY · Indika Energy Tbk.\n\nBisnis membaik, asing beli bersih, tetapi harga melemah.\nSejak penutupan 30 Nov: harga naik 4,1%.\n\nYang baru berubah:\n• Harga naik 8,2% dalam 5 sesi (s.d. 1 Des 2026)\n• Dalam daftar pemegang >1% (reksa dana, dana pensiun, asuransi): 1 institusi mengurangi jumlah saham (terbesar: PT. Aia Financial, −17,4% lembar) (akhir Okt 2026 dibanding akhir Sep 2026)\n• Laba bersih naik 384% (12 bulan hingga Q3 2026 dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 384,3% (Rp100 M → Rp485 M), marjin bersih naik dari 0,3% ke 1,1%.\n✅ Asing beli bersih Rp46 M dalam 20 sesi (5,8% dari nilai transaksi).\n✅ PBV 0,36× di bawah median historisnya 0,74×.\n⚠️ Harga turun 7,8% dalam 20 sesi dan di bawah MA20 (Rp1.689).\n⚠️ PER 16,22× di atas median subsektor 6,25× (15 emiten).\n\nHarga 2,0% di bawah MA20.\nPantau: apakah harga kembali menutup di atas MA20 Rp1.689 per 1 Des dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah rendah 20 sesi Rp1.430 (25 Nov).\n\nData: harga 1 Des 2026 · laporan 12 bulan hingga Q3 2026 · kepemilikan >1% akhir Okt 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #INDY #AnalisaSaham",
   "komentar": "Ringkasan lengkap INDY (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=INDY&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_INDY_2026-12-01#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-02/jelasberita-03.jpg",
   "dibuat": "2026-12-01T22:31:30.364Z",
-  "alt": "Ringkasan Cepat INDY. Bisnis membaik, asing beli bersih, tetapi harga melemah."
+  "alt": "Ringkasan Cepat INDY. Bisnis membaik, asing beli bersih, tetapi harga melemah.",
+  "fbId": "705420199566762_1462860629338369",
+  "tayangAt": "2026-12-02T03:11:08.096Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-02_jelasberita_04",
