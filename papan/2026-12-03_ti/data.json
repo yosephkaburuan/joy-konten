@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-03",
+ "asof": "Sesi Jumat, 4 Desember 2026 · data penutupan 3 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Jumat, 4 Desember 2026 · data penutupan 3 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "CMRY",
+   "▲ 2,7%",
+   "Beli 4.340–4.400"
+  ],
+  [
+   "BUY",
+   "GGRM",
+   "▲ 3,1%",
+   "Beli 17.125–17.400"
+  ],
+  [
+   "BUY",
+   "AYAM",
+   "▲ 3,4%",
+   "Beli 585–595"
+  ],
+  [
+   "BUY",
+   "SSIA",
+   "▲ 5,4%",
+   "Beli 1.095–1.125"
+  ],
+  [
+   "BUY",
+   "TOBA",
+   "▲ 7,6%",
+   "Beli 414–430"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

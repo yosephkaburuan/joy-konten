@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-03",
+ "asof": "Data per 3 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "PIPA",
+   "v": "28,9×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp1,4 T"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "FUTR",
+   "v": "+17,4%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "SMIL",
+   "v": "−7,0%"
+  }
+ ],
+ "rows": [
+  [
+   "PI",
+   "PIPA Multi Makmur Lemindo",
+   "Transaksi Rp58 M · rata-rata 19 hari Rp2,0 M",
+   "28,9×",
+   "dari rata-rata",
+   "Harga +11,5%"
+  ],
+  [
+   "FU",
+   "FUTR Futura Energi Global",
+   "Transaksi Rp106 M · rata-rata 19 hari Rp6,8 M",
+   "15,7×",
+   "dari rata-rata",
+   "Harga +17,4%"
+  ],
+  [
+   "BW",
+   "BWPT Eagle High Plantations",
+   "Transaksi Rp35 M · rata-rata 19 hari Rp3,3 M",
+   "10,5×",
+   "dari rata-rata",
+   "Harga +4,8%"
+  ],
+  [
+   "PP",
+   "PPRI Paperocks Indonesia",
+   "Transaksi Rp29 M · rata-rata 19 hari Rp3,4 M",
+   "8,4×",
+   "dari rata-rata",
+   "Harga +16,4%"
+  ],
+  [
+   "DK",
+   "DKHH Cipta Sarana Medika",
+   "Transaksi Rp23 M · rata-rata 19 hari Rp2,8 M",
+   "8,3×",
+   "dari rata-rata",
+   "Harga +12,3%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 3 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

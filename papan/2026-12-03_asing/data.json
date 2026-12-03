@@ -1,0 +1,77 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-03",
+ "asof": "Data per 3 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp470 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BRPT",
+   "v": "−Rp773 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "PWON",
+   "v": "12 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "17 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "3 Des −Rp626 M · 20 hari +Rp2,6 T",
+   "+Rp470 M",
+   "5 hari",
+   "Harga +0,8%"
+  ],
+  [
+   "BB",
+   "BBRI Bank Rakyat Indonesia (Persero)",
+   "3 Des +Rp22 M · 20 hari +Rp120 M",
+   "+Rp273 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga −0,3%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "3 Des −Rp14 M · 20 hari +Rp1,0 T",
+   "+Rp251 M",
+   "5 hari",
+   "Harga −1,8%"
+  ],
+  [
+   "AN",
+   "ANTM Aneka Tambang",
+   "3 Des +Rp130 M · 20 hari +Rp18 M",
+   "+Rp208 M",
+   "5 hari",
+   "Harga +6,1%"
+  ],
+  [
+   "TI",
+   "TINS Timah",
+   "3 Des +Rp8,6 M · 20 hari +Rp28 M",
+   "+Rp131 M",
+   "5 hari",
+   "5 hari beruntun",
+   "Harga +15,1%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (27 Nov – 3 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
