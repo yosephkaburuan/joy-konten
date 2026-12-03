@@ -2612,12 +2612,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-PGAS-2026-12-02",
   "jadwal": "2026-12-03T10:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat PGAS · Kamis, 3 Desember 2026\n\nPGAS · Perusahaan Gas Negara (Persero) Tbk.\n\nBisnis solid, harga menembus rentang 20 sesi, tetapi belum didukung volume.\nSejak penutupan 1 Des: batas penembusan masih bertahan · asing berbalik jual bersih.\n\nYang baru berubah:\n• Harga baru melewati rentang 20 sesi sebelumnya (batas Rp1.585) (tutup 1 Des 2026 (1 sesi lalu))\n• Laba bersih naik 96% (12 bulan hingga Q3 2026 dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 96,5% (Rp3,6 T → Rp7 T), marjin bersih naik dari 5,4% ke 9,7%.\n✅ Asing beli bersih Rp57 M dalam 20 sesi (5,3% dari nilai transaksi).\n✅ PBV 0,73× di bawah median historisnya 1,02×.\n⚠️ Volume 5 sesi terakhir hanya 0,8× rata-rata 20 sesi sebelumnya.\n\nBatas penembusan masih bertahan · harga 0,9% di atas batas.\nPantau: apakah harga bertahan di atas batas penembusan Rp1.585 (puncak 30 Nov, ditembus 1 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga kembali menutup di bawah Rp1.585.\n\nData: harga 2 Des 2026 · laporan 12 bulan hingga Q3 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #PGAS #AnalisaSaham",
   "komentar": "Ringkasan lengkap PGAS (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=PGAS&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_PGAS_2026-12-02#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-03/jelasberita-09.jpg",
   "dibuat": "2026-12-02T17:41:24.825Z",
-  "alt": "Ringkasan Cepat PGAS. Bisnis solid, harga menembus rentang 20 sesi, tetapi belum didukung volume."
+  "alt": "Ringkasan Cepat PGAS. Bisnis solid, harga menembus rentang 20 sesi, tetapi belum didukung volume.",
+  "fbId": "705420199566762_1464188119205620",
+  "tayangAt": "2026-12-03T10:41:04.143Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-03_jelasberita_10",
@@ -2753,12 +2756,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-BIPI-2026-12-02",
   "jadwal": "2026-12-03T10:34:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat BIPI · Kamis, 3 Desember 2026\n\nBIPI · Astrindo Nusantara Infrastruktur Tbk.\n\nHarga naik, tetapi bisnis melemah.\nSejak penutupan 1 Des: asing berbalik jual bersih · harga turun 1,1%.\n\nYang baru berubah:\n• Harga naik 11,4% dalam 5 sesi (s.d. 2 Des 2026)\n• Laba bersih turun 44% (12 bulan hingga Q3 2026 dibanding 2025)\n\nBukti dan risiko:\n✅ Harga naik 11,4% dalam 20 sesi dan di atas MA20 (Rp83).\n⚠️ Laba bersih turun 44,2% (Rp237 M → Rp132 M), marjin bersih turun dari 4,9% ke 4,3%.\n⚠️ Volume 5 sesi terakhir 1,2× rata-rata 20 sesi sebelumnya; belum ada lonjakan yang menguatkan kenaikan harga (butuh ≥ 1,2×).\n\nHarga 5,4% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp93 (2 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp83 per 2 Des.\n\nData: harga 2 Des 2026 · laporan 12 bulan hingga Q3 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #BIPI #AnalisaSaham",
   "komentar": "Ringkasan lengkap BIPI (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=BIPI&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_BIPI_2026-12-02#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-03/monas-06.jpg",
   "dibuat": "2026-12-02T17:41:24.825Z",
-  "alt": "Ringkasan Cepat BIPI. Harga naik, tetapi bisnis melemah."
+  "alt": "Ringkasan Cepat BIPI. Harga naik, tetapi bisnis melemah.",
+  "fbId": "739273872776036_1500697835497723",
+  "tayangAt": "2026-12-03T10:41:04.143Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-03_monas_07",
