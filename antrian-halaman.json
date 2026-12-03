@@ -2776,12 +2776,15 @@
   "jenis": "ringkasan",
   "sumberId": "konglo-2026-12-02",
   "jadwal": "2026-12-03T12:32:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏢 Konglo Terkuat dan Terlemah · Rabu, 2 Desember 2026\n\nPerubahan harga rata-rata saham anggota tiap grup konglomerasi pada penutupan Rabu, 2 Desember 2026: tiga grup tertinggi dan tiga terendah dari 17 grup yang punya minimal 3 saham.\n▲ PAM Group · +1,45% (5 saham, terbaik KBAG +3,57%)\n▲ Kresna · +1,24% (6 saham, terbaik KREN +8,33%)\n▲ Grup Lippo · +1,08% (8 saham, terbaik LPCK +10,65%)\n▼ Jhonlin · −0,78% (3 saham, terbaik JARR −0,44%)\n▼ Grup Mayapada · −0,93% (4 saham, terbaik MAYA 0,00%)\n▼ Grup Barito · −1,03% (6 saham, terbaik BREN +5,40%)\n\nArtinya: angka grup = rata-rata sederhana perubahan harga saham anggotanya (bobot sama), bukan indeks resmi. Pengelompokan berdasarkan afiliasi yang diberitakan, bukan pernyataan hukum tentang pengendalian.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#Konglomerasi #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) dan daftar grup konglomerasi JOY, diolah JOY. Data per 2 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Rabu, 2 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-02?utm_source=facebook&utm_medium=social&utm_campaign=harian-konglo&utm_content=monas_konglo_2026-12-02\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-03/monas-07.jpg",
   "dibuat": "2026-12-02T17:41:24.825Z",
-  "alt": "Konglo Terkuat dan Terlemah. Penutupan Rabu, 2 Desember 2026. PAM Group 5 saham · terbaik KBAG +3,57% +1,45%; Kresna 6 saham · terbaik KREN +8,33% +1,24%; Grup Lippo 8 saham · terbaik LPCK +10,65% +1,08%; Jhonlin 3 saham · terbaik JARR −0,44% −0,78%; Grup Mayapada 4 saham · terbaik MAYA 0,00% −0,93%; Grup Barito 6 saham · terbaik BREN +5,40% −1,03%"
+  "alt": "Konglo Terkuat dan Terlemah. Penutupan Rabu, 2 Desember 2026. PAM Group 5 saham · terbaik KBAG +3,57% +1,45%; Kresna 6 saham · terbaik KREN +8,33% +1,24%; Grup Lippo 8 saham · terbaik LPCK +10,65% +1,08%; Jhonlin 3 saham · terbaik JARR −0,44% −0,78%; Grup Mayapada 4 saham · terbaik MAYA 0,00% −0,93%; Grup Barito 6 saham · terbaik BREN +5,40% −1,03%",
+  "fbId": "739273872776036_1500796032154570",
+  "tayangAt": "2026-12-03T12:41:07.527Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-03_monas_08",
