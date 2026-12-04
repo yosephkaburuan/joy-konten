@@ -2918,12 +2918,15 @@
   "jenis": "edukasi",
   "sumberId": "edu-cara-membaca-skor-joy-03",
   "jadwal": "2026-12-04T08:08:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📘 Belajar Saham · Jumat, 4 Desember 2026\n\nCara Membaca Skor JOY: Ownership, Trading, Fundamental — 2. JOY Trading Score (0–100): seberapa kuat aktivitas perdagangannya? (1/2)\n\nJOY Trading Score dihitung dari tiga bagian. Jumlah poin mentahnya maksimum 65, lalu diubah ke skala 0–100 dengan rumus poin mentah ÷ 65 × 100:\n- Aktivitas (maksimum 25): rata-rata nilai transaksi 20 hari, volume relatif, dan frekuensi relatif dibanding rata-rata 20 hari.\n- Momentum (maksimum 25): return 5 hari, posisi harga terhadap MA20 dan MA50, serta return 20 hari.\n- Aliran asing (maksimum 15): perkiraan net asing 20 hari, yaitu jumlah net volume asing harian dikali harga penutupan harian.\nPembacaan umum: 0–39 lemah, 40–59 sedang, 60–79 cukup kuat, 80–100 kuat. Ini setara poin mentah 0–25, 26–38, 39–51, dan 52–65. Contoh: 43 poin dari 65 menjadi skor 66 dari 100.\n\nSumber: Academy JOY, 10 November 2026. Artikel lengkap ada di komentar pertama 👇\n\n#BelajarSaham #EdukasiSaham #SahamIndonesia\n\nInformasi pendidikan, bukan ajakan membeli atau menjual.",
   "komentar": "Artikel lengkap: https://saham.ijoy.co.id/academy/cara-membaca-skor-joy?utm_source=facebook&utm_medium=social&utm_campaign=edukasi&utm_content=jelasberita_edu-cara-membaca-skor-joy-03\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-04/jelasberita-07.jpg",
   "dibuat": "2026-12-03T21:40:20.713Z",
-  "alt": "2. JOY Trading Score (0–100): seberapa kuat aktivitas perdagangannya? (1/2). Cara Membaca Skor JOY: Ownership, Trading, Fundamental · Jumat, 4 Desember 2026. JOY Trading Score dihitung dari tiga bagian. Jumlah poin mentahnya maksimum 65, lalu diubah ke skala 0–100 dengan rumus poin mentah ÷ 65 × 100: - Aktivitas (maksimum 25): rata-rata nilai transaksi 20 hari, volume relatif, dan frekuensi relatif dibanding rata-rata 20 hari. - Momentum (maksimum 25): return 5 hari, posisi harga terhadap MA20 dan MA50, serta return 20 hari. - Aliran asing (maksimum 15): perkiraan net asing 20 hari, yaitu jumlah net volume asing harian dikali harga penutupan harian. Pembacaan umum: 0–39 lemah, 40–59 sedang, 60–79 cukup kuat, 80–100 kuat. Ini setara poin mentah 0–25"
+  "alt": "2. JOY Trading Score (0–100): seberapa kuat aktivitas perdagangannya? (1/2). Cara Membaca Skor JOY: Ownership, Trading, Fundamental · Jumat, 4 Desember 2026. JOY Trading Score dihitung dari tiga bagian. Jumlah poin mentahnya maksimum 65, lalu diubah ke skala 0–100 dengan rumus poin mentah ÷ 65 × 100: - Aktivitas (maksimum 25): rata-rata nilai transaksi 20 hari, volume relatif, dan frekuensi relatif dibanding rata-rata 20 hari. - Momentum (maksimum 25): return 5 hari, posisi harga terhadap MA20 dan MA50, serta return 20 hari. - Aliran asing (maksimum 15): perkiraan net asing 20 hari, yaitu jumlah net volume asing harian dikali harga penutupan harian. Pembacaan umum: 0–39 lemah, 40–59 sedang, 60–79 cukup kuat, 80–100 kuat. Ini setara poin mentah 0–25",
+  "fbId": "705420199566762_1465114522446313",
+  "tayangAt": "2026-12-04T08:11:04.819Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-04_jelasberita_08",
