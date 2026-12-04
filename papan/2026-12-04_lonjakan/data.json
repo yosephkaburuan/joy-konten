@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-04",
+ "asof": "Data per 4 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "POLA",
+   "v": "12,6×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp895 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "CSMI",
+   "v": "+17,0%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "CYBR",
+   "v": "−6,8%"
+  }
+ ],
+ "rows": [
+  [
+   "PO",
+   "POLA Pool Advista Finance",
+   "Transaksi Rp31 M · rata-rata 19 hari Rp2,4 M",
+   "12,6×",
+   "dari rata-rata",
+   "Harga +31,6%"
+  ],
+  [
+   "FU",
+   "FUTR Futura Energi Global",
+   "Transaksi Rp71 M · rata-rata 19 hari Rp12 M",
+   "5,8×",
+   "dari rata-rata",
+   "Harga +6,6%"
+  ],
+  [
+   "PP",
+   "PPRI Paperocks Indonesia",
+   "Transaksi Rp24 M · rata-rata 19 hari Rp5,0 M",
+   "4,9×",
+   "dari rata-rata",
+   "Harga +5,1%"
+  ],
+  [
+   "CS",
+   "CSMI Cipta Selera Murni",
+   "Transaksi Rp58 M · rata-rata 19 hari Rp12 M",
+   "4,8×",
+   "dari rata-rata",
+   "Harga +17,0%"
+  ],
+  [
+   "GP",
+   "GPRA Perdana Gapuraprima",
+   "Transaksi Rp28 M · rata-rata 19 hari Rp5,9 M",
+   "4,8×",
+   "dari rata-rata",
+   "Harga +11,1%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 4 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

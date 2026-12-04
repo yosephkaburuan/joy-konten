@@ -1,0 +1,76 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-04",
+ "asof": "Data per 4 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp550 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BRPT",
+   "v": "−Rp718 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "PWON",
+   "v": "13 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "18 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "4 Des +Rp330 M · 20 hari +Rp2,7 T",
+   "+Rp550 M",
+   "5 hari",
+   "Harga +1,7%"
+  ],
+  [
+   "BB",
+   "BBRI Bank Rakyat Indonesia (Persero)",
+   "4 Des +Rp139 M · 20 hari +Rp237 M",
+   "+Rp324 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga 0,0%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "4 Des +Rp31 M · 20 hari +Rp955 M",
+   "+Rp219 M",
+   "5 hari",
+   "Harga −0,9%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "4 Des +Rp93 M · 20 hari −Rp746 M",
+   "+Rp179 M",
+   "5 hari",
+   "Harga +3,9%"
+  ],
+  [
+   "AN",
+   "ANTM Aneka Tambang",
+   "4 Des −Rp31 M · 20 hari +Rp35 M",
+   "+Rp167 M",
+   "5 hari",
+   "Harga +1,8%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (30 Nov – 4 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
