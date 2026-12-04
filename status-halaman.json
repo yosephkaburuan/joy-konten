@@ -46,7 +46,12 @@
   "edu-cara-membaca-pemegang-saham-di-atas-1-persen-03": "2026-12-04",
   "edu-cara-membaca-skor-joy-03": "2026-12-04",
   "edu-cara-membuka-rekening-saham-03": "2026-12-04",
-  "edu-cum-date-ex-date-dividen-03": "2026-12-04"
+  "edu-cum-date-ex-date-dividen-03": "2026-12-04",
+  "edu-free-float-saham-03": "2026-12-05",
+  "edu-laporan-kepemilikan-saham-5-persen-03": "2026-12-05",
+  "edu-lot-fraksi-harga-ara-arb-03": "2026-12-05",
+  "edu-manajemen-risiko-saham-pemula-03": "2026-12-05",
+  "edu-pajak-dan-biaya-transaksi-saham-03": "2026-12-05"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -145,7 +150,17 @@
   "konglo-2026-12-03": "monas",
   "aktif-IDXNONCYC-2026-12-03": "monas",
   "asing-beli-2026-12-03": "monas",
-  "f-mc-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
+  "f-mc-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "gambaran-2026-12-04": "jelasberita",
+  "aktif-IDXFINANCE-2026-12-04": "jelasberita",
+  "beruntun-2026-12-04": "jelasberita",
+  "pemegang-kurang-2026-12-04": "jelasberita",
+  "lonjakan-2026-12-04": "jelasberita",
+  "naik-IDXFINANCE-2026-12-04": "jelasberita",
+  "asing-beli-2026-12-04": "monas",
+  "aktif-IDXCYCLIC-2026-12-04": "monas",
+  "konglo-2026-12-04": "monas",
+  "aktif-IDXINFRA-2026-12-04": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -189,6 +204,11 @@
   "OASA": "2026-12-04",
   "BSDE": "2026-12-04",
   "SSIA": "2026-12-04",
-  "SMGR": "2026-12-04"
+  "SMGR": "2026-12-04",
+  "POLA": "2026-12-05",
+  "GPRA": "2026-12-05",
+  "KLBF": "2026-12-05",
+  "TLKM": "2026-12-05",
+  "MMIX": "2026-12-05"
  }
 }
