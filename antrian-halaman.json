@@ -3292,12 +3292,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-KLBF-2026-12-04",
   "jadwal": "2026-12-05T10:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat KLBF · Sabtu, 5 Desember 2026\n\nKLBF · Kalbe Farma Tbk.\n\nBisnis solid, asing beli bersih dan harga bergerak datar.\nSejak penutupan 3 Des: harga turun 2,5%.\n\nYang baru berubah:\n• Dalam daftar pemegang >1% (reksa dana, dana pensiun, asuransi): 1 institusi mengurangi jumlah saham (terbesar: PT. Prudential Life Assurance, −1,4% lembar) (akhir Nov 2026 dibanding akhir Okt 2026)\n\nBukti dan risiko:\n✅ Asing beli bersih Rp49 M dalam 20 sesi (8,3% dari nilai transaksi).\n✅ PBV 1,53× di bawah median historisnya 3,87×.\n✅ DER 0,27× dan tidak ada tahun rugi dalam 8 periode.\n\nHarga 1,0% di bawah MA20.\nPantau: apakah harga kembali menutup di atas MA20 Rp783 per 4 Des dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah rendah 20 sesi Rp735 (9 Nov).\n\nData: harga 4 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #KLBF #AnalisaSaham",
   "komentar": "Ringkasan lengkap KLBF (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=KLBF&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_KLBF_2026-12-04#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-05/jelasberita-09.jpg",
   "dibuat": "2026-12-04T22:31:26.905Z",
-  "alt": "Ringkasan Cepat KLBF. Bisnis solid, asing beli bersih dan harga bergerak datar."
+  "alt": "Ringkasan Cepat KLBF. Bisnis solid, asing beli bersih dan harga bergerak datar.",
+  "fbId": "705420199566762_1466303288994103",
+  "tayangAt": "2026-12-05T10:41:08.553Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-05_jelasberita_10",
@@ -3433,12 +3436,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-MMIX-2026-12-04",
   "jadwal": "2026-12-05T10:34:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat MMIX · Sabtu, 5 Desember 2026\n\nMMIX · Multi Medika Internasional Tbk.\n\nBisnis melemah, harga jebol ke bawah rentang 20 sesi dan volume tinggi saat harga turun.\nSejak penutupan 3 Des: harga masih di bawah rentang 20 sesi · volume meningkat · harga naik 6,3%.\n\nYang baru berubah:\n• Volume 5 sesi terakhir 2,3× rata-rata 20 sesi sebelumnya (30 Nov–4 Des 2026)\n• Pengendali PT Multi Inti Usaha mengurangi porsi 5,19 poin persentase (akhir Nov 2026 dibanding akhir Okt 2026)\n• Laba bersih turun 34% (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n⚠️ Laba bersih turun 33,7% (Rp5,2 M → Rp3,5 M), marjin bersih turun dari 2,6% ke 1,9%.\n⚠️ Harga menutup di bawah rentang 20 sesi sebelumnya (batas Rp274) sejak 30 Nov 2026.\n\nBatas bawah tertembus · harga 13,1% di bawah batas.\nPantau: apakah harga kembali menutup di atas Rp274 (rendah 26 Nov, batas bawah yang ditembus).\nTinjau ulang: jika harga menutup di bawah rendah 20 sesi terbaru Rp216 (3 Des) dengan volume tinggi.\n\nData: harga 4 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #MMIX #AnalisaSaham",
   "komentar": "Ringkasan lengkap MMIX (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=MMIX&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_MMIX_2026-12-04#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-05/monas-06.jpg",
   "dibuat": "2026-12-04T22:31:26.905Z",
-  "alt": "Ringkasan Cepat MMIX. Bisnis melemah, harga jebol ke bawah rentang 20 sesi dan volume tinggi saat harga turun."
+  "alt": "Ringkasan Cepat MMIX. Bisnis melemah, harga jebol ke bawah rentang 20 sesi dan volume tinggi saat harga turun.",
+  "fbId": "739273872776036_1502855388615301",
+  "tayangAt": "2026-12-05T10:41:08.553Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-05_monas_07",
