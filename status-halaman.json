@@ -51,7 +51,12 @@
   "edu-laporan-kepemilikan-saham-5-persen-03": "2026-12-05",
   "edu-lot-fraksi-harga-ara-arb-03": "2026-12-05",
   "edu-manajemen-risiko-saham-pemula-03": "2026-12-05",
-  "edu-pajak-dan-biaya-transaksi-saham-03": "2026-12-05"
+  "edu-pajak-dan-biaya-transaksi-saham-03": "2026-12-05",
+  "edu-right-issue-stock-split-buyback-03": "2026-12-06",
+  "edu-saham-konglomerat-indonesia-03": "2026-12-06",
+  "edu-apa-itu-ihsg-lq45-idx30-04": "2026-12-06",
+  "edu-apa-itu-saham-04": "2026-12-06",
+  "edu-apa-itu-saham-hsc-04": "2026-12-06"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -160,7 +165,17 @@
   "asing-beli-2026-12-04": "monas",
   "aktif-IDXCYCLIC-2026-12-04": "monas",
   "konglo-2026-12-04": "monas",
-  "aktif-IDXINFRA-2026-12-04": "monas"
+  "aktif-IDXINFRA-2026-12-04": "monas",
+  "sektor-2026-12-04": "jelasberita",
+  "aktif-IDXNONCYC-2026-12-04": "jelasberita",
+  "naik-2026-12-04": "jelasberita",
+  "pemegang-tambah-2026-12-04": "jelasberita",
+  "asing-jual-2026-12-04": "jelasberita",
+  "f-roe-IDXNONCYC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "turun-2026-12-04": "monas",
+  "f-per-IDXINFRA-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "aktif-2026-12-04": "monas",
+  "f-laba-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -209,6 +224,11 @@
   "GPRA": "2026-12-05",
   "KLBF": "2026-12-05",
   "TLKM": "2026-12-05",
-  "MMIX": "2026-12-05"
+  "MMIX": "2026-12-05",
+  "IRSX": "2026-12-06",
+  "PPRI": "2026-12-06",
+  "RAJA": "2026-12-06",
+  "AMRT": "2026-12-06",
+  "AYAM": "2026-12-06"
  }
 }
