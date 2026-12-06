@@ -3773,12 +3773,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-AYAM-2026-12-04",
   "jadwal": "2026-12-06T10:34:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat AYAM · Minggu, 6 Desember 2026\n\nAYAM · Janu Putra Sejahtera Tbk.\n\nBisnis membaik, harga menembus rentang 20 sesi dan asing beli bersih.\nSejak penutupan 3 Des: batas penembusan masih bertahan · harga naik 1,7%.\n\nYang baru berubah:\n• Harga baru melewati rentang 20 sesi sebelumnya (batas Rp525) (tutup 30 Nov 2026 (4 sesi lalu))\n• Laba bersih naik lebih dari 5× (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik lebih dari 5× (Rp0,1 M → Rp23 M), marjin bersih naik dari 0% ke 8,7%.\n✅ Asing beli bersih Rp33 M dalam 20 sesi (8,9% dari nilai transaksi).\n⚠️ Volume 5 sesi terakhir 1,1× rata-rata 20 sesi sebelumnya; belum ada lonjakan yang menguatkan kenaikan harga (butuh ≥ 1,2×).\n⚠️ RSI 83: sudah jenuh beli, rawan koreksi.\n\nBatas penembusan masih bertahan · harga 15,2% di atas batas.\nPantau: apakah harga bertahan di atas batas penembusan Rp525 (puncak 24 Nov, ditembus 30 Nov) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga kembali menutup di bawah Rp525.\n\nData: harga 4 Des 2026 · laporan Q3 2026 disetahunkan\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #AYAM #AnalisaSaham",
   "komentar": "Ringkasan lengkap AYAM (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=AYAM&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_AYAM_2026-12-04#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/monas-06.jpg",
   "dibuat": "2026-12-05T22:31:35.301Z",
-  "alt": "Ringkasan Cepat AYAM. Bisnis membaik, harga menembus rentang 20 sesi dan asing beli bersih."
+  "alt": "Ringkasan Cepat AYAM. Bisnis membaik, harga menembus rentang 20 sesi dan asing beli bersih.",
+  "fbId": "739273872776036_1504011451833028",
+  "tayangAt": "2026-12-06T11:11:04.394Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_07",
@@ -4376,12 +4379,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-goto-bisnis-valuasi-2026-12-04",
   "jadwal": "2026-12-06T09:28:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham GOTO (Goto Gojek Tokopedia): Pendapatan +15,27% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Goto Gojek Tokopedia (GOTO) pada 2025 tercatat Rp18,32 T, dibanding Rp15,89 T pada 2024. Perubahannya +15,27% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham GOTO ditutup Rp27 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #GOTO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-goto-bisnis-valuasi-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-goto-bisnis-valuasi-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-goto-bisnis-valuasi-2026-12-04.jpg",
   "alt": "Saham GOTO (Goto Gojek Tokopedia): Pendapatan +15,27% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Goto Gojek Tokopedia (GOTO) pada 2025 tercatat Rp18,32 T, dibanding Rp15,89 T pada 2024. Perubahannya +15,27% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham GOTO ditutup Rp27 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
-  "dibuat": "2026-12-06T02:03:15.553Z"
+  "dibuat": "2026-12-06T02:03:15.553Z",
+  "fbId": "705420199566762_1467442015546897",
+  "tayangAt": "2026-12-06T11:11:04.394Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_berita_saham-goto-bisnis-valuasi-2026-12-04",
@@ -4500,12 +4506,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-bbtn-bisnis-valuasi-2026-12-04",
   "jadwal": "2026-12-06T11:02:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham BBTN (Bank Tabungan Negara): Pendapatan +23,02% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Bank Tabungan Negara (BBTN) pada 2025 tercatat Rp36,34 T, dibanding Rp29,54 T pada 2024. Perubahannya +23,02% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham BBTN ditutup Rp1.000 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #BBTN\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-bbtn-bisnis-valuasi-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-bbtn-bisnis-valuasi-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-bbtn-bisnis-valuasi-2026-12-04.jpg",
   "alt": "Saham BBTN (Bank Tabungan Negara): Pendapatan +23,02% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Bank Tabungan Negara (BBTN) pada 2025 tercatat Rp36,34 T, dibanding Rp29,54 T pada 2024. Perubahannya +23,02% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham BBTN ditutup Rp1.000 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
-  "dibuat": "2026-12-06T03:41:03.194Z"
+  "dibuat": "2026-12-06T03:41:03.194Z",
+  "fbId": "183161251789465_1845991377530230",
+  "tayangAt": "2026-12-06T11:11:04.394Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_berita_saham-brms-bisnis-valuasi-2026-12-04",
