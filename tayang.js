@@ -43,7 +43,7 @@ async function komentar(item, token) { await api(`/${item.fbId}/comments`, { mes
   /* kiriman terlambat dibuang: isinya "hari ini" dan jadi basi */
   q.forEach(x => { if (x.status === 'baru' && (now - Date.parse(x.jadwal)) / 36e5 > BASI) { x.status = 'terlewat'; } });
   for (const h of CFG.halaman) {
-    const token = PAGES[h.id];
+    const token = PAGES[h.id] || (process.env.FB_PAGE_ID === h.id ? process.env.FB_PAGE_TOKEN : '');  /* Bursa Saham Indonesia memakai kunci lama FB_PAGE_TOKEN */
     const milik = q.filter(x => x.halaman === h.kunci);
     /* coba ulang komentar yang tadi gagal */
     for (const x of milik.filter(x => x.status === 'tayang' && x.komentar_ok === false && (x.gagalKomentar || 0) < 3)) {

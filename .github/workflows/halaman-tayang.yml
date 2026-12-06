@@ -17,15 +17,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Masukkan berita baru iJOY Media ke antrean semua Halaman
+        run: node berita.js || echo "berita dilewati kali ini"
       - name: Tayangkan kiriman yang jatuh tempo
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: node tayang.js
       - name: Simpan status
         if: always()
         run: |
           git config user.name "joy-konten"
           git config user.email "joy-konten@users.noreply.github.com"
-          git add antrian-halaman.json 2>/dev/null || true
+          git add antrian-halaman.json status-halaman.json halaman 2>/dev/null || true
           git commit -m "Halaman: status tayang $(date -u +%Y-%m-%dT%H:%MZ)" || echo "tidak ada perubahan"
           for i in 1 2 3; do git pull --rebase origin main && git push && break || sleep 5; done
