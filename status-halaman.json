@@ -56,7 +56,12 @@
   "edu-saham-konglomerat-indonesia-03": "2026-12-06",
   "edu-apa-itu-ihsg-lq45-idx30-04": "2026-12-06",
   "edu-apa-itu-saham-04": "2026-12-06",
-  "edu-apa-itu-saham-hsc-04": "2026-12-06"
+  "edu-apa-itu-saham-hsc-04": "2026-12-06",
+  "edu-arti-per-pbv-roe-der-04": "2026-12-07",
+  "edu-cara-melihat-pemegang-saham-04": "2026-12-07",
+  "edu-cara-membaca-arus-dana-asing-04": "2026-12-07",
+  "edu-cara-membaca-moving-average-04": "2026-12-07",
+  "edu-cara-membaca-pemegang-saham-di-atas-1-persen-04": "2026-12-07"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -175,11 +180,21 @@
   "turun-2026-12-04": "monas",
   "f-per-IDXINFRA-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
   "aktif-2026-12-04": "monas",
-  "f-laba-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
+  "f-laba-IDXENERGY-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "f-mc-IDXINFRA-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "f-mc-IDXBASIC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "f-laba-IDXBASIC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "naik-IDXINFRA-2026-12-04": "jelasberita",
+  "f-roe-IDXBASIC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "jelasberita",
+  "aktif-IDXBASIC-2026-12-04": "jelasberita",
+  "naik-IDXNONCYC-2026-12-04": "monas",
+  "f-mc-IDXFINANCE-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "f-pbv-IDXFINANCE-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "f-pbv-IDXBASIC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
-  "ADRO": "2026-11-23",
+  "ADRO": "2026-12-07",
   "SMIL": "2026-11-24",
   "ADMR": "2026-11-24",
   "UNVR": "2026-11-25",
@@ -229,7 +244,11 @@
   "PPRI": "2026-12-06",
   "RAJA": "2026-12-06",
   "AMRT": "2026-12-06",
-  "AYAM": "2026-12-06"
+  "AYAM": "2026-12-06",
+  "SGER": "2026-12-07",
+  "MSJA": "2026-12-07",
+  "BBCA": "2026-12-07",
+  "PSAB": "2026-12-07"
  },
  "berita": {
   "jelasberita:saham-bbca-harga-2026-12-04": "2026-12-06",
