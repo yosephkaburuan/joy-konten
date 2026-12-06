@@ -3793,12 +3793,15 @@
   "jenis": "ringkasan",
   "sumberId": "aktif-2026-12-04",
   "jadwal": "2026-12-06T12:32:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔥 Saham Paling Aktif · Jumat, 4 Desember 2026\n\nLima saham dengan nilai transaksi terbesar pada penutupan Jumat, 4 Desember 2026:\n1. BBCA Bank Central Asia · Rp6.100 (+2,5%) · nilai transaksi Rp895 M\n2. BBRI Bank Rakyat Indonesia (Persero) · Rp3.100 (+1,0%) · nilai transaksi Rp415 M\n3. BMRI Bank Mandiri (Persero) · Rp4.000 (0,0%) · nilai transaksi Rp301 M\n4. BRMS Bumi Resources Minerals · Rp308 (−3,8%) · nilai transaksi Rp255 M\n5. BUMI Bumi Resources · Rp146 (−3,3%) · nilai transaksi Rp237 M\n\nArtinya: nilai transaksi menunjukkan seberapa ramai sebuah saham diperdagangkan. Ramai belum tentu diikuti kenaikan harga, karena transaksi besar terjadi juga saat saham dijual.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamAktif #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 4 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 4 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=harian-aktif&utm_content=monas_aktif_2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/monas-07.jpg",
   "dibuat": "2026-12-05T22:31:35.301Z",
-  "alt": "Saham Paling Aktif. Penutupan Jumat, 4 Desember 2026. BBCA Bank Central Asia +2,5%; BBRI Bank Rakyat Indonesia (Persero) +1,0%; BMRI Bank Mandiri (Persero) 0,0%; BRMS Bumi Resources Minerals −3,8%; BUMI Bumi Resources −3,3%"
+  "alt": "Saham Paling Aktif. Penutupan Jumat, 4 Desember 2026. BBCA Bank Central Asia +2,5%; BBRI Bank Rakyat Indonesia (Persero) +1,0%; BMRI Bank Mandiri (Persero) 0,0%; BRMS Bumi Resources Minerals −3,8%; BUMI Bumi Resources −3,3%",
+  "fbId": "739273872776036_1504119991822174",
+  "tayangAt": "2026-12-06T13:11:06.241Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_08",
@@ -4535,12 +4538,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-brms-bisnis-valuasi-2026-12-04",
   "jadwal": "2026-12-06T11:28:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham BRMS (Bumi Resources Minerals): Pendapatan +68,58% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Bumi Resources Minerals (BRMS) pada 2025 tercatat Rp4,14 T, dibanding Rp2,46 T pada 2024. Perubahannya +68,58% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham BRMS ditutup Rp308 (-3,70%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #BRMS\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-brms-bisnis-valuasi-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-brms-bisnis-valuasi-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-brms-bisnis-valuasi-2026-12-04.jpg",
   "alt": "Saham BRMS (Bumi Resources Minerals): Pendapatan +68,58% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Bumi Resources Minerals (BRMS) pada 2025 tercatat Rp4,14 T, dibanding Rp2,46 T pada 2024. Perubahannya +68,58% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham BRMS ditutup Rp308 (-3,70%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
-  "dibuat": "2026-12-06T03:41:03.194Z"
+  "dibuat": "2026-12-06T03:41:03.194Z",
+  "fbId": "705420199566762_1467548818869550",
+  "tayangAt": "2026-12-06T13:11:06.241Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_berita_saham-brms-bisnis-valuasi-2026-12-04",
@@ -4659,12 +4665,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-mdiy-bisnis-valuasi-2026-12-04",
   "jadwal": "2026-12-06T13:02:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham MDIY (Daya Intiguna Yasa): Pendapatan +16,68% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Daya Intiguna Yasa (MDIY) pada 2025 tercatat Rp7,92 T, dibanding Rp6,79 T pada 2024. Perubahannya +16,68% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham MDIY ditutup Rp750 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #MDIY\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-mdiy-bisnis-valuasi-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-mdiy-bisnis-valuasi-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-mdiy-bisnis-valuasi-2026-12-04.jpg",
   "alt": "Saham MDIY (Daya Intiguna Yasa): Pendapatan +16,68% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Daya Intiguna Yasa (MDIY) pada 2025 tercatat Rp7,92 T, dibanding Rp6,79 T pada 2024. Perubahannya +16,68% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 4 Desember 2026, saham MDIY ditutup Rp750 (0,00%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
-  "dibuat": "2026-12-06T03:41:03.194Z"
+  "dibuat": "2026-12-06T03:41:03.194Z",
+  "fbId": "183161251789465_1846124997516868",
+  "tayangAt": "2026-12-06T13:11:06.241Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_berita_saham-ratu-bisnis-valuasi-2026-12-04",
