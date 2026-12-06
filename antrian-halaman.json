@@ -3615,12 +3615,15 @@
   "jenis": "ringkasan",
   "sumberId": "naik-2026-12-04",
   "jadwal": "2026-12-06T09:25:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📈 Saham Naik Terbesar · Jumat, 4 Desember 2026\n\nLima saham dengan kenaikan harga terbesar pada penutupan Jumat, 4 Desember 2026. Hanya saham dengan nilai transaksi minimal Rp10,0 M yang dihitung, supaya bukan saham yang nyaris tidak diperdagangkan.\n1. POLA Pool Advista Finance · Rp125 (+31,6%) · nilai transaksi Rp30,8 M\n2. CSMI Cipta Selera Murni · Rp206 (+17,0%) · nilai transaksi Rp57,5 M\n3. SMIL Sarana Mitra Luas · Rp398 (+15,0%) · nilai transaksi Rp40,4 M\n4. GPRA Perdana Gapuraprima · Rp100 (+11,1%) · nilai transaksi Rp28,4 M\n5. TGUK Platinum Wahab Nusantara · Rp94 (+8,0%) · nilai transaksi Rp13,2 M\n\nArtinya: naik tajam dalam sehari belum tentu berlanjut. Cek dulu apa penyebabnya, misalnya kabar perusahaan atau aksi korporasi.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamNaik #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 4 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 4 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=harian-naik&utm_content=jelasberita_naik_2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/jelasberita-08.jpg",
   "dibuat": "2026-12-05T22:31:35.301Z",
-  "alt": "Saham Naik Terbesar. Penutupan Jumat, 4 Desember 2026. POLA Pool Advista Finance +31,6%; CSMI Cipta Selera Murni +17,0%; SMIL Sarana Mitra Luas +15,0%; GPRA Perdana Gapuraprima +11,1%; TGUK Platinum Wahab Nusantara +8,0%"
+  "alt": "Saham Naik Terbesar. Penutupan Jumat, 4 Desember 2026. POLA Pool Advista Finance +31,6%; CSMI Cipta Selera Murni +17,0%; SMIL Sarana Mitra Luas +15,0%; GPRA Perdana Gapuraprima +11,1%; TGUK Platinum Wahab Nusantara +8,0%",
+  "fbId": "705420199566762_1467417385549360",
+  "tayangAt": "2026-12-06T10:41:09.278Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_09",
@@ -4435,12 +4438,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-avia-harga-2026-12-04",
   "jadwal": "2026-12-06T10:15:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham AVIA Turun 0,60% ke Rp336 (4 Des 2026): Asing & Pemegang Besar Avia Avian\n\nSaham Avia Avian (AVIA) ditutup turun 0,60% ke Rp336 pada 4 Desember 2026. Asing mencatat net jual Rp6,4 M dalam 5 hari. Pemegang saham terbesar AVIA menurut KSEI 30 November 2026: PT Tancorp Surya Sentosa (36,60%).\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #AVIA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-avia-harga-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_saham-avia-harga-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-avia-harga-2026-12-04.jpg",
   "alt": "Saham AVIA Turun 0,60% ke Rp336 (4 Des 2026): Asing & Pemegang Besar Avia Avian. Saham Avia Avian (AVIA) ditutup turun 0,60% ke Rp336 pada 4 Desember 2026. Asing mencatat net jual Rp6,4 M dalam 5 hari. Pemegang saham terbesar AVIA menurut KSEI 30 November 2026: PT Tancorp Surya Sentosa (36,60%).",
-  "dibuat": "2026-12-06T03:41:03.194Z"
+  "dibuat": "2026-12-06T03:41:03.194Z",
+  "fbId": "739273872776036_1503987625168744",
+  "tayangAt": "2026-12-06T10:41:09.278Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_bursasaham_berita_saham-avia-harga-2026-12-04",
@@ -4449,12 +4455,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-avia-harga-2026-12-04",
   "jadwal": "2026-12-06T10:22:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham AVIA Turun 0,60% ke Rp336 (4 Des 2026): Asing & Pemegang Besar Avia Avian\n\nSaham Avia Avian (AVIA) ditutup turun 0,60% ke Rp336 pada 4 Desember 2026. Asing mencatat net jual Rp6,4 M dalam 5 hari. Pemegang saham terbesar AVIA menurut KSEI 30 November 2026: PT Tancorp Surya Sentosa (36,60%).\n\nTerbit 6 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #AVIA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-avia-harga-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-avia-harga-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-avia-harga-2026-12-04.jpg",
   "alt": "Saham AVIA Turun 0,60% ke Rp336 (4 Des 2026): Asing & Pemegang Besar Avia Avian. Saham Avia Avian (AVIA) ditutup turun 0,60% ke Rp336 pada 4 Desember 2026. Asing mencatat net jual Rp6,4 M dalam 5 hari. Pemegang saham terbesar AVIA menurut KSEI 30 November 2026: PT Tancorp Surya Sentosa (36,60%).",
-  "dibuat": "2026-12-06T03:41:03.194Z"
+  "dibuat": "2026-12-06T03:41:03.194Z",
+  "fbId": "183161251789465_1845963874199647",
+  "tayangAt": "2026-12-06T10:41:09.278Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_berita_saham-bbtn-bisnis-valuasi-2026-12-04",
