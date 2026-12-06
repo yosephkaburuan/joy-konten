@@ -3687,12 +3687,15 @@
   "jenis": "ringkasan",
   "sumberId": "turun-2026-12-04",
   "jadwal": "2026-12-06T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📉 Saham Turun Terbesar · Jumat, 4 Desember 2026\n\nLima saham dengan penurunan harga terbesar pada penutupan Jumat, 4 Desember 2026. Hanya saham dengan nilai transaksi minimal Rp10,0 M yang dihitung, supaya bukan saham yang nyaris tidak diperdagangkan.\n1. PPGL Prima Globalindo Logistik · Rp114 (−8,1%) · nilai transaksi Rp16,0 M\n2. AADI Adaro Andalan Indonesia · Rp9.950 (−6,8%) · nilai transaksi Rp58,8 M\n3. EMAS Merdeka Gold Resources · Rp4.780 (−6,3%) · nilai transaksi Rp69,7 M\n4. UVCR Trimegah Karya Pratama · Rp146 (−5,2%) · nilai transaksi Rp12,2 M\n5. PANI Pantai Indah Kapuk Dua · Rp3.180 (−4,2%) · nilai transaksi Rp14,3 M\n\nArtinya: turun tajam dalam sehari belum tentu berlanjut, dan belum tentu menandakan masalah perusahaan. Cek dulu penyebabnya.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamTurun #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 4 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 4 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=harian-turun&utm_content=monas_turun_2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/monas-02.jpg",
   "dibuat": "2026-12-05T22:31:35.301Z",
-  "alt": "Saham Turun Terbesar. Penutupan Jumat, 4 Desember 2026. PPGL Prima Globalindo Logistik −8,1%; AADI Adaro Andalan Indonesia −6,8%; EMAS Merdeka Gold Resources −6,3%; UVCR Trimegah Karya Pratama −5,2%; PANI Pantai Indah Kapuk Dua −4,2%"
+  "alt": "Saham Turun Terbesar. Penutupan Jumat, 4 Desember 2026. PPGL Prima Globalindo Logistik −8,1%; AADI Adaro Andalan Indonesia −6,8%; EMAS Merdeka Gold Resources −6,3%; UVCR Trimegah Karya Pratama −5,2%; PANI Pantai Indah Kapuk Dua −4,2%",
+  "fbId": "739273872776036_1503646005202906",
+  "tayangAt": "2026-12-06T03:11:03.634Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_03",
@@ -3836,12 +3839,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-bbca-asing-2026-12-04",
   "jadwal": "2026-12-06T02:48:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Asing Borong Saham BBCA (Bank Central Asia): Net Beli Rp549,8 M dalam 5 Hari, Harga +2,50% (4 Des 2026)\n\nInvestor asing mencatat net beli Rp549,8 M di saham Bank Central Asia (BBCA) dalam 5 hari bursa sampai 4 Desember 2026, dan +Rp2,75 T dalam 20 hari. Posisi terakhir: 1 hari net beli beruntun. Pada 4 Desember 2026, harga BBCA ditutup Rp6.100 (+2,50%). Pemegang saham terbesar BBCA menurut KSEI 30 Nove\n\nTerbit 5 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #BBCA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-bbca-asing-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-bbca-asing-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-bbca-asing-2026-12-04.jpg",
   "alt": "Asing Borong Saham BBCA (Bank Central Asia): Net Beli Rp549,8 M dalam 5 Hari, Harga +2,50% (4 Des 2026). Investor asing mencatat net beli Rp549,8 M di saham Bank Central Asia (BBCA) dalam 5 hari bursa sampai 4 Desember 2026, dan +Rp2,75 T dalam 20 hari. Posisi terakhir: 1 hari net beli beruntun. Pada 4 Desember 2026, harga BBCA ditutup Rp6.100 (+2,50%). Pemegang saham terbesar BBCA menurut KSEI 30 Nove",
-  "dibuat": "2026-12-06T02:03:15.553Z"
+  "dibuat": "2026-12-06T02:03:15.553Z",
+  "fbId": "705420199566762_1467082002249565",
+  "tayangAt": "2026-12-06T03:11:03.634Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_monas_berita_saham-bbca-asing-2026-12-04",
@@ -3864,12 +3870,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-bbca-asing-2026-12-04",
   "jadwal": "2026-12-06T03:02:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Asing Borong Saham BBCA (Bank Central Asia): Net Beli Rp549,8 M dalam 5 Hari, Harga +2,50% (4 Des 2026)\n\nInvestor asing mencatat net beli Rp549,8 M di saham Bank Central Asia (BBCA) dalam 5 hari bursa sampai 4 Desember 2026, dan +Rp2,75 T dalam 20 hari. Posisi terakhir: 1 hari net beli beruntun. Pada 4 Desember 2026, harga BBCA ditutup Rp6.100 (+2,50%). Pemegang saham terbesar BBCA menurut KSEI 30 Nove\n\nTerbit 5 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #BBCA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-bbca-asing-2026-12-04?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-bbca-asing-2026-12-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-saham-bbca-asing-2026-12-04.jpg",
   "alt": "Asing Borong Saham BBCA (Bank Central Asia): Net Beli Rp549,8 M dalam 5 Hari, Harga +2,50% (4 Des 2026). Investor asing mencatat net beli Rp549,8 M di saham Bank Central Asia (BBCA) dalam 5 hari bursa sampai 4 Desember 2026, dan +Rp2,75 T dalam 20 hari. Posisi terakhir: 1 hari net beli beruntun. Pada 4 Desember 2026, harga BBCA ditutup Rp6.100 (+2,50%). Pemegang saham terbesar BBCA menurut KSEI 30 Nove",
-  "dibuat": "2026-12-06T02:03:15.553Z"
+  "dibuat": "2026-12-06T02:03:15.553Z",
+  "fbId": "183161251789465_1845555677573800",
+  "tayangAt": "2026-12-06T03:11:03.634Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_berita_saham-amrt-harga-2026-12-04",
