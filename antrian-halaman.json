@@ -3581,12 +3581,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-PPRI-2026-12-04",
   "jadwal": "2026-12-06T06:52:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat PPRI · Minggu, 6 Desember 2026\n\nPPRI · Paperocks Indonesia Tbk.\n\nBisnis membaik, tetapi harga terkoreksi dan volume tinggi saat harga turun.\nSejak penutupan 3 Des: status harga berubah dari datar menjadi terkoreksi · harga naik 5,1%.\n\nYang baru berubah:\n• Volume 5 sesi terakhir 6,0× rata-rata 20 sesi sebelumnya (30 Nov–4 Des 2026)\n• Pemegang ≥5%: 0 menambah lembar, 2 mengurangi lembar (distribusi) (aktivitas terakhir 1 Des 2026)\n• Laba bersih naik 46% (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 45,9% (Rp3 M → Rp4,3 M), marjin bersih naik dari 1,9% ke 2,8%.\n✅ PBV 0,76× di bawah median historisnya 1,44×.\n✅ DER 0,26× dan tidak ada tahun rugi dalam 5 periode.\n⚠️ Harga di bawah MA20 (Rp82) meski naik 5,1% dalam 20 sesi.\n\nHarga 0,5% di bawah MA20.\nPantau: apakah harga kembali menutup di atas MA20 Rp82 per 4 Des dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah rendah 20 sesi Rp63 (1 Des).\n\nData: harga 4 Des 2026 · laporan Q3 2026 disetahunkan\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #PPRI #AnalisaSaham",
   "komentar": "Ringkasan lengkap PPRI (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=PPRI&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_PPRI_2026-12-04#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/jelasberita-06.jpg",
   "dibuat": "2026-12-05T22:31:35.301Z",
-  "alt": "Ringkasan Cepat PPRI. Bisnis membaik, tetapi harga terkoreksi dan volume tinggi saat harga turun."
+  "alt": "Ringkasan Cepat PPRI. Bisnis membaik, tetapi harga terkoreksi dan volume tinggi saat harga turun.",
+  "fbId": "705420199566762_1467301028894329",
+  "tayangAt": "2026-12-06T08:11:05.020Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_07",
@@ -4225,12 +4228,15 @@
   "jenis": "berita",
   "sumberId": "berita-goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05",
   "jadwal": "2026-12-06T07:35:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 GOTO Sudah Cetak Laba, Mengapa Sahamnya Masih Rp27?\n\nGOTO mencatat laba periode berjalan Rp864 miliar selama sembilan bulan 2026, tetapi sahamnya Rp27. Simak arus asing dan kepemilikan terbaru.\n\nTerbit 5 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #GOTO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05.jpg",
   "alt": "GOTO Sudah Cetak Laba, Mengapa Sahamnya Masih Rp27?. GOTO mencatat laba periode berjalan Rp864 miliar selama sembilan bulan 2026, tetapi sahamnya Rp27. Simak arus asing dan kepemilikan terbaru.",
-  "dibuat": "2026-12-06T02:03:15.553Z"
+  "dibuat": "2026-12-06T02:03:15.553Z",
+  "fbId": "739273872776036_1503868401847333",
+  "tayangAt": "2026-12-06T08:11:05.020Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_bursasaham_berita_goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05",
@@ -4239,12 +4245,15 @@
   "jenis": "berita",
   "sumberId": "berita-goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05",
   "jadwal": "2026-12-06T07:42:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 GOTO Sudah Cetak Laba, Mengapa Sahamnya Masih Rp27?\n\nGOTO mencatat laba periode berjalan Rp864 miliar selama sembilan bulan 2026, tetapi sahamnya Rp27. Simak arus asing dan kepemilikan terbaru.\n\nTerbit 5 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #GOTO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-06/berita-goto-cetak-laba-saham-27-analisis-fundamental-2026-12-05.jpg",
   "alt": "GOTO Sudah Cetak Laba, Mengapa Sahamnya Masih Rp27?. GOTO mencatat laba periode berjalan Rp864 miliar selama sembilan bulan 2026, tetapi sahamnya Rp27. Simak arus asing dan kepemilikan terbaru.",
-  "dibuat": "2026-12-06T02:03:15.553Z"
+  "dibuat": "2026-12-06T02:03:15.553Z",
+  "fbId": "183161251789465_1845823530880348",
+  "tayangAt": "2026-12-06T08:11:05.020Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-06_jelasberita_berita_unilever-bango-royco-20-5-triliun-dampak-unvr-2026-12-05",
