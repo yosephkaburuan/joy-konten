@@ -4943,12 +4943,15 @@
   "jenis": "edukasi",
   "sumberId": "edu-cara-melihat-pemegang-saham-04",
   "jadwal": "2026-12-07T04:19:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📘 Belajar Saham · Senin, 7 Desember 2026\n\nCara Melihat Daftar Pemegang Saham Sebuah Perusahaan — Istilah yang perlu dipahami\n\n- Pengendali: pihak yang menentukan arah perusahaan, biasanya pemilik terbesar.\n- Afiliasi pengendali: pihak yang masih satu kelompok dengan pengendali, misalnya anak usaha atau keluarga.\n- Masyarakat: pemegang di bawah 5% yang bukan pengendali. Porsi inilah yang menjadi dasar free float.\n- Nama kustodian: nama bank atau perusahaan efek yang menyimpan saham atas nama nasabah, sehingga pemilik akhirnya tidak terlihat.\n\nSumber: Academy JOY, 11 November 2026. Artikel lengkap ada di komentar pertama 👇\n\n#BelajarSaham #EdukasiSaham #SahamIndonesia\n\nInformasi pendidikan, bukan ajakan membeli atau menjual.",
   "komentar": "Artikel lengkap: https://saham.ijoy.co.id/academy/cara-melihat-pemegang-saham?utm_source=facebook&utm_medium=social&utm_campaign=edukasi&utm_content=jelasberita_edu-cara-melihat-pemegang-saham-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-07/jelasberita-04.jpg",
   "dibuat": "2026-12-06T22:31:31.141Z",
-  "alt": "Istilah yang perlu dipahami. Cara Melihat Daftar Pemegang Saham Sebuah Perusahaan · Senin, 7 Desember 2026. - Pengendali: pihak yang menentukan arah perusahaan, biasanya pemilik terbesar. - Afiliasi pengendali: pihak yang masih satu kelompok dengan pengendali, misalnya anak usaha atau keluarga. - Masyarakat: pemegang di bawah 5% yang bukan pengendali. Porsi inilah yang menjadi dasar free float. - Nama kustodian: nama bank atau perusahaan efek yang menyimpan saham atas nama nasabah, sehingga pemilik akhirnya tidak terlihat."
+  "alt": "Istilah yang perlu dipahami. Cara Melihat Daftar Pemegang Saham Sebuah Perusahaan · Senin, 7 Desember 2026. - Pengendali: pihak yang menentukan arah perusahaan, biasanya pemilik terbesar. - Afiliasi pengendali: pihak yang masih satu kelompok dengan pengendali, misalnya anak usaha atau keluarga. - Masyarakat: pemegang di bawah 5% yang bukan pengendali. Porsi inilah yang menjadi dasar free float. - Nama kustodian: nama bank atau perusahaan efek yang menyimpan saham atas nama nasabah, sehingga pemilik akhirnya tidak terlihat.",
+  "fbId": "705420199566762_1468265358797896",
+  "tayangAt": "2026-12-07T04:41:04.320Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-07_jelasberita_05",
@@ -5103,12 +5106,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-BBCA-2026-12-04",
   "jadwal": "2026-12-07T04:39:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat BBCA · Senin, 7 Desember 2026\n\nBBCA · Bank Central Asia Tbk.\n\nBisnis solid, asing beli bersih, tetapi penembusan harga gagal bertahan.\nSejak penutupan 3 Des: asing berbalik beli bersih · harga naik 2,5%.\n\nYang baru berubah:\n• Penembusan di atas Rp6.150 gagal bertahan (menembus 2 Des 2026, kembali ke bawah batas)\n\nBukti dan risiko:\n✅ Asing beli bersih Rp2,7 T dalam 20 sesi (12,2% dari nilai transaksi).\n✅ Laba bersih (disetahunkan) naik 5% (Rp57,5 T → Rp60,3 T).\n✅ PBV 2,58× di bawah median historisnya 4,50×.\n\nPenembusan belum bertahan · harga 0,8% di bawah batas.\nPantau: apakah harga kembali menutup di atas Rp6.150 (puncak 30 Nov, penembusan yang gagal) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp5.721 per 4 Des.\n\nData: harga 4 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #BBCA #AnalisaSaham",
   "komentar": "Ringkasan lengkap BBCA (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=BBCA&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_BBCA_2026-12-04#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-07/monas-03.jpg",
   "dibuat": "2026-12-06T22:31:31.141Z",
-  "alt": "Ringkasan Cepat BBCA. Bisnis solid, asing beli bersih, tetapi penembusan harga gagal bertahan."
+  "alt": "Ringkasan Cepat BBCA. Bisnis solid, asing beli bersih, tetapi penembusan harga gagal bertahan.",
+  "fbId": "739273872776036_1504850195082487",
+  "tayangAt": "2026-12-07T04:41:04.320Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-07_monas_04",
