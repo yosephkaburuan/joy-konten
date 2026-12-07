@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-07",
+ "asof": "Sesi Selasa, 8 Desember 2026 · data penutupan 7 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Selasa, 8 Desember 2026 · data penutupan 7 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "ICBP",
+   "▲ 1,9%",
+   "Beli 7.150–7.225"
+  ],
+  [
+   "BUY",
+   "BBRI",
+   "▲ 2,6%",
+   "Beli 3.040–3.080"
+  ],
+  [
+   "BUY",
+   "ANTM",
+   "▲ 2,9%",
+   "Beli 2.760–2.800"
+  ],
+  [
+   "BUY",
+   "GOTO",
+   "▲ 5,7%",
+   "Beli 26–27"
+  ],
+  [
+   "BUY",
+   "HRTA",
+   "▲ 5,2%",
+   "Beli 1.375–1.410"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}
