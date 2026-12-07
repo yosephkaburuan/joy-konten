@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-03",
+ "asof": "Data per 3 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "SOHO",
+   "TIBERIAS 96 PTY LTD",
+   "Menambah 3,54 miliar lbr · ≈ Rp4,1 T",
+   "▲ Tambah",
+   "2 Des"
+  ],
+  [
+   "DGIK",
+   "PT GLOBAL DINAMIKA KENCANA",
+   "Mengurangi 1,38 miliar lbr · ≈ Rp233 M",
+   "▼ Kurang",
+   "27 Nov"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Menambah 315,9 jt lbr · ≈ Rp221 M",
+   "▲ Tambah",
+   "27 Nov"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+8 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}

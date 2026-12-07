@@ -1002,5 +1002,20 @@
   "tayangAt": "2026-12-04T12:36:54.152Z",
   "fbId": "183161251789465_1843442481118453",
   "komentar": true
+ },
+ {
+  "id": "2026-12-03_mv",
+  "key": "mv",
+  "judul": "Ownership Moves",
+  "iso": "2026-12-03",
+  "dir": "papan/2026-12-03_mv",
+  "files": [
+   "slide1_daftar.png"
+  ],
+  "status": "tayang",
+  "dibuat": "2026-12-07T09:37:12.543Z",
+  "tayangAt": "2026-12-07T09:37:12.574Z",
+  "fbId": "183161251789465_1847242210738480",
+  "komentar": true
  }
 ]
