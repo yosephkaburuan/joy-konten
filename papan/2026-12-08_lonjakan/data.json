@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-08",
+ "asof": "Data per 8 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "DOID",
+   "v": "14,3×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp457 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "DOID",
+   "v": "+34,3%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "SMIL",
+   "v": "−7,0%"
+  }
+ ],
+ "rows": [
+  [
+   "DO",
+   "DOID BUMA Internasional Grup",
+   "Transaksi Rp57 M · rata-rata 19 hari Rp4,0 M",
+   "14,3×",
+   "dari rata-rata",
+   "Harga +34,3%"
+  ],
+  [
+   "PC",
+   "PCAR Prima Cakrawala Abadi",
+   "Transaksi Rp15 M · rata-rata 19 hari Rp2,2 M",
+   "6,7×",
+   "dari rata-rata",
+   "Harga +14,7%"
+  ],
+  [
+   "PO",
+   "POLA Pool Advista Finance",
+   "Transaksi Rp27 M · rata-rata 19 hari Rp4,4 M",
+   "6,1×",
+   "dari rata-rata",
+   "Harga +1,6%"
+  ],
+  [
+   "FU",
+   "FUTR Futura Energi Global",
+   "Transaksi Rp86 M · rata-rata 19 hari Rp17 M",
+   "5,0×",
+   "dari rata-rata",
+   "Harga +22,8%"
+  ],
+  [
+   "RA",
+   "RANS",
+   "Transaksi Rp29 M · rata-rata 19 hari Rp6,3 M",
+   "4,6×",
+   "dari rata-rata",
+   "Harga +2,1%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 8 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

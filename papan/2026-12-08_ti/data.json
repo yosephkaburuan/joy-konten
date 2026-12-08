@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-08",
+ "asof": "Sesi Rabu, 9 Desember 2026 · data penutupan 8 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Rabu, 9 Desember 2026 · data penutupan 8 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "ICBP",
+   "▲ 1,9%",
+   "Beli 7.200–7.275"
+  ],
+  [
+   "BUY",
+   "INDF",
+   "▲ 2,7%",
+   "Beli 7.350–7.450"
+  ],
+  [
+   "BUY",
+   "PGAS",
+   "▲ 2,5%",
+   "Beli 1.605–1.625"
+  ],
+  [
+   "BUY",
+   "SGER",
+   "▲ 4,5%",
+   "Beli 605–620"
+  ],
+  [
+   "BUY",
+   "DEWA",
+   "▲ 6,8%",
+   "Beli 274–284"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

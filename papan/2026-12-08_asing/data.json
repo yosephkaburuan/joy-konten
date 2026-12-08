@@ -1,0 +1,77 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-08",
+ "asof": "Data per 8 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "GOTO",
+   "v": "+Rp239 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BMRI",
+   "v": "−Rp528 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "PWON",
+   "v": "15 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "20 hari"
+  }
+ ],
+ "rows": [
+  [
+   "GO",
+   "GOTO GoTo Gojek Tokopedia",
+   "8 Des −Rp3,2 M · 20 hari −Rp226 M",
+   "+Rp239 M",
+   "5 hari",
+   "Harga 0,0%"
+  ],
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "8 Des +Rp168 M · 20 hari +Rp2,3 T",
+   "+Rp172 M",
+   "5 hari",
+   "Harga −0,4%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "8 Des +Rp27 M · 20 hari +Rp682 M",
+   "+Rp108 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga −3,8%"
+  ],
+  [
+   "AN",
+   "ANTM Aneka Tambang",
+   "8 Des −Rp14 M · 20 hari +Rp71 M",
+   "+Rp98 M",
+   "5 hari",
+   "Harga −0,7%"
+  ],
+  [
+   "IC",
+   "ICBP Indofood CBP Sukses Makmur",
+   "8 Des +Rp13 M · 20 hari +Rp140 M",
+   "+Rp79 M",
+   "5 hari",
+   "7 hari beruntun",
+   "Harga +1,0%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (2 Des – 8 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
