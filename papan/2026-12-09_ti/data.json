@@ -1,0 +1,31 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-09",
+ "asof": "Sesi Kamis, 10 Desember 2026 · data penutupan 9 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Kamis, 10 Desember 2026 · data penutupan 9 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "INDF",
+   "▲ 2,7%",
+   "Beli 7.350–7.450"
+  ],
+  [
+   "BUY",
+   "ANTM",
+   "▲ 2,9%",
+   "Beli 2.720–2.760"
+  ],
+  [
+   "SPEC",
+   "SMIL",
+   "▲ 5,6%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

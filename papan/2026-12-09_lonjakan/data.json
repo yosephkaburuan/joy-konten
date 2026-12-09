@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-09",
+ "asof": "Data per 9 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "STRK",
+   "v": "9,1×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp592 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "MMIX",
+   "v": "+25,0%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "PACK",
+   "v": "−9,9%"
+  }
+ ],
+ "rows": [
+  [
+   "ST",
+   "STRK Lovina Beach Brewery",
+   "Transaksi Rp24 M · rata-rata 19 hari Rp2,7 M",
+   "9,1×",
+   "dari rata-rata",
+   "Harga +4,5%"
+  ],
+  [
+   "PA",
+   "PART Cipta Perdana Lancar",
+   "Transaksi Rp30 M · rata-rata 19 hari Rp3,7 M",
+   "8,2×",
+   "dari rata-rata",
+   "Harga +11,5%"
+  ],
+  [
+   "MK",
+   "MKAP Multikarya Asia Pasifik Raya",
+   "Transaksi Rp12 M · rata-rata 19 hari Rp3,2 M",
+   "3,8×",
+   "dari rata-rata",
+   "Harga datar −0,9%"
+  ],
+  [
+   "DO",
+   "DOID BUMA Internasional Grup",
+   "Transaksi Rp26 M · rata-rata 19 hari Rp7,0 M",
+   "3,8×",
+   "dari rata-rata",
+   "Harga −6,5%"
+  ],
+  [
+   "NA",
+   "NASI Wahana Inti Makmur",
+   "Transaksi Rp13 M · rata-rata 19 hari Rp3,5 M",
+   "3,8×",
+   "dari rata-rata",
+   "Harga +7,7%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 9 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}
