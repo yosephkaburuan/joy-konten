@@ -5889,12 +5889,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-08",
   "jadwal": "2026-12-09T12:32:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Selasa, 8 Desember 2026\n\nDari 832 saham yang diperdagangkan pada penutupan Selasa, 8 Desember 2026: 246 naik, 392 turun, 194 tidak berubah. Total nilai transaksi Rp5,62 T. Asing net beli Rp11,7 M (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 8 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-gambaran&utm_content=monas_gambaran_2026-12-08#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/monas-07.jpg",
   "dibuat": "2026-12-08T22:31:39.790Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Selasa, 8 Desember 2026. 246 saham naik; 392 saham turun; 194 tidak berubah; Rp5,62 T total nilai transaksi; Rp11,7 M net beli asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Selasa, 8 Desember 2026. 246 saham naik; 392 saham turun; 194 tidak berubah; Rp5,62 T total nilai transaksi; Rp11,7 M net beli asing (estimasi)",
+  "fbId": "739273872776036_1507478881486285",
+  "tayangAt": "2026-12-09T12:41:06.794Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_monas_08",
@@ -5960,5 +5963,47 @@
   "fbId": "183161251789465_1849561320506569",
   "tayangAt": "2026-12-09T02:11:16.173Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-09_jelasberita_berita_radar-bandar-asing-2026-12-09",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-09",
+  "jenis": "berita",
+  "sumberId": "berita-radar-bandar-asing-2026-12-09",
+  "jadwal": "2026-12-09T12:46:00.000Z",
+  "status": "baru",
+  "caption": "📰 Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari\n\nData JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PWON\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-asing-2026-12-09?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_radar-bandar-asing-2026-12-09\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "berkas": "halaman/2026-12-09/berita-radar-bandar-asing-2026-12-09.jpg",
+  "alt": "Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari. Data JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.",
+  "dibuat": "2026-12-09T12:41:05.311Z"
+ },
+ {
+  "id": "2026-12-09_monas_berita_radar-bandar-asing-2026-12-09",
+  "halaman": "monas",
+  "tglPos": "2026-12-09",
+  "jenis": "berita",
+  "sumberId": "berita-radar-bandar-asing-2026-12-09",
+  "jadwal": "2026-12-09T12:53:00.000Z",
+  "status": "baru",
+  "caption": "📰 Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari\n\nData JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PWON\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-asing-2026-12-09?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_radar-bandar-asing-2026-12-09\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "berkas": "halaman/2026-12-09/berita-radar-bandar-asing-2026-12-09.jpg",
+  "alt": "Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari. Data JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.",
+  "dibuat": "2026-12-09T12:41:05.311Z"
+ },
+ {
+  "id": "2026-12-09_bursasaham_berita_radar-bandar-asing-2026-12-09",
+  "halaman": "bursasaham",
+  "tglPos": "2026-12-09",
+  "jenis": "berita",
+  "sumberId": "berita-radar-bandar-asing-2026-12-09",
+  "jadwal": "2026-12-09T13:00:00.000Z",
+  "status": "baru",
+  "caption": "📰 Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari\n\nData JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PWON\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-asing-2026-12-09?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_radar-bandar-asing-2026-12-09\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "berkas": "halaman/2026-12-09/berita-radar-bandar-asing-2026-12-09.jpg",
+  "alt": "Radar Asing 9 Des 2026: PWON Dibeli Asing 16 Hari Beruntun, JRPT Dilepas 41 Hari. Data JOY per 9 Desember 2026 mencatat setidaknya 15 saham dibeli bersih investor asing minimal 3 hari bursa berturut-turut, dan setidaknya 15 saham dijual bersih asing minimal 3 hari berturut-turut (kapitalisasi ≥ Rp500 M, net 5 hari ≥ Rp1 M). Tabel di bawah memuat hingga 10 saham teratas di masing-masing daftar.",
+  "dibuat": "2026-12-09T12:41:05.311Z"
  }
 ]
