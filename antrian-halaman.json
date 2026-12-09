@@ -5742,12 +5742,15 @@
   "jenis": "ringkasan",
   "sumberId": "asing-beli-2026-12-08",
   "jadwal": "2026-12-09T11:57:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🌏 Asing Paling Banyak Beli · Selasa, 8 Desember 2026\n\nSaham dengan net beli asing terbesar pada Selasa, 8 Desember 2026 (estimasi, nilai transaksi minimal Rp10,0 M):\n1. BBCA Bank Central Asia · net beli asing Rp168 M · harga Rp6.050 (0,0%)\n2. TLKM Telkom Indonesia (Persero) · net beli asing Rp35,0 M · harga Rp2.110 (+1,4%)\n3. MEDC Medco Energi Internasional · net beli asing Rp33,4 M · harga Rp1.260 (+0,4%)\n4. ASII Astra International · net beli asing Rp27,2 M · harga Rp5.675 (+0,4%)\n5. INDF Indofood Sukses Makmur · net beli asing Rp21,1 M · harga Rp7.450 (+2,1%)\n\nArtinya: net asing = lembar net × harga penutupan, jadi hanya perkiraan. Arus asing satu hari belum menunjukkan tren. Lihat periode yang lebih panjang.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#ArusAsing #NetBeliAsing #SahamIndonesia\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 8 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?saham=BBCA&utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-asing-beli&utm_content=jelasberita_asing-beli_2026-12-08#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/jelasberita-10.jpg",
   "dibuat": "2026-12-08T22:31:39.790Z",
-  "alt": "Asing Paling Banyak Beli. Penutupan Selasa, 8 Desember 2026. BBCA Bank Central Asia Rp168 M; TLKM Telkom Indonesia (Persero) Rp35,0 M; MEDC Medco Energi Internasional Rp33,4 M; ASII Astra International Rp27,2 M; INDF Indofood Sukses Makmur Rp21,1 M"
+  "alt": "Asing Paling Banyak Beli. Penutupan Selasa, 8 Desember 2026. BBCA Bank Central Asia Rp168 M; TLKM Telkom Indonesia (Persero) Rp35,0 M; MEDC Medco Energi Internasional Rp33,4 M; ASII Astra International Rp27,2 M; INDF Indofood Sukses Makmur Rp21,1 M",
+  "fbId": "705420199566762_1470796365211462",
+  "tayangAt": "2026-12-09T12:11:06.186Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_jelasberita_11",
