@@ -5606,12 +5606,15 @@
   "jenis": "ringkasan",
   "sumberId": "pemegang-kurang-2026-12-08",
   "jadwal": "2026-12-09T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏦 Pemegang 5% Paling Banyak Mengurangi · Selasa, 8 Desember 2026\n\nPemegang saham di atas 5% yang paling besar nilainya ketika mengurangi lembar pada Senin, 7 Desember 2026 (nilai perkiraan = jumlah lembar × harga penutupan):\n1. NSSS PT SAMUEL SEKURITAS INDONESIA · mengurangi 373,0 juta lembar menjadi 43,78% · nilai perkiraan Rp244 M\n2. RLCO PT SAMUEL SEKURITAS INDONESIA · mengurangi 75,3 juta lembar menjadi 12,08% · nilai perkiraan Rp155 M\n3. GULA PT CIPTADANA SEKURITAS · mengurangi 10,0 juta lembar menjadi 10,56% · nilai perkiraan Rp8,1 M\n4. INPS PT GRAHA INTI GUNA PERSADA · mengurangi 1,3 juta lembar menjadi 58,91% · nilai perkiraan Rp2,1 M\n5. TRIS PT. INTI NUSA DAMAI · mengurangi 8,7 juta lembar menjadi 9,27% · nilai perkiraan Rp1,3 M\n\nArtinya: laporan pemegang di atas 5% menunjukkan siapa yang menambah atau mengurangi kepemilikan. Itu belum tentu diikuti kenaikan atau penurunan harga, dan bisa juga berasal dari restrukturisasi atau perpindahan antar entitas yang sama.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#PemegangSaham #KSEI #SahamIndonesia\n\nSumber: laporan kepemilikan pemegang di atas 5% (data JOY) dan harga penutupan BEI, diolah JOY. Data per 8 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?saham=NSSS&utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-pemegang-kurang&utm_content=jelasberita_pemegang-kurang_2026-12-08#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/jelasberita-02.jpg",
   "dibuat": "2026-12-08T22:31:39.790Z",
-  "alt": "Pemegang 5% Paling Banyak Mengurangi. Penutupan Selasa, 8 Desember 2026. NSSS PT SAMUEL SEKURITAS INDONESIA −373,0 juta lembar; RLCO PT SAMUEL SEKURITAS INDONESIA −75,3 juta lembar; GULA PT CIPTADANA SEKURITAS −10,0 juta lembar; INPS PT GRAHA INTI GUNA PERSADA −1,3 juta lembar; TRIS PT. INTI NUSA DAMAI −8,7 juta lembar"
+  "alt": "Pemegang 5% Paling Banyak Mengurangi. Penutupan Selasa, 8 Desember 2026. NSSS PT SAMUEL SEKURITAS INDONESIA −373,0 juta lembar; RLCO PT SAMUEL SEKURITAS INDONESIA −75,3 juta lembar; GULA PT CIPTADANA SEKURITAS −10,0 juta lembar; INPS PT GRAHA INTI GUNA PERSADA −1,3 juta lembar; TRIS PT. INTI NUSA DAMAI −8,7 juta lembar",
+  "fbId": "705420199566762_1470347531923012",
+  "tayangAt": "2026-12-09T02:11:16.173Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_jelasberita_03",
@@ -5889,12 +5892,15 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-tarik-tambang-2026-11",
   "jadwal": "2026-12-09T01:53:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #SMIL\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-tarik-tambang-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_radar-bandar-tarik-tambang-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/berita-radar-bandar-tarik-tambang-2026-11.jpg",
   "alt": "Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.",
-  "dibuat": "2026-12-09T01:41:03.267Z"
+  "dibuat": "2026-12-09T01:41:03.267Z",
+  "fbId": "739273872776036_1506988498201990",
+  "tayangAt": "2026-12-09T02:11:16.173Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_bursasaham_berita_radar-bandar-tarik-tambang-2026-11",
@@ -5903,11 +5909,14 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-tarik-tambang-2026-11",
   "jadwal": "2026-12-09T02:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #SMIL\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-tarik-tambang-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_radar-bandar-tarik-tambang-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/berita-radar-bandar-tarik-tambang-2026-11.jpg",
   "alt": "Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.",
-  "dibuat": "2026-12-09T01:41:03.267Z"
+  "dibuat": "2026-12-09T01:41:03.267Z",
+  "fbId": "183161251789465_1849561320506569",
+  "tayangAt": "2026-12-09T02:11:16.173Z",
+  "komentar_ok": true
  }
 ]
