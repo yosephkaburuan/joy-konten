@@ -5780,12 +5780,15 @@
   "jenis": "ringkasan",
   "sumberId": "pemegang-tambah-2026-12-08",
   "jadwal": "2026-12-09T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏦 Pemegang 5% Paling Banyak Menambah · Selasa, 8 Desember 2026\n\nPemegang saham di atas 5% yang paling besar nilainya ketika menambah lembar pada Senin, 7 Desember 2026 (nilai perkiraan = jumlah lembar × harga penutupan):\n1. HERO Mulgrave Corporation B.V. · menambah 2,66 miliar lembar menjadi 63,59% · nilai perkiraan Rp841 M\n2. GOTO PT GOTO GOJEK TOKOPEDIA TBK · menambah 400,0 juta lembar menjadi 7,01% · nilai perkiraan Rp10,4 M\n3. KPIG PT MNC ASIA HOLDING TBK · menambah 344,6 juta lembar menjadi 11,28% · nilai perkiraan Rp9,3 M\n4. GULA AMAN RESOURCES INDONESIA PT · menambah 10,0 juta lembar menjadi 43,28% · nilai perkiraan Rp8,1 M\n5. JECX SARANA MEDITAMA METROPOLITAN TBK PT · menambah 4,0 juta lembar menjadi 35,87% · nilai perkiraan Rp3,7 M\n\nArtinya: laporan pemegang di atas 5% menunjukkan siapa yang menambah atau mengurangi kepemilikan. Itu belum tentu diikuti kenaikan atau penurunan harga, dan bisa juga berasal dari restrukturisasi atau perpindahan antar entitas yang sama.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#PemegangSaham #KSEI #SahamIndonesia\n\nSumber: laporan kepemilikan pemegang di atas 5% (data JOY) dan harga penutupan BEI, diolah JOY. Data per 8 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?saham=HERO&utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-pemegang-tambah&utm_content=monas_pemegang-tambah_2026-12-08#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/monas-02.jpg",
   "dibuat": "2026-12-08T22:31:39.790Z",
-  "alt": "Pemegang 5% Paling Banyak Menambah. Penutupan Selasa, 8 Desember 2026. HERO Mulgrave Corporation B.V. +2,66 miliar lembar; GOTO PT GOTO GOJEK TOKOPEDIA TBK +400,0 juta lembar; KPIG PT MNC ASIA HOLDING TBK +344,6 juta lembar; GULA AMAN RESOURCES INDONESIA PT +10,0 juta lembar; JECX SARANA MEDITAMA METROPOLITAN TBK PT +4,0 juta lembar"
+  "alt": "Pemegang 5% Paling Banyak Menambah. Penutupan Selasa, 8 Desember 2026. HERO Mulgrave Corporation B.V. +2,66 miliar lembar; GOTO PT GOTO GOJEK TOKOPEDIA TBK +400,0 juta lembar; KPIG PT MNC ASIA HOLDING TBK +344,6 juta lembar; GULA AMAN RESOURCES INDONESIA PT +10,0 juta lembar; JECX SARANA MEDITAMA METROPOLITAN TBK PT +4,0 juta lembar",
+  "fbId": "739273872776036_1507013454866161",
+  "tayangAt": "2026-12-09T02:41:08.085Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_monas_03",
@@ -5878,12 +5881,15 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-tarik-tambang-2026-11",
   "jadwal": "2026-12-09T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.\n\nTerbit 9 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #SMIL\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-tarik-tambang-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_radar-bandar-tarik-tambang-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-09/berita-radar-bandar-tarik-tambang-2026-11.jpg",
   "alt": "Tarik Tambang Bandar Nov 2026: 12+ Saham Diperebutkan, SMIL Paling Ketat. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 12 saham berkapitalisasi ≥ Rp1 T di mana satu pemegang besar menambah minimal 0,3 poin sementara pemegang besar lain mengurangi minimal 0,3 poin.",
-  "dibuat": "2026-12-09T01:41:03.267Z"
+  "dibuat": "2026-12-09T01:41:03.267Z",
+  "fbId": "705420199566762_1470372701920495",
+  "tayangAt": "2026-12-09T02:41:08.085Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-09_monas_berita_radar-bandar-tarik-tambang-2026-11",
