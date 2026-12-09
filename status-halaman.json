@@ -66,7 +66,12 @@
   "edu-cara-membuka-rekening-saham-04": "2026-12-09",
   "edu-cum-date-ex-date-dividen-04": "2026-12-09",
   "edu-free-float-saham-04": "2026-12-09",
-  "edu-laporan-kepemilikan-saham-5-persen-04": "2026-12-09"
+  "edu-laporan-kepemilikan-saham-5-persen-04": "2026-12-09",
+  "edu-lot-fraksi-harga-ara-arb-04": "2026-12-10",
+  "edu-manajemen-risiko-saham-pemula-04": "2026-12-10",
+  "edu-pajak-dan-biaya-transaksi-saham-04": "2026-12-10",
+  "edu-right-issue-stock-split-buyback-04": "2026-12-10",
+  "edu-apa-itu-ihsg-lq45-idx30-05": "2026-12-10"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -205,7 +210,17 @@
   "pemegang-tambah-2026-12-08": "monas",
   "naik-2026-12-08": "monas",
   "gambaran-2026-12-08": "monas",
-  "aktif-IDXBASIC-2026-12-08": "monas"
+  "aktif-IDXBASIC-2026-12-08": "monas",
+  "gambaran-2026-12-09": "jelasberita",
+  "aktif-IDXBASIC-2026-12-09": "jelasberita",
+  "beruntun-2026-12-09": "jelasberita",
+  "aktif-IDXINFRA-2026-12-09": "jelasberita",
+  "asing-beli-2026-12-09": "jelasberita",
+  "aktif-IDXENERGY-2026-12-09": "jelasberita",
+  "asing-jual-2026-12-09": "monas",
+  "f-mc-IDXNONCYC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
+  "naik-2026-12-09": "monas",
+  "pemegang-tambah-2026-12-09": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -266,7 +281,12 @@
   "PSAB": "2026-12-07",
   "DOID": "2026-12-09",
   "ITMG": "2026-12-09",
-  "PACK": "2026-12-09"
+  "PACK": "2026-12-09",
+  "EMAS": "2026-12-10",
+  "DEWA": "2026-12-10",
+  "BMRI": "2026-12-10",
+  "HMSP": "2026-12-10",
+  "PART": "2026-12-10"
  },
  "berita": {
   "jelasberita:saham-bbca-harga-2026-12-04": "2026-12-06",
