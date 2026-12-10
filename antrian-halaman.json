@@ -6222,12 +6222,15 @@
   "jenis": "ringkasan",
   "sumberId": "asing-jual-2026-12-09",
   "jadwal": "2026-12-10T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🌏 Asing Paling Banyak Jual · Rabu, 9 Desember 2026\n\nSaham dengan net jual asing terbesar pada Rabu, 9 Desember 2026 (estimasi, nilai transaksi minimal Rp10,0 M):\n1. BREN Barito Renewables Energy · net jual asing Rp57,7 M · harga Rp2.690 (−1,8%)\n2. BRMS Bumi Resources Minerals · net jual asing Rp53,1 M · harga Rp284 (−6,6%)\n3. BBCA Bank Central Asia · net jual asing Rp51,5 M · harga Rp5.875 (−2,9%)\n4. DEWA Darma Henwa · net jual asing Rp39,6 M · harga Rp266 (−6,3%)\n5. BUMI Bumi Resources · net jual asing Rp37,1 M · harga Rp139 (−5,4%)\n\nArtinya: net asing = lembar net × harga penutupan, jadi hanya perkiraan. \"Asing\" adalah kategori rekening, dan bisa ikut penyeimbangan indeks, bukan semata kondisi perusahaan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#ArusAsing #NetJualAsing #SahamIndonesia\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 9 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Rabu, 9 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-09?utm_source=facebook&utm_medium=social&utm_campaign=harian-asing-jual&utm_content=monas_asing-jual_2026-12-09\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-10/monas-02.jpg",
   "dibuat": "2026-12-09T22:31:37.261Z",
-  "alt": "Asing Paling Banyak Jual. Penutupan Rabu, 9 Desember 2026. BREN Barito Renewables Energy −Rp57,7 M; BRMS Bumi Resources Minerals −Rp53,1 M; BBCA Bank Central Asia −Rp51,5 M; DEWA Darma Henwa −Rp39,6 M; BUMI Bumi Resources −Rp37,1 M"
+  "alt": "Asing Paling Banyak Jual. Penutupan Rabu, 9 Desember 2026. BREN Barito Renewables Energy −Rp57,7 M; BRMS Bumi Resources Minerals −Rp53,1 M; BBCA Bank Central Asia −Rp51,5 M; DEWA Darma Henwa −Rp39,6 M; BUMI Bumi Resources −Rp37,1 M",
+  "fbId": "739273872776036_1508122064755300",
+  "tayangAt": "2026-12-10T03:11:08.283Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-10_monas_03",
@@ -6473,12 +6476,15 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-bandar-kabur-2026-11",
   "jadwal": "2026-12-10T02:16:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).\n\nTerbit 10 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #MAPB\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-bandar-kabur-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_radar-bandar-bandar-kabur-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-10/berita-radar-bandar-bandar-kabur-2026-11.jpg",
   "alt": "Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).",
-  "dibuat": "2026-12-10T01:26:20.386Z"
+  "dibuat": "2026-12-10T01:26:20.386Z",
+  "fbId": "705420199566762_1471460411811724",
+  "tayangAt": "2026-12-10T03:11:08.283Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-10_monas_berita_radar-bandar-bandar-kabur-2026-11",
