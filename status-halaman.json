@@ -71,7 +71,12 @@
   "edu-manajemen-risiko-saham-pemula-04": "2026-12-10",
   "edu-pajak-dan-biaya-transaksi-saham-04": "2026-12-10",
   "edu-right-issue-stock-split-buyback-04": "2026-12-10",
-  "edu-apa-itu-ihsg-lq45-idx30-05": "2026-12-10"
+  "edu-apa-itu-ihsg-lq45-idx30-05": "2026-12-10",
+  "edu-apa-itu-saham-hsc-05": "2026-12-11",
+  "edu-arti-per-pbv-roe-der-05": "2026-12-11",
+  "edu-cara-melihat-pemegang-saham-05": "2026-12-11",
+  "edu-cara-membaca-moving-average-05": "2026-12-11",
+  "edu-cara-membaca-skor-joy-05": "2026-12-11"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -220,7 +225,17 @@
   "asing-jual-2026-12-09": "monas",
   "f-mc-IDXNONCYC-sesuaiperiodeworkbookq32026cheatsheetupdate27nov2026xlsx": "monas",
   "naik-2026-12-09": "monas",
-  "pemegang-tambah-2026-12-09": "monas"
+  "pemegang-tambah-2026-12-09": "monas",
+  "gambaran-2026-12-10": "jelasberita",
+  "aktif-IDXBASIC-2026-12-10": "jelasberita",
+  "beruntun-2026-12-10": "jelasberita",
+  "aktif-IDXENERGY-2026-12-10": "jelasberita",
+  "asing-beli-2026-12-10": "jelasberita",
+  "pemegang-tambah-2026-12-10": "jelasberita",
+  "asing-jual-2026-12-10": "monas",
+  "naik-IDXENERGY-2026-12-10": "monas",
+  "naik-2026-12-10": "monas",
+  "pemegang-kurang-2026-12-10": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -286,7 +301,12 @@
   "DEWA": "2026-12-10",
   "BMRI": "2026-12-10",
   "HMSP": "2026-12-10",
-  "PART": "2026-12-10"
+  "PART": "2026-12-10",
+  "PKPK": "2026-12-11",
+  "TEBE": "2026-12-11",
+  "COIN": "2026-12-11",
+  "ENRG": "2026-12-11",
+  "JSMR": "2026-12-11"
  },
  "berita": {
   "jelasberita:saham-bbca-harga-2026-12-04": "2026-12-06",
