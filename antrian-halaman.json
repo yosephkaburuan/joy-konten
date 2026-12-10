@@ -6048,12 +6048,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-09",
   "jadwal": "2026-12-10T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Rabu, 9 Desember 2026\n\nIHSG ditutup turun 1,68% di 5.263 pada Rabu, 9 Desember 2026. Dari 833 saham yang diperdagangkan: 117 naik, 585 turun, 131 tidak berubah. Total nilai transaksi Rp5,59 T. Asing net jual Rp217 M (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham dan Ringkasan Indeks BEI) diolah JOY. Data per 9 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Rabu, 9 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-09?utm_source=facebook&utm_medium=social&utm_campaign=harian-gambaran&utm_content=jelasberita_gambaran_2026-12-09\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-10/jelasberita-02.jpg",
   "dibuat": "2026-12-09T22:31:37.261Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Rabu, 9 Desember 2026. IHSG ditutup di 5.263 −1,68%; 117 saham naik; 585 saham turun; 131 tidak berubah; Rp5,59 T total nilai transaksi; Rp217 M net jual asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Rabu, 9 Desember 2026. IHSG ditutup di 5.263 −1,68%; 117 saham naik; 585 saham turun; 131 tidak berubah; Rp5,59 T total nilai transaksi; Rp217 M net jual asing (estimasi)",
+  "fbId": "705420199566762_1471440735147025",
+  "tayangAt": "2026-12-10T02:41:06.680Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-10_jelasberita_03",
@@ -6484,12 +6487,15 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-bandar-kabur-2026-11",
   "jadwal": "2026-12-10T02:23:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).\n\nTerbit 10 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #MAPB\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-bandar-kabur-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_radar-bandar-bandar-kabur-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-10/berita-radar-bandar-bandar-kabur-2026-11.jpg",
   "alt": "Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).",
-  "dibuat": "2026-12-10T01:26:20.386Z"
+  "dibuat": "2026-12-10T01:26:20.386Z",
+  "fbId": "739273872776036_1508101624757344",
+  "tayangAt": "2026-12-10T02:41:06.680Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-10_bursasaham_berita_radar-bandar-bandar-kabur-2026-11",
@@ -6498,11 +6504,14 @@
   "jenis": "berita",
   "sumberId": "berita-radar-bandar-bandar-kabur-2026-11",
   "jadwal": "2026-12-10T02:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin\n\nData KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).\n\nTerbit 10 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #MAPB\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/radar-bandar-bandar-kabur-2026-11?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_radar-bandar-bandar-kabur-2026-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-10/berita-radar-bandar-bandar-kabur-2026-11.jpg",
   "alt": "Bandar Kabur Nov 2026: 15+ Saham Ditinggal Pemegang Besar, MAPB −72,0 Poin. Data KSEI periode 30 Okt 2026 → 30 Nov 2026 mencatat setidaknya 15 saham berkapitalisasi ≥ Rp1 T yang porsi pemegang besarnya turun total minimal 0,5 poin (mengurangi atau keluar dari daftar >1%).",
-  "dibuat": "2026-12-10T01:26:20.386Z"
+  "dibuat": "2026-12-10T01:26:20.386Z",
+  "fbId": "183161251789465_1850949380367763",
+  "tayangAt": "2026-12-10T02:41:06.680Z",
+  "komentar_ok": true
  }
 ]
