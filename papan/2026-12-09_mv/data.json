@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-09",
+ "asof": "Data per 9 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 373,0 jt lbr · ≈ Rp248 M",
+   "▼ Kurang",
+   "7 Des"
+  ],
+  [
+   "RLCO",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 75,3 jt lbr · ≈ Rp157 M",
+   "▼ Kurang",
+   "7 Des"
+  ],
+  [
+   "POLA",
+   "POOL ADVISTA INDONESIA TBK",
+   "Mengurangi 1,10 miliar lbr · ≈ Rp104 M",
+   "▼ Kurang",
+   "3 Des"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+17 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
