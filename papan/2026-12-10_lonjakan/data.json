@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-10",
+ "asof": "Data per 10 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "HEAL",
+   "v": "10,4×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp560 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "CSMI",
+   "v": "+16,1%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "MGLV",
+   "v": "−8,0%"
+  }
+ ],
+ "rows": [
+  [
+   "HE",
+   "HEAL Medikaloka Hermina",
+   "Transaksi Rp39 M · rata-rata 19 hari Rp3,7 M",
+   "10,4×",
+   "dari rata-rata",
+   "Harga +11,2%"
+  ],
+  [
+   "IA",
+   "IATA MNC Energy Investments",
+   "Transaksi Rp24 M · rata-rata 19 hari Rp6,5 M",
+   "3,7×",
+   "dari rata-rata",
+   "Harga +7,9%"
+  ],
+  [
+   "ST",
+   "STRK Lovina Beach Brewery",
+   "Transaksi Rp13 M · rata-rata 19 hari Rp3,6 M",
+   "3,5×",
+   "dari rata-rata",
+   "Harga −5,4%"
+  ],
+  [
+   "MK",
+   "MKAP Multikarya Asia Pasifik Raya",
+   "Transaksi Rp13 M · rata-rata 19 hari Rp3,7 M",
+   "3,4×",
+   "dari rata-rata",
+   "Harga +2,2%"
+  ],
+  [
+   "TE",
+   "TEBE Dana Brata Luhur",
+   "Transaksi Rp41 M · rata-rata 19 hari Rp15 M",
+   "2,8×",
+   "dari rata-rata",
+   "Harga +10,7%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 10 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 10 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}

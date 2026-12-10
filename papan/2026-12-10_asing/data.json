@@ -1,0 +1,77 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-10",
+ "asof": "Data per 10 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp616 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BMRI",
+   "v": "−Rp377 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "11 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "22 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "10 Des +Rp225 M · 20 hari +Rp2,1 T",
+   "+Rp616 M",
+   "5 hari",
+   "Harga +1,3%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "10 Des +Rp23 M · 20 hari −Rp570 M",
+   "+Rp217 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga +1,4%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "10 Des −Rp8,7 M · 20 hari +Rp628 M",
+   "+Rp157 M",
+   "5 hari",
+   "Harga +1,8%"
+  ],
+  [
+   "GO",
+   "GOTO GoTo Gojek Tokopedia",
+   "10 Des −Rp11 M · 20 hari −Rp213 M",
+   "+Rp134 M",
+   "5 hari",
+   "Harga −3,7%"
+  ],
+  [
+   "ME",
+   "MEDC Medco Energi Internasional",
+   "10 Des +Rp22 M · 20 hari +Rp159 M",
+   "+Rp93 M",
+   "5 hari",
+   "9 hari beruntun",
+   "Harga −2,0%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (4 Des – 10 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
