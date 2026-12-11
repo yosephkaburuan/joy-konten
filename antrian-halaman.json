@@ -6592,12 +6592,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-10",
   "jadwal": "2026-12-11T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Kamis, 10 Desember 2026\n\nIHSG ditutup naik 0,95% di 5.312 pada Kamis, 10 Desember 2026. Dari 830 saham yang diperdagangkan: 391 naik, 239 turun, 200 tidak berubah. Total nilai transaksi Rp5,44 T. Asing net jual Rp180 M (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham dan Ringkasan Indeks BEI) diolah JOY. Data per 10 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Kamis, 10 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=harian-gambaran&utm_content=jelasberita_gambaran_2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/jelasberita-02.jpg",
   "dibuat": "2026-12-10T22:31:51.350Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Kamis, 10 Desember 2026. IHSG ditutup di 5.312 +0,95%; 391 saham naik; 239 saham turun; 200 tidak berubah; Rp5,44 T total nilai transaksi; Rp180 M net jual asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Kamis, 10 Desember 2026. IHSG ditutup di 5.312 +0,95%; 391 saham naik; 239 saham turun; 200 tidak berubah; Rp5,44 T total nilai transaksi; Rp180 M net jual asing (estimasi)",
+  "fbId": "705420199566762_1472504435040655",
+  "tayangAt": "2026-12-11T02:41:05.833Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_jelasberita_03",
@@ -7028,12 +7031,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptba-laba-2026-12-10",
   "jadwal": "2026-12-11T02:23:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025\n\nBukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).\n\nTerbit 11 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTBA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptba-laba-2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_saham-ptba-laba-2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/berita-saham-ptba-laba-2026-12-10.jpg",
   "alt": "Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025. Bukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).",
-  "dibuat": "2026-12-11T00:11:07.842Z"
+  "dibuat": "2026-12-11T00:11:07.842Z",
+  "fbId": "739273872776036_1509182611315912",
+  "tayangAt": "2026-12-11T02:41:05.833Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_bursasaham_berita_saham-ptba-laba-2026-12-10",
@@ -7042,12 +7048,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptba-laba-2026-12-10",
   "jadwal": "2026-12-11T02:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025\n\nBukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).\n\nTerbit 11 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTBA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptba-laba-2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-ptba-laba-2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/berita-saham-ptba-laba-2026-12-10.jpg",
   "alt": "Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025. Bukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).",
-  "dibuat": "2026-12-11T00:11:07.842Z"
+  "dibuat": "2026-12-11T00:11:07.842Z",
+  "fbId": "183161251789465_1852261300236571",
+  "tayangAt": "2026-12-11T02:41:05.833Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_jelasberita_berita_saham-unvr-bisnis-valuasi-2026-12-10",
