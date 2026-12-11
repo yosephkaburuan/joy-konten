@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-10",
+ "asof": "Data per 10 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 564,5 jt lbr · ≈ Rp390 M",
+   "▼ Kurang",
+   "10 Des"
+  ],
+  [
+   "MPRO",
+   "Investor perorangan",
+   "Mengurangi 30,0 jt lbr · ≈ Rp343 M",
+   "▼ Kurang",
+   "10 Des"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 373,0 jt lbr · ≈ Rp248 M",
+   "▼ Kurang",
+   "7 Des"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+14 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
