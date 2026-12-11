@@ -6786,12 +6786,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-ENRG-2026-12-10",
   "jadwal": "2026-12-11T04:39:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat ENRG · Jumat, 11 Desember 2026\n\nENRG · Energi Mega Persada Tbk.\n\nKinerja bisnis campuran, harga bergerak datar dan transaksi sepi.\nSejak penutupan 9 Des: harga naik 2,3%.\n\nYang baru berubah:\n• Harga turun 7,1% dalam 5 sesi (s.d. 10 Des 2026)\n• Pengendali Bakrie Kalila Investment, PT mengurangi porsi 6,01 poin persentase (akhir Nov 2026 dibanding akhir Okt 2026)\n• Laba bersih naik 15% (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 14,9% (Rp1,5 T → Rp1,7 T).\n⚠️ Marjin bersih turun dari 18,4% ke 17,1%: kenaikan laba datang dari pendapatan, bukan efisiensi.\n⚠️ PBV 1,31× di atas median historisnya 0,52×.\n\nHarga 12,7% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp750 (2 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp625 per 10 Des.\n\nData: harga 10 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #ENRG #AnalisaSaham",
   "komentar": "Ringkasan lengkap ENRG (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=ENRG&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_ENRG_2026-12-10#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/monas-03.jpg",
   "dibuat": "2026-12-10T22:31:51.350Z",
-  "alt": "Ringkasan Cepat ENRG. Kinerja bisnis campuran, harga bergerak datar dan transaksi sepi."
+  "alt": "Ringkasan Cepat ENRG. Kinerja bisnis campuran, harga bergerak datar dan transaksi sepi.",
+  "fbId": "739273872776036_1509284071305766",
+  "tayangAt": "2026-12-11T05:11:05.719Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_monas_04",
@@ -7176,12 +7179,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-smcb-harga-2026-12-10",
   "jadwal": "2026-12-11T04:16:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham SMCB Stagnan di Rp775 (10 Des 2026): Asing & Pemegang Besar Solusi Bangun Indonesia\n\nSaham Solusi Bangun Indonesia (SMCB) ditutup stagnan di Rp775 pada 10 Desember 2026. Asing mencatat net beli Rp0 dalam 5 hari. Pemegang saham terbesar SMCB menurut KSEI 30 November 2026: PT Semen Indonesia (Persero) TBK (83,52%).\n\nTerbit 11 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #SMCB\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-smcb-harga-2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-smcb-harga-2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/berita-saham-smcb-harga-2026-12-10.jpg",
   "alt": "Saham SMCB Stagnan di Rp775 (10 Des 2026): Asing & Pemegang Besar Solusi Bangun Indonesia. Saham Solusi Bangun Indonesia (SMCB) ditutup stagnan di Rp775 pada 10 Desember 2026. Asing mencatat net beli Rp0 dalam 5 hari. Pemegang saham terbesar SMCB menurut KSEI 30 November 2026: PT Semen Indonesia (Persero) TBK (83,52%).",
-  "dibuat": "2026-12-11T00:11:07.842Z"
+  "dibuat": "2026-12-11T00:11:07.842Z",
+  "fbId": "705420199566762_1472608625030236",
+  "tayangAt": "2026-12-11T05:11:05.719Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_monas_berita_saham-smcb-harga-2026-12-10",
