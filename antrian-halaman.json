@@ -6766,12 +6766,15 @@
   "jenis": "ringkasan",
   "sumberId": "asing-jual-2026-12-10",
   "jadwal": "2026-12-11T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🌏 Asing Paling Banyak Jual · Kamis, 10 Desember 2026\n\nSaham dengan net jual asing terbesar pada Kamis, 10 Desember 2026 (estimasi, nilai transaksi minimal Rp10,0 M):\n1. BMRI Bank Mandiri (Persero) · net jual asing Rp212 M · harga Rp3.900 (−0,8%)\n2. BBRI Bank Rakyat Indonesia (Persero) · net jual asing Rp61,1 M · harga Rp3.010 (+0,3%)\n3. BREN Barito Renewables Energy · net jual asing Rp61,0 M · harga Rp2.850 (+5,9%)\n4. AADI Adaro Andalan Indonesia · net jual asing Rp36,7 M · harga Rp9.350 (+2,7%)\n5. ANTM Aneka Tambang · net jual asing Rp30,9 M · harga Rp2.740 (−0,7%)\n\nArtinya: net asing = lembar net × harga penutupan, jadi hanya perkiraan. \"Asing\" adalah kategori rekening, dan bisa ikut penyeimbangan indeks, bukan semata kondisi perusahaan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#ArusAsing #NetJualAsing #SahamIndonesia\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 10 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Kamis, 10 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=harian-asing-jual&utm_content=monas_asing-jual_2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/monas-02.jpg",
   "dibuat": "2026-12-10T22:31:51.350Z",
-  "alt": "Asing Paling Banyak Jual. Penutupan Kamis, 10 Desember 2026. BMRI Bank Mandiri (Persero) −Rp212 M; BBRI Bank Rakyat Indonesia (Persero) −Rp61,1 M; BREN Barito Renewables Energy −Rp61,0 M; AADI Adaro Andalan Indonesia −Rp36,7 M; ANTM Aneka Tambang −Rp30,9 M"
+  "alt": "Asing Paling Banyak Jual. Penutupan Kamis, 10 Desember 2026. BMRI Bank Mandiri (Persero) −Rp212 M; BBRI Bank Rakyat Indonesia (Persero) −Rp61,1 M; BREN Barito Renewables Energy −Rp61,0 M; AADI Adaro Andalan Indonesia −Rp36,7 M; ANTM Aneka Tambang −Rp30,9 M",
+  "fbId": "739273872776036_1509203467980493",
+  "tayangAt": "2026-12-11T03:11:09.944Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_monas_03",
@@ -7017,12 +7020,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptba-laba-2026-12-10",
   "jadwal": "2026-12-11T02:16:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025\n\nBukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).\n\nTerbit 11 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTBA\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptba-laba-2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-ptba-laba-2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/berita-saham-ptba-laba-2026-12-10.jpg",
   "alt": "Laba Bukit Asam (PTBA) 2026*: Rp5,88 T, Naik 100,71% dari 2025. Bukit Asam (PTBA) mencatat laba bersih Rp5,88 T pada tahun 2026 (disetahunkan dari Q3 2026), naik 100,71% dibanding 2025 (Rp2,93 T). Pendapatan Rp46,94 T. Pemegang saham terbesar PTBA menurut KSEI 30 November 2026: Perusahaan Perseroan (Persero) PT Mineral Industri Indonesia (65,93%).",
-  "dibuat": "2026-12-11T00:11:07.842Z"
+  "dibuat": "2026-12-11T00:11:07.842Z",
+  "fbId": "705420199566762_1472529798371452",
+  "tayangAt": "2026-12-11T03:11:09.944Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_monas_berita_saham-ptba-laba-2026-12-10",
@@ -7093,12 +7099,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-unvr-bisnis-valuasi-2026-12-10",
   "jadwal": "2026-12-11T03:10:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Saham UNVR (Unilever Indonesia): Pendapatan +4,31% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Unilever Indonesia (UNVR) pada 2025 tercatat Rp31,94 T, dibanding Rp30,62 T pada 2024. Perubahannya +4,31% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 10 Desember 2026, saham UNVR ditutup Rp1.605 (+1,60%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 11 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #UNVR\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-unvr-bisnis-valuasi-2026-12-10?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-unvr-bisnis-valuasi-2026-12-10\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-11/berita-saham-unvr-bisnis-valuasi-2026-12-10.jpg",
   "alt": "Saham UNVR (Unilever Indonesia): Pendapatan +4,31% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Unilever Indonesia (UNVR) pada 2025 tercatat Rp31,94 T, dibanding Rp30,62 T pada 2024. Perubahannya +4,31% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 10 Desember 2026, saham UNVR ditutup Rp1.605 (+1,60%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
-  "dibuat": "2026-12-11T00:11:07.842Z"
+  "dibuat": "2026-12-11T00:11:07.842Z",
+  "fbId": "183161251789465_1852284680234233",
+  "tayangAt": "2026-12-11T03:11:09.944Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-11_jelasberita_berita_saham-bbri-bisnis-valuasi-2026-12-10",
