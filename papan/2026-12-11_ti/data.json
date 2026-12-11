@@ -1,0 +1,41 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-11",
+ "asof": "Sesi Senin, 14 Desember 2026 · data penutupan 11 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Senin, 14 Desember 2026 · data penutupan 11 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "INDF",
+   "▲ 2,3%",
+   "Beli 7.450–7.550"
+  ],
+  [
+   "BUY",
+   "JARR",
+   "▲ 4,9%",
+   "Beli 2.430–2.490"
+  ],
+  [
+   "SPEC",
+   "PANI",
+   "▲ 4,2%"
+  ],
+  [
+   "SPEC",
+   "UVCR",
+   "▲ 5,9%"
+  ],
+  [
+   "SPEC",
+   "SMIL",
+   "▲ 6,2%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-11",
+ "asof": "Data per 11 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "TEBE",
+   "v": "16,4×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BMRI",
+   "v": "Rp677 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "JARR",
+   "v": "+10,2%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "NAYZ",
+   "v": "−8,7%"
+  }
+ ],
+ "rows": [
+  [
+   "TE",
+   "TEBE Dana Brata Luhur",
+   "Transaksi Rp258 M · rata-rata 19 hari Rp16 M",
+   "16,4×",
+   "dari rata-rata",
+   "Harga −2,0%"
+  ],
+  [
+   "BY",
+   "BYAN Bayan Resources",
+   "Transaksi Rp109 M · rata-rata 19 hari Rp8,4 M",
+   "12,9×",
+   "dari rata-rata",
+   "Harga −4,8%"
+  ],
+  [
+   "JA",
+   "JARR Jhonlin Agro Raya",
+   "Transaksi Rp134 M · rata-rata 19 hari Rp11 M",
+   "11,9×",
+   "dari rata-rata",
+   "Harga +10,2%"
+  ],
+  [
+   "AS",
+   "ASLI Asri Karya Lestari",
+   "Transaksi Rp96 M · rata-rata 19 hari Rp10 M",
+   "9,5×",
+   "dari rata-rata",
+   "Harga −1,9%"
+  ],
+  [
+   "DO",
+   "DOID BUMA Internasional Grup",
+   "Transaksi Rp72 M · rata-rata 19 hari Rp8,7 M",
+   "8,3×",
+   "dari rata-rata",
+   "Harga +2,4%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 11 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}
