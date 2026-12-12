@@ -7289,12 +7289,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-11",
   "jadwal": "2026-12-12T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Jumat, 11 Desember 2026\n\nIHSG ditutup turun 2,22% di 5.194 pada Jumat, 11 Desember 2026. Dari 834 saham yang diperdagangkan: 128 naik, 554 turun, 152 tidak berubah. Total nilai transaksi Rp6,62 T. Asing net jual Rp1,04 T (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham dan Ringkasan Indeks BEI) diolah JOY. Data per 11 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 11 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-11?utm_source=facebook&utm_medium=social&utm_campaign=harian-gambaran&utm_content=jelasberita_gambaran_2026-12-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-12/jelasberita-02.jpg",
   "dibuat": "2026-12-11T22:31:40.830Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Jumat, 11 Desember 2026. IHSG ditutup di 5.194 −2,22%; 128 saham naik; 554 saham turun; 152 tidak berubah; Rp6,62 T total nilai transaksi; Rp1,04 T net jual asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Jumat, 11 Desember 2026. IHSG ditutup di 5.194 −2,22%; 128 saham naik; 554 saham turun; 152 tidak berubah; Rp6,62 T total nilai transaksi; Rp1,04 T net jual asing (estimasi)",
+  "fbId": "705420199566762_1473544411603324",
+  "tayangAt": "2026-12-12T02:11:08.606Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-12_jelasberita_03",
