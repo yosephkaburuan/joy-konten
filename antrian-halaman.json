@@ -7731,12 +7731,15 @@
   "jenis": "ringkasan",
   "sumberId": "sektor-2026-12-11",
   "jadwal": "2026-12-13T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🧭 Sektor Paling Kuat dan Paling Lemah · Jumat, 11 Desember 2026\n\nPerubahan harga rata-rata per sektor pada penutupan Jumat, 11 Desember 2026, tiga sektor tertinggi dan tiga terendah:\n▲ Konsumer Primer · +1,4% · nilai transaksi Rp550 M\n▲ Infrastruktur · −0,7% · nilai transaksi Rp428 M\n▲ Energi · −2,9% · nilai transaksi Rp1,38 T\n▼ Keuangan · −3,1% · nilai transaksi Rp1,97 T\n▼ Konsumer Non-Primer · −4,1% · nilai transaksi Rp130 M\n▼ Bahan Baku · −4,6% · nilai transaksi Rp1,08 T\n\nArtinya: angka sektor dihitung JOY dari rata-rata perubahan harga saham likuid di sektor itu, ditimbang nilai transaksi. Ini ukuran JOY, bukan indeks sektoral resmi BEI.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#RotasiSektor #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 11 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 11 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-11?utm_source=facebook&utm_medium=social&utm_campaign=harian-sektor&utm_content=jelasberita_sektor_2026-12-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-13/jelasberita-02.jpg",
   "dibuat": "2026-12-12T22:31:37.158Z",
-  "alt": "Sektor Paling Kuat dan Paling Lemah. Penutupan Jumat, 11 Desember 2026. Konsumer Primer 16 saham likuid +1,4%; Infrastruktur 8 saham likuid −0,7%; Energi 23 saham likuid −2,9%; Keuangan 5 saham likuid −3,1%; Konsumer Non-Primer 5 saham likuid −4,1%; Bahan Baku 17 saham likuid −4,6%"
+  "alt": "Sektor Paling Kuat dan Paling Lemah. Penutupan Jumat, 11 Desember 2026. Konsumer Primer 16 saham likuid +1,4%; Infrastruktur 8 saham likuid −0,7%; Energi 23 saham likuid −2,9%; Keuangan 5 saham likuid −3,1%; Konsumer Non-Primer 5 saham likuid −4,1%; Bahan Baku 17 saham likuid −4,6%",
+  "fbId": "705420199566762_1474623621495403",
+  "tayangAt": "2026-12-13T02:41:08.788Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-13_jelasberita_03",
@@ -7902,12 +7905,15 @@
   "jenis": "ringkasan",
   "sumberId": "turun-2026-12-11",
   "jadwal": "2026-12-13T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📉 Saham Turun Terbesar · Jumat, 11 Desember 2026\n\nLima saham dengan penurunan harga terbesar pada penutupan Jumat, 11 Desember 2026. Hanya saham dengan nilai transaksi minimal Rp10,0 M yang dihitung, supaya bukan saham yang nyaris tidak diperdagangkan.\n1. BRMS Bumi Resources Minerals · Rp268 (−6,9%) · nilai transaksi Rp291 M\n2. STRK Lovina Beach Brewery · Rp81 (−6,9%) · nilai transaksi Rp12,8 M\n3. RAJA Rukun Raharja · Rp434 (−6,9%) · nilai transaksi Rp28,8 M\n4. TMPO Tempo Intimedia · Rp246 (−6,8%) · nilai transaksi Rp13,0 M\n5. DOOH Era Media Sejahtera · Rp179 (−6,8%) · nilai transaksi Rp10,1 M\n\nArtinya: turun tajam dalam sehari belum tentu berlanjut, dan belum tentu menandakan masalah perusahaan. Cek dulu penyebabnya.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamTurun #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 11 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Jumat, 11 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-11?utm_source=facebook&utm_medium=social&utm_campaign=harian-turun&utm_content=monas_turun_2026-12-11\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-13/monas-02.jpg",
   "dibuat": "2026-12-12T22:31:37.158Z",
-  "alt": "Saham Turun Terbesar. Penutupan Jumat, 11 Desember 2026. BRMS Bumi Resources Minerals −6,9%; STRK Lovina Beach Brewery −6,9%; RAJA Rukun Raharja −6,9%; TMPO Tempo Intimedia −6,8%; DOOH Era Media Sejahtera −6,8%"
+  "alt": "Saham Turun Terbesar. Penutupan Jumat, 11 Desember 2026. BRMS Bumi Resources Minerals −6,9%; STRK Lovina Beach Brewery −6,9%; RAJA Rukun Raharja −6,9%; TMPO Tempo Intimedia −6,8%; DOOH Era Media Sejahtera −6,8%",
+  "fbId": "739273872776036_1511337307767109",
+  "tayangAt": "2026-12-13T02:41:08.788Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-13_monas_03",
