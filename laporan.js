@@ -47,11 +47,9 @@ async function insights(id, token) {
   }
   return hasil;
 }
-const sudahCek = new Set();
 async function angka(item, token) {
   const f = await get(`/${item.fbId}`, { fields: 'shares,comments.summary(true).limit(0),reactions.summary(true).limit(0)', access_token: token });
   const ins = await insights(item.fbId, token);
-  if (process.env.CEK === '1' && !sudahCek.has(token)) { sudahCek.add(token); const raw = await get(`/${item.fbId}/insights`, { metric: METRIK.join(','), period: 'lifetime', access_token: token }).catch(e => ({ galat: e.message })); console.log('[CEK]', item.fbId, JSON.stringify({ reaksi: f.reactions, bagikan: f.shares, insights: raw }).slice(0, 1500)); }
   const byType = ins.post_clicks_by_type || {};
   return {
     dilihat: ins.post_media_view ?? null, orang: ins.post_total_media_view_unique ?? null,
