@@ -8308,12 +8308,15 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-ANTM-2026-12-11",
   "jadwal": "2026-12-14T14:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat ANTM · Senin, 14 Desember 2026\n\nANTM · Aneka Tambang Tbk.\n\nBisnis solid, harga bergerak datar dan transaksi sepi.\nSejak penutupan 10 Des: asing berbalik beli bersih · harga turun 1,1%.\n\nYang baru berubah:\n• Dalam daftar pemegang >1% (reksa dana, dana pensiun, asuransi): 1 institusi menambah jumlah saham (terbesar: Fidelity Investment Trust, +4,2% lembar) (akhir Nov 2026 dibanding akhir Okt 2026)\n• Laba bersih naik 63% (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 63,5% (Rp7,2 T → Rp11,8 T), marjin bersih naik dari 8,5% ke 10%.\n✅ Asing beli bersih Rp82 M dalam 20 sesi (2,8% dari nilai transaksi).\n✅ PBV 1,65× di bawah median historisnya 2,01×.\n⚠️ Volume 5 sesi terakhir hanya 0,5× rata-rata 20 sesi sebelumnya: minat transaksi rendah.\n\nHarga 4,9% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp2.850 (4 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp2.708 per 11 Des.\n\nData: harga 11 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #ANTM #AnalisaSaham",
   "komentar": "Ringkasan lengkap ANTM (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=ANTM&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=jelasberita_ANTM_2026-12-11#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-14/jelasberita-07.jpg",
   "dibuat": "2026-12-13T22:31:37.012Z",
-  "alt": "Ringkasan Cepat ANTM. Bisnis solid, harga bergerak datar dan transaksi sepi."
+  "alt": "Ringkasan Cepat ANTM. Bisnis solid, harga bergerak datar dan transaksi sepi.",
+  "fbId": "705420199566762_1476235581334207",
+  "tayangAt": "2026-12-14T14:41:08.572Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-14_monas_01",
@@ -8375,11 +8378,14 @@
   "jenis": "kartuSaham",
   "sumberId": "kartu-AMMN-2026-12-11",
   "jadwal": "2026-12-14T14:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🔎 Ringkasan Cepat AMMN · Senin, 14 Desember 2026\n\nAMMN · Amman Mineral Internasional Tbk.\n\nBisnis membaik, harga bergerak datar dan transaksi sepi.\nSejak penutupan 10 Des: asing berbalik jual bersih · volume menurun · harga turun 3,2%.\n\nYang baru berubah:\n• Laba bersih naik 406% (Q3 2026 disetahunkan dibanding 2025)\n\nBukti dan risiko:\n✅ Laba bersih naik 405,5% (Rp4,1 T → Rp20,9 T), marjin bersih naik dari 13,5% ke 26,9%.\n✅ PBV 2,19× di bawah median historisnya 6,72×.\n⚠️ Volume 5 sesi terakhir hanya 0,7× rata-rata 20 sesi sebelumnya: minat transaksi rendah.\n\nHarga 4,9% di bawah puncak 20 sesi.\nPantau: apakah harga menutup di atas puncak 20 sesi Rp3.840 (8 Des) dengan volume 5 sesi ≥ 1,2× rata-rata 20 sesi sebelumnya.\nTinjau ulang: jika harga menutup di bawah MA20 Rp3.478 per 11 Des.\n\nData: harga 11 Des 2026 · laporan Q3 2026 disetahunkan · kepemilikan >1% akhir Nov 2026\nSumber: harga dan volume BEI, kepemilikan KSEI, laporan keuangan; diolah JOY Capital Market.\nBahan riset dan edukasi, bukan ajakan beli atau jual.\n\n#SahamIndonesia #AMMN #AnalisaSaham",
   "komentar": "Ringkasan lengkap AMMN (harga, fundamental, kepemilikan, grafik): https://saham.ijoy.co.id/?saham=AMMN&utm_source=facebook&utm_medium=social&utm_campaign=kartu-saham&utm_content=monas_AMMN_2026-12-11#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-14/monas-04.jpg",
   "dibuat": "2026-12-13T22:31:37.012Z",
-  "alt": "Ringkasan Cepat AMMN. Bisnis membaik, harga bergerak datar dan transaksi sepi."
+  "alt": "Ringkasan Cepat AMMN. Bisnis membaik, harga bergerak datar dan transaksi sepi.",
+  "fbId": "739273872776036_1512945504272956",
+  "tayangAt": "2026-12-14T14:41:08.572Z",
+  "komentar_ok": true
  }
 ]
