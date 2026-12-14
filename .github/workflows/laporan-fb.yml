@@ -7,6 +7,9 @@ on:
       hari:
         description: 'Berapa hari ke belakang yang dihitung?'
         default: '7'
+      cek:
+        description: 'Uji saja (tidak menyimpan dan tidak mengirim email)? isi 1'
+        default: '0'
 permissions:
   contents: write
   issues: write
@@ -28,8 +31,10 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           HARI: ${{ github.event.inputs.hari || '7' }}
+          CEK: ${{ github.event.inputs.cek || '0' }}
         run: node laporan.js
       - name: Simpan laporan dan kirim ke email lewat Issue
+        if: ${{ github.event.inputs.cek != '1' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
