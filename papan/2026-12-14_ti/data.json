@@ -1,0 +1,42 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-14",
+ "asof": "Sesi Selasa, 15 Desember 2026 · data penutupan 14 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Selasa, 15 Desember 2026 · data penutupan 14 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "INDF",
+   "▲ 2,2%",
+   "Beli 7.475–7.550"
+  ],
+  [
+   "BUY",
+   "KLBF",
+   "▲ 2,5%",
+   "Beli 790–800"
+  ],
+  [
+   "BUY",
+   "MAPA",
+   "▲ 4%",
+   "Beli 615–625"
+  ],
+  [
+   "SPEC",
+   "INET",
+   "▲ 3,7%"
+  ],
+  [
+   "SPEC",
+   "PANI",
+   "▲ 4,3%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

@@ -1,0 +1,77 @@
+{
+ "board": "kg",
+ "judul": "Konglo Market Board",
+ "iso": "2026-12-14",
+ "asof": "Data per 14 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Pergerakan grup, saham unggulan, dan arus asing.",
+ "cards": [
+  {
+   "l": "TERKUAT",
+   "n": "Triputra / TP Rachmat",
+   "v": "+0,83%"
+  },
+  {
+   "l": "TERLEMAH",
+   "n": "Haji Isam / Jhonlin",
+   "v": "−4,09%"
+  },
+  {
+   "l": "KAPITALISASI",
+   "n": "Salim Group",
+   "v": "Rp960,2 T"
+  },
+  {
+   "l": "ASING MASUK",
+   "n": "Salim Group",
+   "v": "+Rp33,9 M"
+  }
+ ],
+ "rows": [
+  [
+   "Triputra / TP Rachmat",
+   "3 emiten",
+   "+0,83%",
+   "+Rp4,9 M"
+  ],
+  [
+   "Sinar Mas",
+   "12 emiten",
+   "+0,68%",
+   "−Rp4 M"
+  ],
+  [
+   "Happy Hapsoro",
+   "4 emiten",
+   "+0,65%",
+   "−Rp924 jt"
+  ],
+  [
+   "Astra Group",
+   "5 emiten",
+   "+0,41%",
+   "−Rp963 jt"
+  ],
+  [
+   "Lippo Group",
+   "8 emiten",
+   "+0,34%",
+   "−Rp58 jt"
+  ],
+  [
+   "Emtek Group",
+   "4 emiten",
+   "+0,27%",
+   "−Rp1,5 M"
+  ],
+  [
+   "Mayapada / Tahir",
+   "4 emiten",
+   "−0,12%",
+   "−Rp3 jt"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "7 grup dengan kenaikan 1 hari tertinggi (minimal 3 saham). Rata-rata sederhana, bukan indeks resmi. Skor = rata-rata Skor JOY saham anggota. Wajah bulat = ilustrasi AI tokoh yang umum dikaitkan dengan grup, bukan foto resmi."
+}
