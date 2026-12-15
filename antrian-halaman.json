@@ -8407,12 +8407,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-14",
   "jadwal": "2026-12-15T14:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Senin, 14 Desember 2026\n\nDari 831 saham yang diperdagangkan pada penutupan Senin, 14 Desember 2026: 220 naik, 446 turun, 165 tidak berubah. Total nilai transaksi Rp5,81 T. Asing net jual Rp246 M (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 14 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-gambaran&utm_content=jelasberita_gambaran_2026-12-14#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-15/jelasberita-09.jpg",
   "dibuat": "2026-12-14T22:31:32.643Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Senin, 14 Desember 2026. 220 saham naik; 446 saham turun; 165 tidak berubah; Rp5,81 T total nilai transaksi; Rp246 M net jual asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Senin, 14 Desember 2026. 220 saham naik; 446 saham turun; 165 tidak berubah; Rp5,81 T total nilai transaksi; Rp246 M net jual asing (estimasi)",
+  "fbId": "705420199566762_1477282847896147",
+  "tayangAt": "2026-12-15T14:41:04.723Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-15_monas_01",
@@ -8506,12 +8509,15 @@
   "jenis": "ringkasan",
   "sumberId": "pemegang-kurang-2026-12-14",
   "jadwal": "2026-12-15T14:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🏦 Pemegang 5% Paling Banyak Mengurangi · Senin, 14 Desember 2026\n\nPemegang saham di atas 5% yang paling besar nilainya ketika mengurangi lembar pada Jumat, 11 Desember 2026 (nilai perkiraan = jumlah lembar × harga penutupan):\n1. SOHO TIBERIAS 96 PTY LTD · mengurangi 1,90 miliar lembar menjadi 22,92% · nilai perkiraan Rp2,16 T\n2. GEMS GOLDEN ENERGY AND RESOURCES LIMITED-2 · mengurangi 15,0 juta lembar menjadi 6,74% · nilai perkiraan Rp107 M\n3. OASA pemegang perorangan · mengurangi 11,4 juta lembar menjadi 29,67% · nilai perkiraan Rp1,9 M\n4. ATLA pemegang perorangan · mengurangi 30,0 juta lembar menjadi 37,62% · nilai perkiraan Rp450 jt\n5. FILM pemegang perorangan · mengurangi 1,0 juta lembar menjadi 10,44% · nilai perkiraan Rp197 jt\n\nArtinya: laporan pemegang di atas 5% menunjukkan siapa yang menambah atau mengurangi kepemilikan. Itu belum tentu diikuti kenaikan atau penurunan harga, dan bisa juga berasal dari restrukturisasi atau perpindahan antar entitas yang sama.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#PemegangSaham #KSEI #SahamIndonesia\n\nSumber: laporan kepemilikan pemegang di atas 5% (data JOY) dan harga penutupan BEI, diolah JOY. Data per 14 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?saham=SOHO&utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-pemegang-kurang&utm_content=monas_pemegang-kurang_2026-12-14#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-15/monas-06.jpg",
   "dibuat": "2026-12-14T22:31:32.643Z",
-  "alt": "Pemegang 5% Paling Banyak Mengurangi. Penutupan Senin, 14 Desember 2026. SOHO TIBERIAS 96 PTY LTD −1,90 miliar lembar; GEMS GOLDEN ENERGY AND RESOURCES LIMITED-2 −15,0 juta lembar; OASA pemegang perorangan −11,4 juta lembar; ATLA pemegang perorangan −30,0 juta lembar; FILM pemegang perorangan −1,0 juta lembar"
+  "alt": "Pemegang 5% Paling Banyak Mengurangi. Penutupan Senin, 14 Desember 2026. SOHO TIBERIAS 96 PTY LTD −1,90 miliar lembar; GEMS GOLDEN ENERGY AND RESOURCES LIMITED-2 −15,0 juta lembar; OASA pemegang perorangan −11,4 juta lembar; ATLA pemegang perorangan −30,0 juta lembar; FILM pemegang perorangan −1,0 juta lembar",
+  "fbId": "739273872776036_1514001034167403",
+  "tayangAt": "2026-12-15T14:41:04.723Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-15_jelasberita_berita_radar-asing",
