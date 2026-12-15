@@ -91,7 +91,12 @@
   "edu-free-float-saham-06": "2026-12-14",
   "edu-manajemen-risiko-saham-pemula-06": "2026-12-14",
   "edu-manajemen-risiko-saham-pemula-07": "2026-12-14",
-  "edu-manajemen-risiko-saham-pemula-08": "2026-12-14"
+  "edu-manajemen-risiko-saham-pemula-08": "2026-12-14",
+  "edu-broker-summary-adalah-01": "2026-12-16",
+  "edu-krom-bank-punya-siapa-01": "2026-12-16",
+  "edu-toba-pulp-lestari-punya-siapa-01": "2026-12-16",
+  "edu-broker-summary-adalah-02": "2026-12-16",
+  "edu-krom-bank-punya-siapa-02": "2026-12-16"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -281,7 +286,17 @@
   "naik-2026-12-14": "monas",
   "naik-IDXENERGY-2026-12-14": "monas",
   "sektor-2026-12-14": "monas",
-  "pemegang-kurang-2026-12-14": "monas"
+  "pemegang-kurang-2026-12-14": "monas",
+  "gambaran-2026-12-15": "jelasberita",
+  "aktif-IDXENERGY-2026-12-15": "jelasberita",
+  "beruntun-2026-12-15": "jelasberita",
+  "pemegang-tambah-2026-12-15": "jelasberita",
+  "asing-beli-2026-12-15": "jelasberita",
+  "naik-IDXENERGY-2026-12-15": "jelasberita",
+  "asing-jual-2026-12-15": "monas",
+  "pemegang-kurang-2026-12-15": "monas",
+  "naik-2026-12-15": "monas",
+  "naik-IDXNONCYC-2026-12-15": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -312,10 +327,10 @@
   "BRIS": "2026-12-01",
   "TMPO": "2026-12-01",
   "INDY": "2026-12-02",
-  "BBRI": "2026-12-02",
+  "BBRI": "2026-12-16",
   "INET": "2026-12-02",
-  "VKTR": "2026-12-02",
-  "FUTR": "2026-12-02",
+  "VKTR": "2026-12-16",
+  "FUTR": "2026-12-16",
   "MANG": "2026-12-03",
   "ASLI": "2026-12-03",
   "PGAS": "2026-12-03",
@@ -363,7 +378,9 @@
   "TRIN": "2026-12-15",
   "FOLK": "2026-12-15",
   "OPMS": "2026-12-15",
-  "CYBR": "2026-12-15"
+  "CYBR": "2026-12-15",
+  "ULTJ": "2026-12-16",
+  "ACES": "2026-12-16"
  },
  "berita": {
   "jelasberita:saham-bbca-harga-2026-12-04": "2026-12-06",
