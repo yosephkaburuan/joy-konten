@@ -1638,8 +1638,11 @@
    "slide1_sorotan.png",
    "slide2_daftar.png"
   ],
-  "status": "baru",
-  "dibuat": "2026-12-15T11:07:07.222Z"
+  "status": "tayang",
+  "dibuat": "2026-12-15T11:07:07.222Z",
+  "tayangAt": "2026-12-15T12:07:08.037Z",
+  "fbId": "183161251789465_1857930689669632",
+  "komentar": true
  },
  {
   "id": "2026-12-15_sektor",
