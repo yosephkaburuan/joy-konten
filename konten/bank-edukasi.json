@@ -220,6 +220,83 @@
   "intro": false
  },
  {
+  "id": "edu-broker-summary-adalah-01",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "isi": "Broker summary adalah ringkasan transaksi satu saham per perusahaan sekuritas (broker) dalam periode tertentu. Isinya berapa lot yang dibeli dan dijual lewat setiap broker, berapa nilainya, dan berapa harga rata-ratanya. Trader memakainya untuk menjawab dua pertanyaan: kapan pemain besar mulai mengumpulkan saham, dan di harga rata-rata berapa.",
+  "intro": true
+ },
+ {
+  "id": "edu-broker-summary-adalah-02",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Kolom yang biasa ada di broker summary",
+  "isi": "Tampilannya berbeda di tiap aplikasi sekuritas, tetapi isinya hampir selalu sama:\nKode broker: Dua huruf kode perusahaan sekuritas tempat transaksi dilakukan.\nB.Lot / B.Val: Jumlah lot dan nilai rupiah yang dibeli lewat broker itu.\nB.Avg: Harga rata-rata pembelian: B.Val dibagi jumlah lembar yang dibeli.\nS.Lot / S.Val / S.Avg: Hal yang sama untuk sisi penjualan.\nNet: Selisih beli dan jual. Positif berarti broker itu lebih banyak membeli (net buy).\nSejak 6 Desember 2021, BEI tidak lagi menampilkan kode broker selama jam perdagangan berlangsung. Data per broker baru bisa dilihat setelah perdagangan hari itu selesai. Pada Februari 2026, BEI menyatakan membuka kembali kode broker secara langsung belum menjadi prioritas. Jadi broker summary paling tepat dibaca setelah pasar tutup, untuk merencanakan transaksi sesi berikutnya.",
+  "intro": false
+ },
+ {
+  "id": "edu-broker-summary-adalah-03",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Langkah membaca broker summary",
+  "isi": "1. Pilih rentang waktu yang cukup panjang. Satu hari terlalu pendek. Lihat 20 sampai 60 hari bursa agar pola pengumpulan terlihat.\n2. Cari broker yang konsisten net buy. Fokus pada satu atau dua broker yang terus menambah dalam jumlah besar, bukan broker yang hanya sekali membeli banyak.\n3. Cari tanggal mulai masuknya. Mundurkan rentang tanggal sampai broker itu tidak lagi net buy. Hari pertama ia mulai menambah adalah perkiraan tanggal pemain besar mulai mengumpulkan saham.\n4. Hitung harga rata-ratanya. Dari tanggal mulai itu sampai sekarang, bagi total nilai beli dengan total lembar yang dibeli. Inilah perkiraan modal rata-rata pemain besar.\n5. Bandingkan dengan harga sekarang. Harga yang masih dekat dengan rata-rata pemain besar berarti Anda membeli di area yang mirip dengan mereka. Harga yang sudah jauh di atasnya berarti sebagian keuntungan sudah dinikmati lebih dulu.",
+  "intro": false
+ },
+ {
+  "id": "edu-broker-summary-adalah-04",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Contoh perhitungan",
+  "isi": "Angka berikut rekaan untuk latihan, bukan data saham tertentu. Misalkan broker XX tercatat net buy tiga hari berturut-turut:\nHari 1: 10.000 | Rp250 | Rp250 juta\nHari 2: 15.000 | Rp246 | Rp369 juta\nHari 3: 5.000 | Rp254 | Rp127 juta\nTotal: 30.000 | ±Rp248,7 | Rp746 juta\nRp746 juta dibagi 3 juta lembar (30.000 lot × 100 lembar) menghasilkan harga rata-rata sekitar Rp248,7. Pada harga Rp200 sampai di bawah Rp500, fraksi harga di BEI adalah Rp2, sehingga harga terdekat yang bisa dipakai adalah Rp248.\nSebagian trader memasang antrean beli satu tick di bawah harga rata-rata itu, dalam contoh ini di Rp246, lalu menunggu harga datang. Antrean seperti ini belum tentu terisi, dan memang tidak perlu dikejar. Aturan fraksi harga lengkap ada di artikel lot, fraksi harga, ARA, dan ARB.",
+  "intro": false
+ },
+ {
+  "id": "edu-broker-summary-adalah-05",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Keterbatasan broker summary",
+  "isi": "- Satu broker berisi ribuan nasabah. Net buy di satu broker bisa berasal dari banyak investor kecil, bukan satu pemain besar.\n- Pemain besar bisa memakai banyak broker. Pengumpulan saham bisa dipecah ke beberapa broker agar tidak terlihat mencolok.\n- Transaksi di pasar negosiasi. Pengalihan saham dalam jumlah besar sering terjadi di luar pasar reguler. Pastikan Anda tahu pasar mana yang dihitung aplikasi Anda.\n- Bukan bukti siapa pembelinya. Broker summary menunjukkan jejak transaksi, bukan identitas investor. Konfirmasikan dengan data kepemilikan resmi seperti laporan kepemilikan 5% dan daftar pemegang di atas 1%.",
+  "intro": false
+ },
+ {
+  "id": "edu-broker-summary-adalah-06",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Aturan main untuk saham yang sepi (1/2)",
+  "isi": "Membaca broker summary paling sering dipakai pada saham kecil yang transaksinya sepi. Di saham seperti ini, beberapa aturan berikut membantu membatasi risiko:\n- Besar order maksimal sekitar 1% dari nilai transaksi harian saham tersebut.\n- Hindari saham dengan nilai transaksi di bawah Rp500 juta per hari.\n- Selalu pasang harga antrean (limit order), jangan membeli di harga pasar.\n- Jangan mengejar saham yang sudah naik 10% atau lebih pada hari itu.\n- Porsi saham spekulatif maksimal 20–30% dari modal, dan kerugian per transaksi maksimal 1–2% dari modal.\n- Cek dulu status UMA (unusual market activity), suspensi, dan Papan Pemantauan Khusus sebelum membeli.\nSebelum membeli, tuliskan rencananya dalam satu baris. Dengan begitu keputusan dibuat sebelum harga bergerak, bukan karena terbawa suasana:\n(kode): Broker XX net buy sejak (tanggal), rata-rata Rp248 | Rp246 | (harga) | (harga)",
+  "intro": false
+ },
+ {
+  "id": "edu-broker-summary-adalah-07",
+  "habis": "",
+  "artikel": "Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk",
+  "slug": "broker-summary-adalah",
+  "url": "https://saham.ijoy.co.id/academy/broker-summary-adalah",
+  "tglArtikel": "2026-12-15",
+  "judul": "Aturan main untuk saham yang sepi (2/2)",
+  "isi": "Broker summary paling berguna bila dibaca bersama data lain. Di JOY, setiap halaman saham menampilkan pemegang saham di atas 1%, pergerakan pemegang 5%, dan arus dana asing dengan tanggal datanya. Prinsip pengelolaan risiko yang lebih umum ada di artikel manajemen risiko saham untuk pemula.\nSumber: Bisnis.com, kode broker bakal dibuka BEI tapi tidak real time (2 Januari 2024); Katadata, BEI beri sinyal buka kembali kode broker (10 Februari 2026).",
+  "intro": false
+ },
+ {
   "id": "edu-cara-melihat-pemegang-saham-01",
   "habis": "",
   "artikel": "Cara Melihat Daftar Pemegang Saham Sebuah Perusahaan",
@@ -682,6 +759,72 @@
   "intro": false
  },
  {
+  "id": "edu-krom-bank-punya-siapa-01",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "isi": "Jawaban singkat: Krom Bank Indonesia (kode saham BBSI ) dikendalikan oleh PT FinAccel Teknologi Indonesia dengan kepemilikan 75%. FinAccel adalah perusahaan yang menjalankan layanan kredit digital Kredivo. Sisanya terbagi pada lima pemegang dengan porsi masing-masing di bawah 5% dan investor publik.",
+  "intro": true
+ },
+ {
+  "id": "edu-krom-bank-punya-siapa-02",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Daftar pemegang saham Krom Bank",
+  "isi": "Berdasarkan data pemegang saham di atas 1% KSEI per 30 November 2026:\nPT FinAccel Teknologi Indonesia pengendali: Lokal | 75,00%\nPT Sun Land Investama: Lokal | 4,97%\nPT Sunsonindo Textile Investama: Lokal | 4,91%\nSundjono Suriadi: Lokal | 4,91%\nPT Sun Antarnusa Investment: Lokal | 4,87%\nHSBC Ltd Singapore Branch, Private Banking: Asing | 4,58%\nInvestor dengan porsi di bawah 1%: Campuran | 0,76%\nSumber: data kepemilikan di atas 1% KSEI per 30 November 2026. Dibanding 30 Oktober 2026, satu-satunya perubahan adalah PT Sunsonindo Textile Investama yang naik 0,67 poin persentase.\nRekening HSBC Singapura di atas adalah rekening kustodian untuk nasabah perbankan pribadi. Nama yang tercatat adalah bank penitipnya, bukan pemilik akhir sahamnya.",
+  "intro": false
+ },
+ {
+  "id": "edu-krom-bank-punya-siapa-03",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Dari Bank Bisnis menjadi Krom Bank",
+  "isi": "Krom Bank dulunya bernama PT Bank Bisnis Internasional Tbk. FinAccel masuk secara bertahap dan menjadi pengendali dengan kepemilikan 75% pada Maret 2022. Pembelian terakhirnya tercatat pada 31 Maret dan 8 April 2022.\nSetelah dikendalikan FinAccel, pemegang saham menyetujui pergantian nama menjadi Krom Bank Indonesia dalam RUPS Luar Biasa pada 15 September 2022. Kode sahamnya tetap BBSI. Sejak itu Krom Bank diarahkan menjadi bank digital yang menyalurkan kredit, antara lain bersama Kredivo.",
+  "intro": false
+ },
+ {
+  "id": "edu-krom-bank-punya-siapa-04",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Seberapa besar saham yang beredar di publik?",
+  "isi": "Lima pemegang selain FinAccel masing-masing memegang sedikit di bawah 5%, dengan jumlah 24,24%. Investor yang memegang di bawah 1% hanya mencakup 0,76% saham.\nDengan cara hitung JOY (100% dikurangi pengendali dan setiap pemegang 5% atau lebih), perkiraan free float BBSI sekitar 25%. Angka ini berlaku bila kelima pemegang tersebut tidak terafiliasi dengan pengendali. Tetapi saham yang benar-benar tersebar di banyak investor kecil sangat sedikit. Penjelasan lengkapnya ada di artikel free float saham.",
+  "intro": false
+ },
+ {
+  "id": "edu-krom-bank-punya-siapa-05",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Gambaran harga dan kinerja",
+  "isi": "Data per 14 Desember 2026 dari halaman saham BBSI:\nHarga penutupan: Rp3.000\nKapitalisasi pasar: Rp10,99 T\nPerubahan harga 60 hari bursa: −33,6%\nNilai transaksi rata-rata 20 hari: Rp196 juta per hari\nLaba bersih disetahunkan (laporan Q3 2026): Rp210,5 M\nROE · PBV: 5,8% · 3,04×\nLaba BBSI naik dari Rp143,3 miliar pada 2025 menjadi sekitar Rp210,5 miliar bila laporan Q3 2026 disetahunkan. Meski begitu, ROE 5,8% masih rendah untuk ukuran bank, sementara PBV 3,04× lebih mahal dari median bank sejenis di data JOY.",
+  "intro": false
+ },
+ {
+  "id": "edu-krom-bank-punya-siapa-06",
+  "habis": "",
+  "artikel": "Krom Bank Punya Siapa? Pemegang Saham BBSI per November 2026",
+  "slug": "krom-bank-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/krom-bank-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Hal yang perlu diperhatikan",
+  "isi": "- Likuiditas tipis. Nilai transaksi rata-rata sekitar Rp196 juta per hari. Antrean beli dan jual bisa sangat tipis, sehingga harga mudah bergerak dengan transaksi kecil.\n- Kepemilikan terkonsentrasi. Pengendali memegang 75%. Keputusan besar seperti penambahan modal sangat ditentukan oleh FinAccel. Baca juga artikel saham HSC.\n- Data berubah tiap bulan. Daftar di atas adalah posisi 30 November 2026. Posisi terbaru selalu ada di halaman saham BBSI, dan pergerakan pemegang besar harian ada di laporan kepemilikan 5%.\nSumber latar belakang: Kontan, Bank Bisnis resmi ganti nama jadi Krom Bank Indonesia setelah dikendalikan Kredivo (20 September 2022). Data kepemilikan, harga, dan keuangan diolah JOY dari KSEI dan BEI.",
+  "intro": false
+ },
+ {
   "id": "edu-laporan-kepemilikan-saham-5-persen-01",
   "habis": "",
   "artikel": "Apa Itu Laporan Kepemilikan Saham 5% dan Cara Membacanya",
@@ -1009,6 +1152,83 @@
   "tglArtikel": "2026-11-11",
   "judul": "Cara membaca saham milik konglomerat",
   "isi": "- Lihat porsi pengendali. Porsi yang sangat besar membuat free float kecil dan saham bisa masuk pantauan HSC.\n- Perhatikan hubungan antarperusahaan. Misalnya, ICBP dikendalikan INDF, yang dikendalikan First Pacific. Kinerja satu perusahaan dapat memengaruhi perusahaan lain dalam grup.\n- Ikuti perubahan kepemilikan. Pengendali yang menambah porsi bisa menjadi sinyal keyakinan, sedangkan pengurangan atau gadai saham perlu dicermati.\n- Satu grup bisa memakai banyak nama. Pengendali sering memegang saham lewat beberapa perusahaan, sehingga perlu dicek di halaman masing-masing saham.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-01",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "isi": "Jawaban singkat: Toba Pulp Lestari (kode saham INRU ) dikendalikan oleh Allied Hill Limited, perusahaan berdomisili di Hong Kong, dengan kepemilikan 92,54%. Menurut keterbukaan informasi perusahaan tertanggal 18 Juni 2025 yang dikutip Tirto, Allied Hill dimiliki 100% oleh Everpro Investments Limited, dan Everpro sepenuhnya dimiliki oleh Joseph Oetomo sebagai penerima manfaat akhir.",
+  "intro": true
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-02",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Daftar pemegang saham Toba Pulp Lestari",
+  "isi": "Berdasarkan data pemegang saham di atas 1% KSEI per 30 November 2026:\nAllied Hill Limited pengendali: Hong Kong | 92,54%\nUOB Kay Hian Private Limited: Singapura | 2,27%\nDiamond Flow Consultants Limited: Asing | 2,06%\nInvestor dengan porsi di bawah 1%: Campuran | 3,13%\nSumber: data kepemilikan di atas 1% KSEI per 30 November 2026. Tidak ada perubahan berarti dibanding 30 Oktober 2026. Menurut data bulanan KSEI, porsi investor asing di INRU sekitar 98,5%.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-03",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Siapa di balik Allied Hill?",
+  "isi": "Keterbukaan informasi yang sama menyebut perubahan pengendali tidak langsung atas perseroan terjadi pada 22 Januari 2024, ketika Joseph Oetomo, warga negara Singapura, menjadi pengendali tidak langsung. Tirto juga mencatat Joseph Oetomo menjabat direktur di RGE (dulu Raja Garuda Emas), grup usaha yang didirikan Sukanto Tanoto.\nToba Pulp Lestari sendiri didirikan pada 26 April 1983 di Sumatera Utara dengan nama PT Inti Indorayon Utama, oleh Sukanto Tanoto. Sahamnya tercatat di bursa sejak 16 Mei 1990 dan namanya berganti menjadi Toba Pulp Lestari pada tahun 2000. Kode sahamnya tetap INRU, singkatan dari nama lamanya. Menurut CNN Indonesia, Sukanto Tanoto tidak lagi tercatat sebagai pemilik.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-04",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Kenapa saham INRU tidak bisa diperdagangkan? (1/2)",
+  "isi": "Saham INRU sedang disuspensi (dihentikan sementara perdagangannya) oleh Bursa Efek Indonesia. Urutan kejadiannya menurut pemberitaan:\n17 Desember 2025: BEI menghentikan perdagangan INRU mulai sesi II, setelah operasional perusahaan berhenti sementara terkait banjir di Sumatera.\n19 Januari 2026: Presiden Prabowo memutuskan mencabut izin 28 perusahaan yang dinilai melanggar aturan setelah audit Satgas PKH. Toba Pulp Lestari termasuk di dalamnya.\n7 September 2026: Kejaksaan Agung menetapkan PT Toba Pulp Lestari Tbk sebagai tersangka korporasi dalam dugaan korupsi terkait transfer pricing dan under invoicing periode 2008–2025.\n30 November 2026: BEI melanjutkan suspensi karena laporan keuangan kuartal II 2026 belum disampaikan dan/atau denda belum dibayar.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-05",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Kenapa saham INRU tidak bisa diperdagangkan? (2/2)",
+  "isi": "Status tersangka bukan putusan bersalah. Proses hukumnya masih berjalan. Selama suspensi, harga INRU tertahan di Rp590, sehingga kapitalisasi pasarnya tercatat Rp819,4 miliar per 14 Desember 2026.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-06",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Apa risikonya bagi pemegang saham publik? (1/2)",
+  "isi": "- Dana tertahan. Selama suspensi, saham tidak bisa dijual di pasar reguler.\n- Risiko delisting. Aturan BEI memungkinkan bursa menghapus pencatatan saham yang disuspensi sekurang-kurangnya 24 bulan. Untuk INRU, batas itu jatuh sekitar Desember 2027 bila suspensi tidak dicabut. Delisting tidak terjadi otomatis, tetapi risikonya makin besar seiring waktu.\n- Free float sangat kecil. Dengan pengendali 92,54%, perkiraan free float JOY hanya sekitar 7,46%, jauh di bawah batas minimum 15% yang sedang diberlakukan bertahap. Lihat artikel free float saham.\n- Data keuangan terbaru belum ada. Data JOY mencatat rugi bersih Rp399,9 miliar pada 2023 dan Rp324,8 miliar pada 2024. Angka 2025 dan 2026 belum tersedia.",
+  "intro": false
+ },
+ {
+  "id": "edu-toba-pulp-lestari-punya-siapa-07",
+  "habis": "",
+  "artikel": "Toba Pulp Lestari Punya Siapa? Pemegang Saham INRU dan Status Sahamnya",
+  "slug": "toba-pulp-lestari-punya-siapa",
+  "url": "https://saham.ijoy.co.id/academy/toba-pulp-lestari-punya-siapa",
+  "tglArtikel": "2026-12-15",
+  "judul": "Apa risikonya bagi pemegang saham publik? (2/2)",
+  "isi": "Posisi pemegang saham terbaru INRU diperbarui otomatis setiap bulan di halaman saham INRU. Untuk perusahaan lain yang pengendalinya sering ditanyakan, lihat juga daftar saham konglomerat Indonesia.\nSumber pemberitaan: Tirto, Allied Hill Limited milik siapa; CNN Indonesia, Siapa pemilik PT Toba Pulp Lestari (3 Desember 2025); Kontan, manajemen Toba Pulp buka suara usai izin dicabut (21 Januari 2026); KabarBursa, Toba Pulp jadi tersangka korupsi (8 September 2026); EmitenNews, BEI tambah suspensi INRU (30 November 2026). Data kepemilikan dan harga diolah JOY dari KSEI dan BEI.",
   "intro": false
  }
 ]
