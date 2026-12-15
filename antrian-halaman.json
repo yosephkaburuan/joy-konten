@@ -8486,12 +8486,15 @@
   "jenis": "ringkasan",
   "sumberId": "sektor-2026-12-14",
   "jadwal": "2026-12-15T11:45:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🧭 Sektor Paling Kuat dan Paling Lemah · Senin, 14 Desember 2026\n\nPerubahan harga rata-rata per sektor pada penutupan Senin, 14 Desember 2026, tiga sektor tertinggi dan tiga terendah:\n▲ Infrastruktur · +1,8% · nilai transaksi Rp548 M\n▲ Konsumer Non-Primer · +1,2% · nilai transaksi Rp111 M\n▲ Perindustrian · 0,0% · nilai transaksi Rp272 M\n▼ Energi · −1,7% · nilai transaksi Rp960 M\n▼ Konsumer Primer · −1,8% · nilai transaksi Rp268 M\n▼ Properti · −3,2% · nilai transaksi Rp70,6 M\n\nArtinya: angka sektor dihitung JOY dari rata-rata perubahan harga saham likuid di sektor itu, ditimbang nilai transaksi. Ini ukuran JOY, bukan indeks sektoral resmi BEI.\n\nDetail tiap saham ada di komentar pertama 👇\n\n#RotasiSektor #SahamIndonesia #BEI\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 14 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Data lengkap dan detail tiap saham: https://saham.ijoy.co.id/?utm_source=facebook&utm_medium=social&utm_campaign=ringkasan-sektor&utm_content=monas_sektor_2026-12-14#ringkasan\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-15/monas-05.jpg",
   "dibuat": "2026-12-14T22:31:32.643Z",
-  "alt": "Sektor Paling Kuat dan Paling Lemah. Penutupan Senin, 14 Desember 2026. Infrastruktur 6 saham likuid +1,8%; Konsumer Non-Primer 7 saham likuid +1,2%; Perindustrian 5 saham likuid 0,0%; Energi 23 saham likuid −1,7%; Konsumer Primer 14 saham likuid −1,8%; Properti 5 saham likuid −3,2%"
+  "alt": "Sektor Paling Kuat dan Paling Lemah. Penutupan Senin, 14 Desember 2026. Infrastruktur 6 saham likuid +1,8%; Konsumer Non-Primer 7 saham likuid +1,2%; Perindustrian 5 saham likuid 0,0%; Energi 23 saham likuid −1,7%; Konsumer Primer 14 saham likuid −1,8%; Properti 5 saham likuid −3,2%",
+  "fbId": "739273872776036_1513896304177876",
+  "tayangAt": "2026-12-15T12:41:06.656Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-15_monas_06",
