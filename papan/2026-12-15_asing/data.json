@@ -1,0 +1,76 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-15",
+ "asof": "Data per 15 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "TLKM",
+   "v": "+Rp228 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BMRI",
+   "v": "−Rp471 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "14 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "25 hari"
+  }
+ ],
+ "rows": [
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "15 Des +Rp15 M · 20 hari −Rp272 M",
+   "+Rp228 M",
+   "5 hari",
+   "6 hari beruntun",
+   "Harga +3,3%"
+  ],
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "15 Des +Rp63 M · 20 hari +Rp2,3 T",
+   "+Rp199 M",
+   "5 hari",
+   "Harga −6,2%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "15 Des +Rp20 M · 20 hari +Rp449 M",
+   "+Rp93 M",
+   "5 hari",
+   "Harga −1,8%"
+  ],
+  [
+   "ME",
+   "MEDC Medco Energi Internasional",
+   "15 Des −Rp46 jt · 20 hari +Rp141 M",
+   "+Rp54 M",
+   "5 hari",
+   "Harga −9,1%"
+  ],
+  [
+   "AM",
+   "AMMN Amman Mineral Internasional",
+   "15 Des +Rp9,4 M · 20 hari +Rp106 M",
+   "+Rp48 M",
+   "5 hari",
+   "Harga −1,6%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (9 Des – 15 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}

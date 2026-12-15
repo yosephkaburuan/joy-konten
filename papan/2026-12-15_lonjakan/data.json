@@ -1,0 +1,59 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-15",
+ "asof": "Data per 15 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "FILM",
+   "v": "11,5×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBRI",
+   "v": "Rp971 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "SMIL",
+   "v": "+12,2%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "DEWA",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "FI",
+   "FILM MD Entertainment",
+   "Transaksi Rp24 M · rata-rata 19 hari Rp2,1 M",
+   "11,5×",
+   "dari rata-rata",
+   "Harga +21,1%"
+  ],
+  [
+   "AS",
+   "ASPR Asia Pramulia",
+   "Transaksi Rp22 M · rata-rata 19 hari Rp3,8 M",
+   "5,8×",
+   "dari rata-rata",
+   "Harga +11,6%"
+  ],
+  [
+   "SQ",
+   "SQMI Wilton Makmur Indonesia",
+   "Transaksi Rp14 M · rata-rata 19 hari Rp4,4 M",
+   "3,1×",
+   "dari rata-rata",
+   "Harga −3,6%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 15 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 15 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}

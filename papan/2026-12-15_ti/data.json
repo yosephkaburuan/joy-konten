@@ -1,0 +1,41 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-15",
+ "asof": "Sesi Rabu, 16 Desember 2026 · data penutupan 15 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Rabu, 16 Desember 2026 · data penutupan 15 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "CMRY",
+   "▲ 2,5%",
+   "Beli 4.330–4.390"
+  ],
+  [
+   "BUY",
+   "GULA",
+   "▲ 2,4%",
+   "Beli 820–830"
+  ],
+  [
+   "WEAKNESS",
+   "PACK",
+   "▲ 5%"
+  ],
+  [
+   "SPEC",
+   "GOTO",
+   "▲ 4%"
+  ],
+  [
+   "SPEC",
+   "INET",
+   "▲ 3,9%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}
