@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-15",
+ "asof": "Data per 15 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "SOHO",
+   "TIBERIAS 96 PTY LTD",
+   "Mengurangi 1,90 miliar lbr · ≈ Rp2,3 T",
+   "▼ Kurang",
+   "11 Des"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL SEKURITAS INDONESIA",
+   "Mengurangi 564,5 jt lbr · ≈ Rp390 M",
+   "▼ Kurang",
+   "10 Des"
+  ],
+  [
+   "MPRO",
+   "Investor perorangan",
+   "Mengurangi 30,0 jt lbr · ≈ Rp343 M",
+   "▼ Kurang",
+   "10 Des"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+14 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
