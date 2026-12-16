@@ -8441,12 +8441,15 @@
   "jenis": "ringkasan",
   "sumberId": "gambaran-2026-12-15",
   "jadwal": "2026-12-16T01:46:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📊 Gambaran Pasar Hari Ini · Selasa, 15 Desember 2026\n\nIHSG ditutup turun 0,97% di 5.121 pada Selasa, 15 Desember 2026. Dari 834 saham yang diperdagangkan: 126 naik, 591 turun, 117 tidak berubah. Total nilai transaksi Rp7,87 T. Asing net jual Rp108 M (estimasi).\n\nArtinya: jumlah saham naik dan turun menunjukkan seberapa luas pergerakan pasar. Indeks bisa naik walau lebih banyak saham turun, bila saham besar yang naik. Net asing dihitung dari lembar net × harga penutupan, sehingga hanya perkiraan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#SahamIndonesia #BEI #PasarModal\n\nSumber: data bursa (Ringkasan Saham dan Ringkasan Indeks BEI) diolah JOY. Data per 15 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Selasa, 15 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-15?utm_source=facebook&utm_medium=social&utm_campaign=harian-gambaran&utm_content=jelasberita_gambaran_2026-12-15\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-16/jelasberita-02.jpg",
   "dibuat": "2026-12-15T22:31:29.749Z",
-  "alt": "Gambaran Pasar Hari Ini. Penutupan Selasa, 15 Desember 2026. IHSG ditutup di 5.121 −0,97%; 126 saham naik; 591 saham turun; 117 tidak berubah; Rp7,87 T total nilai transaksi; Rp108 M net jual asing (estimasi)"
+  "alt": "Gambaran Pasar Hari Ini. Penutupan Selasa, 15 Desember 2026. IHSG ditutup di 5.121 −0,97%; 126 saham naik; 591 saham turun; 117 tidak berubah; Rp7,87 T total nilai transaksi; Rp108 M net jual asing (estimasi)",
+  "fbId": "705420199566762_1477805777843854",
+  "tayangAt": "2026-12-16T02:41:04.224Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-16_jelasberita_03",
@@ -8877,12 +8880,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptro-laba",
   "jadwal": "2026-12-16T02:23:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025\n\nPetrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).\n\nTerbit 16 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTRO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptro-laba?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=monas_saham-ptro-laba\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-16/berita-saham-ptro-laba.jpg",
   "alt": "Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025. Petrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).",
-  "dibuat": "2026-12-16T00:11:04.507Z"
+  "dibuat": "2026-12-16T00:11:04.507Z",
+  "fbId": "739273872776036_1514528287448011",
+  "tayangAt": "2026-12-16T02:41:04.224Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-16_bursasaham_berita_saham-ptro-laba",
@@ -8891,11 +8897,14 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptro-laba",
   "jadwal": "2026-12-16T02:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025\n\nPetrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).\n\nTerbit 16 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTRO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptro-laba?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-ptro-laba\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-16/berita-saham-ptro-laba.jpg",
   "alt": "Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025. Petrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).",
-  "dibuat": "2026-12-16T00:11:04.507Z"
+  "dibuat": "2026-12-16T00:11:04.507Z",
+  "fbId": "183161251789465_1858755579587143",
+  "tayangAt": "2026-12-16T02:41:04.224Z",
+  "komentar_ok": true
  }
 ]
