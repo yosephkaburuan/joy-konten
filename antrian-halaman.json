@@ -8615,12 +8615,15 @@
   "jenis": "ringkasan",
   "sumberId": "asing-jual-2026-12-15",
   "jadwal": "2026-12-16T02:41:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "🌏 Asing Paling Banyak Jual · Selasa, 15 Desember 2026\n\nSaham dengan net jual asing terbesar pada Selasa, 15 Desember 2026 (estimasi, nilai transaksi minimal Rp10,0 M):\n1. BBNI Bank Negara Indonesia (Persero) · net jual asing Rp75,0 M · harga Rp3.290 (−2,7%)\n2. BRPT Barito Pacific · net jual asing Rp66,7 M · harga Rp620 (−1,6%)\n3. BREN Barito Renewables Energy · net jual asing Rp64,0 M · harga Rp2.760 (−1,4%)\n4. CPIN Charoen Pokphand Indonesia · net jual asing Rp34,4 M · harga Rp2.200 (−2,2%)\n5. BBRI Bank Rakyat Indonesia (Persero) · net jual asing Rp15,3 M · harga Rp2.900 (+0,3%)\n\nArtinya: net asing = lembar net × harga penutupan, jadi hanya perkiraan. \"Asing\" adalah kategori rekening, dan bisa ikut penyeimbangan indeks, bukan semata kondisi perusahaan.\n\nRingkasan lengkap hari bursa ini ada di komentar pertama 👇\n\n#ArusAsing #NetJualAsing #SahamIndonesia\n\nSumber: data bursa (Ringkasan Saham BEI) diolah JOY. Data per 15 Des 2026. Data dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Ringkasan lengkap Selasa, 15 Desember 2026 (saham naik dan turun, arus asing, konglomerasi, pemegang 5%): https://saham.ijoy.co.id/harian/2026-12-15?utm_source=facebook&utm_medium=social&utm_campaign=harian-asing-jual&utm_content=monas_asing-jual_2026-12-15\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-16/monas-02.jpg",
   "dibuat": "2026-12-15T22:31:29.749Z",
-  "alt": "Asing Paling Banyak Jual. Penutupan Selasa, 15 Desember 2026. BBNI Bank Negara Indonesia (Persero) −Rp75,0 M; BRPT Barito Pacific −Rp66,7 M; BREN Barito Renewables Energy −Rp64,0 M; CPIN Charoen Pokphand Indonesia −Rp34,4 M; BBRI Bank Rakyat Indonesia (Persero) −Rp15,3 M"
+  "alt": "Asing Paling Banyak Jual. Penutupan Selasa, 15 Desember 2026. BBNI Bank Negara Indonesia (Persero) −Rp75,0 M; BRPT Barito Pacific −Rp66,7 M; BREN Barito Renewables Energy −Rp64,0 M; CPIN Charoen Pokphand Indonesia −Rp34,4 M; BBRI Bank Rakyat Indonesia (Persero) −Rp15,3 M",
+  "fbId": "739273872776036_1514549647445875",
+  "tayangAt": "2026-12-16T03:11:07.529Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-16_monas_03",
@@ -8866,12 +8869,15 @@
   "jenis": "berita",
   "sumberId": "berita-saham-ptro-laba",
   "jadwal": "2026-12-16T02:16:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📰 Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025\n\nPetrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).\n\nTerbit 16 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #PTRO\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-ptro-laba?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=jelasberita_saham-ptro-laba\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-16/berita-saham-ptro-laba.jpg",
   "alt": "Laba Petrosea (PTRO) 2026*: Rp385,2 M, Turun 19,52% dari 2025. Petrosea (PTRO) mencatat laba bersih Rp385,2 M pada tahun 2026 (disetahunkan dari Q3 2026), turun 19,52% dibanding 2025 (Rp478,6 M). Pendapatan Rp19,43 T. Pemegang saham terbesar PTRO menurut KSEI 30 November 2026: Kreasi Jasa Persada PT (45,44%).",
-  "dibuat": "2026-12-16T00:11:04.507Z"
+  "dibuat": "2026-12-16T00:11:04.507Z",
+  "fbId": "705420199566762_1477824637841968",
+  "tayangAt": "2026-12-16T03:11:07.529Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-16_monas_berita_saham-ptro-laba",
