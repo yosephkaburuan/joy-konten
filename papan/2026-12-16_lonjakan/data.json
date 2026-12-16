@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-16",
+ "asof": "Data per 16 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "FILM",
+   "v": "7,8×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp537 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "ANDA",
+   "v": "+7,9%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "SMIL",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "FI",
+   "FILM MD Entertainment",
+   "Transaksi Rp25 M · rata-rata 19 hari Rp3,2 M",
+   "7,8×",
+   "dari rata-rata",
+   "Harga +24,3%"
+  ],
+  [
+   "AS",
+   "ASPR Asia Pramulia",
+   "Transaksi Rp29 M · rata-rata 19 hari Rp4,8 M",
+   "6,1×",
+   "dari rata-rata",
+   "Harga +4,4%"
+  ],
+  [
+   "DE",
+   "DEWI Dewi Shri Farmindo",
+   "Transaksi Rp13 M · rata-rata 19 hari Rp3,5 M",
+   "3,7×",
+   "dari rata-rata",
+   "Harga +11,2%"
+  ],
+  [
+   "IA",
+   "IATA MNC Energy Investments",
+   "Transaksi Rp28 M · rata-rata 19 hari Rp7,5 M",
+   "3,7×",
+   "dari rata-rata",
+   "Harga +3,8%"
+  ],
+  [
+   "RA",
+   "RATU Raharja Energi Cepu",
+   "Transaksi Rp47 M · rata-rata 19 hari Rp16 M",
+   "3,0×",
+   "dari rata-rata",
+   "Harga +3,0%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 16 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}

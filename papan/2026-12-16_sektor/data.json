@@ -1,0 +1,123 @@
+{
+ "board": "sektor",
+ "judul": "Rotasi Sektor",
+ "iso": "2026-12-16",
+ "asof": "Data per 16 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Ke sektor mana dana asing bergerak, dan bagaimana harganya.",
+ "cards": [
+  {
+   "l": "ARUS MASUK TERBESAR",
+   "n": "Industri",
+   "v": "+Rp31 M"
+  },
+  {
+   "l": "ARUS KELUAR TERBESAR",
+   "n": "Keuangan",
+   "v": "−Rp965 M"
+  },
+  {
+   "l": "HARGA TERKUAT 5 HARI",
+   "n": "Industri",
+   "v": "+0,1%"
+  },
+  {
+   "l": "HARGA TERLEMAH 5 HARI",
+   "n": "Energi",
+   "v": "−6,4%"
+  }
+ ],
+ "rows": [
+  [
+   "AS",
+   "UN",
+   "Industri",
+   "67 emiten",
+   "+Rp31 M",
+   "5 hari · +0,1%"
+  ],
+  [
+   "SR",
+   "KL",
+   "Kesehatan",
+   "37 emiten",
+   "+Rp11 M",
+   "5 hari · −1,5%"
+  ],
+  [
+   "PA",
+   "MK",
+   "Properti",
+   "91 emiten",
+   "−Rp141 jt",
+   "5 hari · −3,5%"
+  ],
+  [
+   "MP",
+   "IC",
+   "Konsumer Primer",
+   "126 emiten",
+   "−Rp3,0 M",
+   "5 hari · −3,5%"
+  ],
+  [
+   "GI",
+   "TM",
+   "Transportasi",
+   "40 emiten",
+   "−Rp5,9 M",
+   "5 hari · −4,6%"
+  ],
+  [
+   "MK",
+   "MA",
+   "Konsumer Siklikal",
+   "141 emiten",
+   "−Rp33 M",
+   "5 hari · −2,7%"
+  ],
+  [
+   "DC",
+   "GO",
+   "Teknologi",
+   "38 emiten",
+   "−Rp124 M",
+   "5 hari · −4,1%"
+  ],
+  [
+   "BY",
+   "DS",
+   "Energi",
+   "91 emiten",
+   "−Rp206 M",
+   "5 hari · −6,4%"
+  ],
+  [
+   "BR",
+   "TL",
+   "Infrastruktur",
+   "70 emiten",
+   "−Rp279 M",
+   "5 hari · −0,8%"
+  ],
+  [
+   "AM",
+   "TP",
+   "Bahan Baku",
+   "128 emiten",
+   "−Rp366 M",
+   "5 hari · −4,7%"
+  ],
+  [
+   "BB",
+   "BB",
+   "Keuangan",
+   "108 emiten",
+   "−Rp965 M",
+   "5 hari · −3,0%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Arus asing bersih per sektor dalam 5 hari bursa terakhir (10 Des – 16 Des 2026). Perubahan harga = rata-rata tertimbang kapitalisasi saham sektor, bukan indeks sektor resmi. Peta sektor 1 hari ada di Market Pulse."
+}
