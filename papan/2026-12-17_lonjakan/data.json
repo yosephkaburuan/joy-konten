@@ -1,0 +1,59 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-17",
+ "asof": "Data per 17 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "FILM",
+   "v": "14,8×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp603 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "FILM",
+   "v": "+23,1%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "NAYZ",
+   "v": "−8,9%"
+  }
+ ],
+ "rows": [
+  [
+   "FI",
+   "FILM MD Entertainment",
+   "Transaksi Rp66 M · rata-rata 19 hari Rp4,4 M",
+   "14,8×",
+   "dari rata-rata",
+   "Harga +23,1%"
+  ],
+  [
+   "SR",
+   "SRTG Saratoga Investama Sedaya",
+   "Transaksi Rp15 M · rata-rata 19 hari Rp3,1 M",
+   "4,7×",
+   "dari rata-rata",
+   "Harga datar +0,3%"
+  ],
+  [
+   "DE",
+   "DEWI Dewi Shri Farmindo",
+   "Transaksi Rp13 M · rata-rata 19 hari Rp4,0 M",
+   "3,3×",
+   "dari rata-rata",
+   "Harga −2,7%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 17 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 17 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}

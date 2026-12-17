@@ -1,0 +1,79 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-17",
+ "asof": "Data per 17 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "TLKM",
+   "v": "+Rp122 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BBRI",
+   "v": "−Rp613 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "16 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "TKIM",
+   "v": "27 hari"
+  }
+ ],
+ "rows": [
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "17 Des +Rp30 M · 20 hari −Rp101 M",
+   "+Rp122 M",
+   "5 hari",
+   "Harga 0,0%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "17 Des +Rp32 M · 20 hari +Rp476 M",
+   "+Rp71 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga −1,8%"
+  ],
+  [
+   "IC",
+   "ICBP Indofood CBP Sukses Makmur",
+   "17 Des +Rp13 M · 20 hari +Rp155 M",
+   "+Rp49 M",
+   "5 hari",
+   "6 hari beruntun",
+   "Harga −8,2%"
+  ],
+  [
+   "AA",
+   "AADI Adaro Andalan Indonesia",
+   "17 Des +Rp18 M · 20 hari −Rp558 M",
+   "+Rp49 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga −3,5%"
+  ],
+  [
+   "AM",
+   "AMMN Amman Mineral Internasional",
+   "17 Des +Rp8,1 M · 20 hari +Rp94 M",
+   "+Rp40 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga −2,4%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (11 Des – 17 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
