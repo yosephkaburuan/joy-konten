@@ -101,7 +101,12 @@
   "edu-broker-summary-adalah-03": "2026-12-17",
   "edu-krom-bank-punya-siapa-03": "2026-12-17",
   "edu-toba-pulp-lestari-punya-siapa-03": "2026-12-17",
-  "edu-broker-summary-adalah-04": "2026-12-17"
+  "edu-broker-summary-adalah-04": "2026-12-17",
+  "edu-krom-bank-punya-siapa-04": "2026-12-18",
+  "edu-toba-pulp-lestari-punya-siapa-04": "2026-12-18",
+  "edu-broker-summary-adalah-05": "2026-12-18",
+  "edu-krom-bank-punya-siapa-05": "2026-12-18",
+  "edu-toba-pulp-lestari-punya-siapa-05": "2026-12-18"
  },
  "ringkasan": {
   "aktif-IDXBASIC-2026-11-20": "jelasberita",
@@ -311,7 +316,17 @@
   "naik-2026-12-16": "monas",
   "pemegang-kurang-2026-12-16": "monas",
   "lonjakan-2026-12-16": "monas",
-  "naik-IDXNONCYC-2026-12-16": "monas"
+  "naik-IDXNONCYC-2026-12-16": "monas",
+  "beruntun-2026-12-17": "jelasberita",
+  "aktif-IDXBASIC-2026-12-17": "jelasberita",
+  "asing-jual-2026-12-17": "jelasberita",
+  "asing-beli-2026-12-17": "jelasberita",
+  "aktif-IDXENERGY-2026-12-17": "jelasberita",
+  "pemegang-tambah-2026-12-17": "jelasberita",
+  "naik-2026-12-17": "monas",
+  "gambaran-2026-12-17": "monas",
+  "naik-IDXENERGY-2026-12-17": "monas",
+  "pemegang-kurang-2026-12-17": "monas"
  },
  "kartu": {
   "BBTN": "2026-11-23",
@@ -332,14 +347,14 @@
   "AKRA": "2026-12-12",
   "INCO": "2026-12-12",
   "AMMN": "2026-12-14",
-  "GULA": "2026-11-30",
+  "GULA": "2026-12-18",
   "INKP": "2026-12-14",
   "BREN": "2026-11-30",
   "ANTM": "2026-12-14",
   "ARCI": "2026-12-15",
   "TINS": "2026-12-01",
   "AVIA": "2026-12-01",
-  "BRIS": "2026-12-01",
+  "BRIS": "2026-12-18",
   "TMPO": "2026-12-01",
   "INDY": "2026-12-17",
   "BBRI": "2026-12-16",
@@ -351,7 +366,7 @@
   "PGAS": "2026-12-17",
   "MDKA": "2026-12-03",
   "BIPI": "2026-12-03",
-  "PTBA": "2026-12-04",
+  "PTBA": "2026-12-18",
   "OASA": "2026-12-04",
   "BSDE": "2026-12-04",
   "SSIA": "2026-12-04",
@@ -398,7 +413,9 @@
   "ACES": "2026-12-16",
   "IDEA": "2026-12-17",
   "BRPT": "2026-12-17",
-  "BUMI": "2026-12-17"
+  "BUMI": "2026-12-17",
+  "BNGA": "2026-12-18",
+  "SMLE": "2026-12-18"
  },
  "berita": {
   "jelasberita:saham-bbca-harga-2026-12-04": "2026-12-06",
