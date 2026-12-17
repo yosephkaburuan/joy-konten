@@ -8998,12 +8998,15 @@
   "jenis": "edukasi",
   "sumberId": "edu-broker-summary-adalah-04",
   "jadwal": "2026-12-17T06:37:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "📘 Belajar Saham dari Jakarta · Kamis, 17 Desember 2026\n\nBroker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk — Contoh perhitungan\n\nAngka berikut rekaan untuk latihan, bukan data saham tertentu. Misalkan broker XX tercatat net buy tiga hari berturut-turut:\nHari 1: 10.000 | Rp250 | Rp250 juta\nHari 2: 15.000 | Rp246 | Rp369 juta\nHari 3: 5.000 | Rp254 | Rp127 juta\nTotal: 30.000 | ±Rp248,7 | Rp746 juta\nRp746 juta dibagi 3 juta lembar (30.000 lot × 100 lembar) menghasilkan harga rata-rata sekitar Rp248,7. Pada harga Rp200 sampai di bawah Rp500, fraksi harga di BEI adalah Rp2, sehingga harga terdekat yang bisa dipakai adalah Rp248.\nSebagian trader memasang antrean beli satu tick di bawah harga rata-rata itu, dalam contoh ini di Rp246, lalu menunggu harga datang. Antrean seperti ini belum tentu terisi, dan memang tidak perlu dikejar. Aturan fraksi harga lengkap ada di artikel lot, fraksi harga, ARA, dan ARB.\n\nSumber: Academy JOY, 15 Desember 2026. Artikel lengkap ada di komentar pertama 👇\n\n#BelajarSaham #SahamIndonesia #Jakarta\n\nInformasi pendidikan, bukan ajakan membeli atau menjual.",
   "komentar": "Artikel lengkap: https://saham.ijoy.co.id/academy/broker-summary-adalah?utm_source=facebook&utm_medium=social&utm_campaign=edukasi&utm_content=monas_edu-broker-summary-adalah-04\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
   "berkas": "halaman/2026-12-17/monas-04.jpg",
   "dibuat": "2026-12-16T22:31:34.447Z",
-  "alt": "Contoh perhitungan. Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk · Kamis, 17 Desember 2026. Angka berikut rekaan untuk latihan, bukan data saham tertentu. Misalkan broker XX tercatat net buy tiga hari berturut-turut: Hari 1: 10.000 | Rp250 | Rp250 juta Hari 2: 15.000 | Rp246 | Rp369 juta Hari 3: 5.000 | Rp254 | Rp127 juta Total: 30.000 | ±Rp248,7 | Rp746 juta Rp746 juta dibagi 3 juta lembar (30.000 lot × 100 lembar) menghasilkan harga rata-rata sekitar Rp248,7. Pada harga Rp200 sampai di bawah Rp500, fraksi harga di BEI adalah Rp2, sehingga harga terdekat yang bisa dipakai adalah Rp248. Sebagian trader memasang antrean beli satu tick di bawah harga rata-rata itu, dalam contoh ini di "
+  "alt": "Contoh perhitungan. Broker Summary Adalah: Cara Membacanya untuk Melihat Bandar Masuk · Kamis, 17 Desember 2026. Angka berikut rekaan untuk latihan, bukan data saham tertentu. Misalkan broker XX tercatat net buy tiga hari berturut-turut: Hari 1: 10.000 | Rp250 | Rp250 juta Hari 2: 15.000 | Rp246 | Rp369 juta Hari 3: 5.000 | Rp254 | Rp127 juta Total: 30.000 | ±Rp248,7 | Rp746 juta Rp746 juta dibagi 3 juta lembar (30.000 lot × 100 lembar) menghasilkan harga rata-rata sekitar Rp248,7. Pada harga Rp200 sampai di bawah Rp500, fraksi harga di BEI adalah Rp2, sehingga harga terdekat yang bisa dipakai adalah Rp248. Sebagian trader memasang antrean beli satu tick di bawah harga rata-rata itu, dalam contoh ini di ",
+  "fbId": "739273872776036_1515745077326332",
+  "tayangAt": "2026-12-17T06:41:05.015Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-17_monas_05",
