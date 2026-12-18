@@ -28,6 +28,32 @@ async function daftarTren() {
   }).filter(t => t.kata);
 }
 
+
+/* ---------- sumber tambahan: topik ramai di X Indonesia (trends24) + bahan dari Google News ---------- */
+async function trenX() {
+  try {
+    const html = await ambil('https://trends24.in/indonesia/');
+    const blok = (html.match(/<ol class="trend-card__list">([\s\S]*?)<\/ol>/) || [])[1] || '';
+    return [...new Set([...blok.matchAll(/<a[^>]*>([^<]+)<\/a>/g)].map(m => unesc(m[1]).replace(/^#/, '').replace(/([a-z])([A-Z])/g, '$1 $2').trim()))].filter(x => x.length > 2).slice(0, 30);
+  } catch (e) { console.log(`[tren] X: ${e.message}`); return []; }
+}
+async function beritaGoogleNews(kata) {
+  try {
+    const xml = await ambil(`https://news.google.com/rss/search?q=${encodeURIComponent(kata + ' when:2d')}&hl=id&gl=ID&ceid=ID:id`);
+    return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 5).map(m => {
+      const judulPenuh = tag(m[1], 'title'), sumber = tag(m[1], 'source') || (judulPenuh.split(' - ').pop());
+      return { judul: judulPenuh.replace(/ - [^-]+$/, ''), cuplikan: judulPenuh.replace(/ - [^-]+$/, ''), url: tag(m[1], 'link'), sumber };
+    }).filter(b => b.judul);
+  } catch (e) { return []; }
+}
+async function daftarTrenX(pola = COCOK) {
+  const kata = (await trenX()).filter(k => pola.test(k) && !TOLAK.test(k));
+  const hasil = [];
+  for (const k of kata.slice(0, 6)) { const berita = await beritaGoogleNews(k); if (berita.length >= 2) hasil.push({ kata: k, volume: 0, berita, asal: 'Topik yang sedang ramai di X (Twitter) Indonesia' }); }
+  console.log(`[tren] X Indonesia: ${kata.length} topik relevan, ${hasil.length} punya bahan berita`);
+  return hasil;
+}
+
 function saring(daftar, pola = COCOK) {
   return daftar.map(t => {
     const teks = [t.kata, ...t.berita.map(b => b.judul + ' ' + b.cuplikan)].join(' ');
@@ -136,7 +162,7 @@ async function tulisKarosel(t, gaya) {
 
 /* pilih tren teratas yang lolos semua pemeriksaan; mencoba sampai 4 kandidat */
 async function jelasinTren({ gaya, sudah = new Set(), pola }) {
-  const semua = await daftarTren(); console.log(`[tren] ${semua.length} tren dari Google Trends Indonesia`);
+  const semua = (await daftarTren()).concat(await daftarTrenX(pola || COCOK)); console.log(`[tren] ${semua.length} kandidat tren (Google Trends + X Indonesia)`);
   const calon = saring(semua, pola).filter(t => !sudah.has(t.kata.toLowerCase()));
   console.log(`[tren] lolos saringan topik: ${calon.map(t => `${t.kata} (${t.volume}+)`).join('; ') || '-'}`);
   if (!adaAI()) { console.log('[tren] kunci AI (GEMINI_API_KEY / GROQ_API_KEY) belum dipasang: tren belum bisa ditulis'); return null; }
