@@ -53,6 +53,7 @@ async function tanyaAI(prompt) {
       galat = (j.error && j.error.message) || String(r.status);
       const saran = (galat.match(/models\/([a-z0-9.\-]+)/g) || []).map(x => x.slice(7)).filter(x => x !== model);
       if (r.status === 404 || /no longer available|not found|not supported/i.test(galat)) { antre.unshift(...saran); continue; }
+      if ((r.status === 503 || r.status === 429 || /high demand|overloaded|try again/i.test(galat)) && !dicoba.has(model + '#ulang')) { dicoba.add(model + '#ulang'); dicoba.delete(model); antre.unshift(model); await new Promise(x => setTimeout(x, 8000)); continue; }
       break;
     }
     throw new Error('Gemini: ' + galat);
