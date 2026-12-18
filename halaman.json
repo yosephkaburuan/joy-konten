@@ -10,16 +10,13 @@
    "kunci": "jelasberita",
    "nama": "Jelas Berita",
    "id": "705420199566762",
-   "target": 15,
-   "awal": 6,
-   "jenis": {
-    "edukasi": 3,
-    "ringkasan": 6,
-    "kartuSaham": 3,
-    "umum": 3
-   },
+   "target": 0,
+   "awal": 0,
+   "jenis": {},
    "tagarEdukasi": "#BelajarSaham #EdukasiSaham #SahamIndonesia",
-   "sapaEdukasi": "Belajar Saham"
+   "sapaEdukasi": "Belajar Saham",
+   "berita": false,
+   "catatan": "DIHENTIKAN 18 Des 2026 atas permintaan pemilik: tidak ada kiriman harian maupun berita otomatis. Konten Jelas Berita dikerjakan manual/Hermes dengan persetujuan."
   },
   {
    "kunci": "monas",
