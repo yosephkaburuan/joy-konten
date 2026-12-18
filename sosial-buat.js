@@ -169,6 +169,27 @@ const GAYA = {
 };
 const POLA_JKT = /\b(jakarta|dki|transjakarta|mrt|lrt|krl|jaklingko|monas|ancol|kota tua|ragunan|sudirman|thamrin|bundaran hi|ganjil genap|tol dalam kota|pemprov dki|ump dki|banjir jakarta|jabodetabek)\b/i;
 
+
+/* buka setiap url bahan: halaman harus ada (HTTP 200) dan memuat angka/kata kunci dari "isi".
+   Teks halaman asli dipakai sebagai bahan AI, jadi fakta karangan tidak bisa lolos. */
+const PALSU = /1234567890|123456789|12345\b|xxxx|contoh|example|lorem|placeholder/i;
+async function cekSumber(b) {
+  if (PALSU.test(b.url)) return { ok: false, alasan: `url terlihat palsu/contoh: ${b.url}` };
+  let html;
+  try { const r = await fetch(b.url, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; joy-konten/1.0)' }, redirect: 'follow' }); if (!r.ok) return { ok: false, alasan: `url tidak bisa dibuka (HTTP ${r.status}): ${b.url}` }; html = await r.text(); }
+  catch (e) { return { ok: false, alasan: `url gagal dibuka: ${b.url}` }; }
+  const teks = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
+  const norm = x => x.toLowerCase().replace(/\./g, '').replace(/,/g, '.');
+  const angka = (b.isi.match(/\d[\d.,]*/g) || []).map(a => norm(a).replace(/\.$/, '')).filter(a => a.length >= 3);
+  const hilang = angka.filter(a => !norm(teks).includes(a));
+  const kata = [...new Set(b.isi.toLowerCase().match(/[a-z]{6,}/g) || [])];
+  const cocokKata = kata.filter(w => teks.toLowerCase().includes(w)).length;
+  if (hilang.length) return { ok: false, alasan: `angka ${hilang.slice(0, 3).join(', ')} tidak ada di halaman ${b.url}` };
+  if (kata.length && cocokKata / kata.length < 0.5) return { ok: false, alasan: `isi tidak cocok dengan halaman ${b.url}` };
+  const par = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(m => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()).filter(x => x.length > 60).join(' ');
+  return { ok: true, kutipan: (par || teks).slice(0, 2500) };
+}
+
 async function dariIde(k, slot, jadwal) {
   const daftar = ide.filter(x => x.halaman === k && (x.status || 'baru') === 'baru').sort((a, b) => String(a.dibuat || '').localeCompare(String(b.dibuat || '')));
   for (const x of daftar) {
@@ -182,8 +203,13 @@ async function dariIde(k, slot, jadwal) {
     if (!x.topik || !bahan.length) { x.status = 'ditolak'; x.alasan = 'bahan wajib berisi fakta + nama sumber + url artikel/halaman resmi yang spesifik (bukan beranda situs)'; continue; }
     if (k === 'monas' && !POLA_JKT.test(x.topik + ' ' + (x.sudut || ''))) { x.status = 'ditolak'; x.alasan = 'ide Monas harus tentang Jakarta'; continue; }
     if (T.TOLAK.test(x.topik + ' ' + bahan.map(b => b.isi).join(' '))) { x.status = 'ditolak'; x.alasan = 'topik terlarang (politik/kriminal/korban/SARA/gosip/olahraga)'; continue; }
+    if (!x.inspirasi || PALSU.test(x.inspirasi) || !/^https?:\/\/(www\.)?(instagram\.com|tiktok\.com|x\.com|twitter\.com|facebook\.com|youtube\.com)\//.test(x.inspirasi)) { x.status = 'ditolak'; x.alasan = 'inspirasi wajib tautan asli postingan viral (Instagram/TikTok/X/Facebook/YouTube), bukan tautan contoh'; continue; }
     if (!T.adaAI()) { x.status = 'baru'; console.log('[ide] kunci AI belum ada; ide menunggu'); return false; }
-    const t = { kata: x.topik, sudut: x.sudut, asal: 'Topik yang sedang viral di media sosial', berita: bahan.map(b => ({ judul: x.topik, cuplikan: b.isi, sumber: b.sumber })), teks: x.topik + ' ' + bahan.map(b => b.isi).join(' ') };
+    const hasilCek = [];
+    for (const b of bahan) hasilCek.push(await cekSumber(b));
+    const gagal = hasilCek.filter(h => !h.ok);
+    if (gagal.length) { x.status = 'ditolak'; x.alasan = 'sumber tidak terverifikasi: ' + gagal.map(h => h.alasan).join('; ').slice(0, 400); console.log(`[ide] "${x.topik}" ditolak: ${x.alasan}`); continue; }
+    const t = { kata: x.topik, sudut: x.sudut, asal: 'Topik yang sedang viral di media sosial', berita: bahan.map((b, i) => ({ judul: x.topik, cuplikan: hasilCek[i].kutipan, sumber: b.sumber })), teks: x.topik + ' ' + hasilCek.map(h => h.kutipan).join(' ') };
     try {
       const r = await T.tulisKarosel(t, GAYA[k]);
       if (r.tolak) { x.status = 'ditolak'; x.alasan = r.tolak.join('; ').slice(0, 300); console.log(`[ide] "${x.topik}" ditolak: ${x.alasan}`); continue; }
