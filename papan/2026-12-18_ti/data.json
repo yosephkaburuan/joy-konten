@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-18",
+ "asof": "Sesi Senin, 21 Desember 2026 · data penutupan 18 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Senin, 21 Desember 2026 · data penutupan 18 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "GULA",
+   "▲ 2,3%",
+   "Beli 850–860"
+  ],
+  [
+   "BUY",
+   "BBCA",
+   "▲ 2,7%",
+   "Beli 5.900–5.975"
+  ],
+  [
+   "BUY",
+   "PWON",
+   "▲ 3,1%",
+   "Beli 316–320"
+  ],
+  [
+   "BUY",
+   "TLKM",
+   "▲ 3%",
+   "Beli 2.170–2.200"
+  ],
+  [
+   "BUY",
+   "BUVA",
+   "▲ 7,1%",
+   "Beli 290–300"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

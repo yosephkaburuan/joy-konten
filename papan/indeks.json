@@ -1,11 +1,51 @@
 [
  {
-  "key": "mv",
-  "judul": "Ownership Moves",
-  "iso": "2026-12-17",
-  "dir": "papan/2026-12-17_mv",
+  "key": "ti",
+  "judul": "Trading Idea JOY",
+  "iso": "2026-12-18",
+  "dir": "papan/2026-12-18_ti",
   "files": [
    "slide1_daftar.png"
+  ]
+ },
+ {
+  "key": "kg",
+  "judul": "Konglo Market Board",
+  "iso": "2026-12-18",
+  "dir": "papan/2026-12-18_kg",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ]
+ },
+ {
+  "key": "asing",
+  "judul": "Arus Asing Saham",
+  "iso": "2026-12-18",
+  "dir": "papan/2026-12-18_asing",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ]
+ },
+ {
+  "key": "sektor",
+  "judul": "Rotasi Sektor",
+  "iso": "2026-12-18",
+  "dir": "papan/2026-12-18_sektor",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
+  ]
+ },
+ {
+  "key": "lonjakan",
+  "judul": "Lonjakan Transaksi",
+  "iso": "2026-12-18",
+  "dir": "papan/2026-12-18_lonjakan",
+  "files": [
+   "slide1_sorotan.png",
+   "slide2_daftar.png"
   ]
  }
 ]

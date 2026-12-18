@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-18",
+ "asof": "Data per 18 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "MAPI",
+   "v": "15,3×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp1,1 T"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "RATU",
+   "v": "+25,0%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "VKTR",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "MA",
+   "MAPI Mitra Adiperkasa",
+   "Transaksi Rp67 M · rata-rata 19 hari Rp4,4 M",
+   "15,3×",
+   "dari rata-rata",
+   "Harga −4,2%"
+  ],
+  [
+   "TK",
+   "TKIM Pabrik Kertas Tjiwi Kimia",
+   "Transaksi Rp81 M · rata-rata 19 hari Rp7,5 M",
+   "10,8×",
+   "dari rata-rata",
+   "Harga −5,9%"
+  ],
+  [
+   "RA",
+   "RATU Raharja Energi Cepu",
+   "Transaksi Rp206 M · rata-rata 19 hari Rp19 M",
+   "10,7×",
+   "dari rata-rata",
+   "Harga +25,0%"
+  ],
+  [
+   "BN",
+   "BNGA Bank CIMB Niaga",
+   "Transaksi Rp56 M · rata-rata 19 hari Rp5,4 M",
+   "10,3×",
+   "dari rata-rata",
+   "Harga −3,7%"
+  ],
+  [
+   "FI",
+   "FILM MD Entertainment",
+   "Transaksi Rp79 M · rata-rata 19 hari Rp7,8 M",
+   "10,1×",
+   "dari rata-rata",
+   "Harga −6,8%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 18 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}
