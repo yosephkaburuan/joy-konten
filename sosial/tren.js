@@ -39,13 +39,23 @@ function saring(daftar, pola = COCOK) {
 /* ---------- AI (Gemini atau Groq), keluaran wajib JSON ---------- */
 async function tanyaAI(prompt) {
   if (process.env.GEMINI_API_KEY) {
-    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
-      method: 'POST', headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, responseMimeType: 'application/json' } })
-    });
-    const j = await r.json(); if (!r.ok) throw new Error('Gemini: ' + (j.error && j.error.message || r.status));
-    return JSON.parse(j.candidates[0].content.parts.map(p => p.text).join(''));
+    /* nama model Gemini berubah-ubah: coba berurutan, dan ikuti saran model dari pesan galat Google */
+    const antre = [process.env.GEMINI_MODEL, 'gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash'].filter(Boolean);
+    const dicoba = new Set(); let galat = '';
+    while (antre.length) {
+      const model = antre.shift(); if (dicoba.has(model)) continue; dicoba.add(model);
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, responseMimeType: 'application/json' } })
+      });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.candidates) { if (model !== antre[0]) console.log(`[tren] model Gemini: ${model}`); return JSON.parse(j.candidates[0].content.parts.map(p => p.text).join('')); }
+      galat = (j.error && j.error.message) || String(r.status);
+      const saran = (galat.match(/models\/([a-z0-9.\-]+)/g) || []).map(x => x.slice(7)).filter(x => x !== model);
+      if (r.status === 404 || /no longer available|not found|not supported/i.test(galat)) { antre.unshift(...saran); continue; }
+      break;
+    }
+    throw new Error('Gemini: ' + galat);
   }
   if (process.env.GROQ_API_KEY) {
     const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
