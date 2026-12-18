@@ -1,12 +1,20 @@
 {
- "_petunjuk": "Satu file = satu ide. Nama file bebas (mis. 2026-12-19-tarif-krl.json), file berawalan _ diabaikan. Hermes hanya MENAMBAH file baru, tidak mengubah file lama. Sistem mengisi status: dipakai / ditolak (+ alasan).",
+ "_petunjuk": "Satu file = satu ide. Hanya TAMBAH file baru. Setiap bahan WAJIB punya sumber + url halaman spesifik (bukan beranda) + isi fakta persis. Ide Monas wajib tentang Jakarta. Tanpa itu sistem menolak otomatis (alasan ditulis di file).",
  "halaman": "jelasberita",
  "topik": "Tarif KRL berbasis NIK",
  "sudut": "apa artinya bagi penumpang harian",
- "inspirasi": "https://www.instagram.com/p/CONTOH/ (hanya catatan asal ide, tidak pernah dipakai isinya)",
+ "inspirasi": "https://www.instagram.com/p/XXXX/ (WAJIB: tautan postingan viral asal ide; isinya tidak dipakai)",
  "bahan": [
-  { "sumber": "Kompas.com, 18 Des 2026", "isi": "Kutipan/ringkasan fakta dari berita kredibel atau situs resmi, termasuk angka persis seperti tertulis." },
-  { "sumber": "KAI Commuter (situs resmi)", "isi": "Fakta kedua." }
+  {
+   "sumber": "Kompas.com, 18 Des 2026",
+   "url": "https://www.kompas.com/.../judul-artikel-spesifik",
+   "isi": "Ringkasan fakta dari artikel itu, angka ditulis persis seperti di artikel."
+  },
+  {
+   "sumber": "KAI Commuter (situs resmi)",
+   "url": "https://commuterline.id/.../halaman-spesifik",
+   "isi": "Fakta kedua dari halaman resmi."
+  }
  ],
  "dibuat": "2026-12-19T06:00:00+07:00",
  "status": "baru"

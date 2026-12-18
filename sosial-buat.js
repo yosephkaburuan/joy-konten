@@ -173,12 +173,14 @@ async function dariIde(k, slot, jadwal) {
   const daftar = ide.filter(x => x.halaman === k && (x.status || 'baru') === 'baru').sort((a, b) => String(a.dibuat || '').localeCompare(String(b.dibuat || '')));
   for (const x of daftar) {
     x.status = 'diproses';
+    if (x.format === 'tanya' && k === 'monas' && !POLA_JKT.test(x.teks) && !/\b(warga|kota|kampung|betawi|kantor|macet|komuter|ojek|bajaj|busway|halte|stasiun)\b/i.test(x.teks)) { x.status = 'ditolak'; x.alasan = 'pertanyaan Monas harus tentang kehidupan di Jakarta'; continue; }
     if (x.format === 'tanya' && x.teks && x.teks.length <= 200 && !T.TOLAK.test(x.teks)) {
       x.status = 'dipakai'; x.dipakai = hariIni;
       return tambah(k, 'ide-tanya', jadwal, { tema: k, varian: 'besar', label: k === 'monas' ? 'Warga Jakarta Jawab' : 'Ngobrol Soal Uang', judul: x.teks, isi: 'Tulis jawabanmu di kolom komentar 👇' }, `${x.teks}\n\nJawab di komentar ya 👇`, null, slot).then(() => true);
     }
-    const bahan = (x.bahan || []).filter(b => b && b.isi && b.sumber);
-    if (!x.topik || !bahan.length) { x.status = 'ditolak'; x.alasan = 'topik atau bahan (fakta + sumber) kosong'; continue; }
+    const bahan = (x.bahan || []).filter(b => b && b.isi && b.sumber && /^https?:\/\/[^\s/]+\.[^\s]+\/\S+/.test(b.url || ''));
+    if (!x.topik || !bahan.length) { x.status = 'ditolak'; x.alasan = 'bahan wajib berisi fakta + nama sumber + url artikel/halaman resmi yang spesifik (bukan beranda situs)'; continue; }
+    if (k === 'monas' && !POLA_JKT.test(x.topik + ' ' + (x.sudut || ''))) { x.status = 'ditolak'; x.alasan = 'ide Monas harus tentang Jakarta'; continue; }
     if (T.TOLAK.test(x.topik + ' ' + bahan.map(b => b.isi).join(' '))) { x.status = 'ditolak'; x.alasan = 'topik terlarang (politik/kriminal/korban/SARA/gosip/olahraga)'; continue; }
     if (!T.adaAI()) { x.status = 'baru'; console.log('[ide] kunci AI belum ada; ide menunggu'); return false; }
     const t = { kata: x.topik, sudut: x.sudut, asal: 'Topik yang sedang viral di media sosial', berita: bahan.map(b => ({ judul: x.topik, cuplikan: b.isi, sumber: b.sumber })), teks: x.topik + ' ' + bahan.map(b => b.isi).join(' ') };
