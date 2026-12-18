@@ -1,14 +1,15 @@
 {
-  "halaman": "jelasberita",
-  "topik": "Evaluasi Kinerja Reksa Dana Pasar Uang dan SBN Ritel Menjelang Tutup Tahun 2026",
-  "sudut": "bagaimana investor ritel mengamankan imbal hasil di tengah fluktuasi suku bunga",
-  "inspirasi": "https://www.bi.go.id / KSEI data publik",
-  "bahan": [
-    {
-      "sumber": "Bank Indonesia & KSEI, Desember 2026",
-      "isi": "Instrumen investasi berisiko rendah seperti SBN Ritel dan reksa dana pasar uang tetap menjadi pilihan utama masyarakat untuk menjaga likuiditas menjelang libur panjang akhir tahun."
-    }
-  ],
-  "dibuat": "2026-12-18T14:30:00+07:00",
-  "status": "baru"
+ "halaman": "jelasberita",
+ "topik": "Evaluasi Kinerja Reksa Dana Pasar Uang dan SBN Ritel Menjelang Tutup Tahun 2026",
+ "sudut": "bagaimana investor ritel mengamankan imbal hasil di tengah fluktuasi suku bunga",
+ "inspirasi": "https://www.bi.go.id / KSEI data publik",
+ "bahan": [
+  {
+   "sumber": "Bank Indonesia & KSEI, Desember 2026",
+   "isi": "Instrumen investasi berisiko rendah seperti SBN Ritel dan reksa dana pasar uang tetap menjadi pilihan utama masyarakat untuk menjaga likuiditas menjelang libur panjang akhir tahun."
+  }
+ ],
+ "dibuat": "2026-12-18T14:30:00+07:00",
+ "status": "ditolak",
+ "alasan": "bahan wajib berisi fakta + nama sumber + url artikel/halaman resmi yang spesifik (bukan beranda situs)"
 }

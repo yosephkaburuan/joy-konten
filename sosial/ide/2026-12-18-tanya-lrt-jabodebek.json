@@ -1,7 +1,8 @@
 {
-  "halaman": "monas",
-  "format": "tanya",
-  "teks": "Menurut Anda, rute LRT Jabodebek Selatan (Kota Baru-Bekasi) paling nyaman digunakan jam berapa siang hari untuk menghindari jam padat?",
-  "dibuat": "2026-12-18T05:30:00+07:00",
-  "status": "baru"
+ "halaman": "monas",
+ "format": "tanya",
+ "teks": "Menurut Anda, rute LRT Jabodebek Selatan (Kota Baru-Bekasi) paling nyaman digunakan jam berapa siang hari untuk menghindari jam padat?",
+ "dibuat": "2026-12-18T05:30:00+07:00",
+ "status": "ditolak",
+ "alasan": "pemeriksa: Pertanyaan memuat klaim spesifik mengenai nama rute yang belum tentu akurat (LRT Jabodebek Selatan rute Kota Baru-Bekasi tidak sesuai dengan penamaan operasional yang ada saat ini)."
 }

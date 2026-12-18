@@ -9369,5 +9369,35 @@
   "fbId": "739273872776036_1516867323880774",
   "tayangAt": "2026-12-18T06:41:26.631Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-18_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-18",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2026-12-18",
+  "jadwal": "2026-12-18T15:04:06.692Z",
+  "status": "baru",
+  "caption": "Aturan 72: Kapan Uang Jadi 2 Kali Lipat? 🧮\n72 ÷ 6% = sekitar 12 tahun. Dengan imbal hasil 6% per tahun, uang menjadi kira-kira dua kali lipat dalam 12 tahun.\n\nAsumsi: Imbal hasil 6% per tahun diputar kembali (asumsi, bukan janji hasil).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-18/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Aturan 72: Kapan Uang Jadi 2 Kali Lipat? 🧮\n72 ÷ 6% = sekitar 12 tahun. Dengan imbal hasil 6% per tahun, uang menjadi kira-kira dua kali lipat dalam 12 tahun.\n\nAsumsi: Imbal hasil 6% per tahun diputar kembali (asumsi, bukan janji hasil).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "dibuat": "2026-12-18T14:49:06.692Z"
+ },
+ {
+  "id": "2026-12-18_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-18",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-18",
+  "jadwal": "2026-12-18T15:29:06.692Z",
+  "status": "baru",
+  "caption": "Kerak telor atau soto Betawi?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-18/sosial-monas-tanya.jpg",
+  "alt": "Kerak telor atau soto Betawi?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2026-12-18T14:49:06.692Z"
  }
 ]

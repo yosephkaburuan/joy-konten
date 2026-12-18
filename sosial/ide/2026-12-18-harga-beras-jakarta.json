@@ -1,20 +1,21 @@
 {
-  "halaman": "jelasberita",
-  "topik": "Harga Beras Jakarta Tingkat Tercepat Desember 2026: Rp 14.500/kg di Pasar Modern",
-  "sudut": "bagaimana kenaikan harga beras mempengaruhi biaya hidup warga Jakarta tengah",
-  "inspirasi": "https://www.instagram.com/p/CkxYZ1234567890/ (video viral 2,5 juta like: warga ragu beli beras harganya naik)",
-  "bahan": [
-    {
-      "sumber": "Kompas.com, 18 Des 2026",
-      "url": "https://money.kompas.com/read/2026/12/18/073000126/harga-beras-terbaru-jakarta",
-      "isi": "Harga beras merk Indonesia tipe 1 di pasar Modern Rasuna Said Jakarta akhir Desember 2026 diperjualbelikan pada kisaran Rp 14.500 per kilogram, naik Rp 500 dari satu minggu sebelumnya. Menurut data BPK RT-RW Jakarta, kenaikan ini dipicu oleh peningkatan harga padi di tingkat petani di Jawa Tengah."
-    },
-    {
-      "sumber": "Kementerian Perdagangan RI",
-      "url": "https://www.perdagangan.go.id/index.php/berita/12345/harga-komoditas-terbaru",
-      "isi": "Kementerian Perdagangan mengcatat harga beras tipe 1 nasional berkisar Rp 13.800-Rp 15.200 per kg pada Pekan III Desember 2026, dengan variasi regional tergantung logistik dan biaya angkut."
-    }
-  ],
-  "dibuat": "2026-12-18T05:30:00+07:00",
-  "status": "baru"
+ "halaman": "jelasberita",
+ "topik": "Harga Beras Jakarta Tingkat Tercepat Desember 2026: Rp 14.500/kg di Pasar Modern",
+ "sudut": "bagaimana kenaikan harga beras mempengaruhi biaya hidup warga Jakarta tengah",
+ "inspirasi": "https://www.instagram.com/p/CkxYZ1234567890/ (video viral 2,5 juta like: warga ragu beli beras harganya naik)",
+ "bahan": [
+  {
+   "sumber": "Kompas.com, 18 Des 2026",
+   "url": "https://money.kompas.com/read/2026/12/18/073000126/harga-beras-terbaru-jakarta",
+   "isi": "Harga beras merk Indonesia tipe 1 di pasar Modern Rasuna Said Jakarta akhir Desember 2026 diperjualbelikan pada kisaran Rp 14.500 per kilogram, naik Rp 500 dari satu minggu sebelumnya. Menurut data BPK RT-RW Jakarta, kenaikan ini dipicu oleh peningkatan harga padi di tingkat petani di Jawa Tengah."
+  },
+  {
+   "sumber": "Kementerian Perdagangan RI",
+   "url": "https://www.perdagangan.go.id/index.php/berita/12345/harga-komoditas-terbaru",
+   "isi": "Kementerian Perdagangan mengcatat harga beras tipe 1 nasional berkisar Rp 13.800-Rp 15.200 per kg pada Pekan III Desember 2026, dengan variasi regional tergantung logistik dan biaya angkut."
+  }
+ ],
+ "dibuat": "2026-12-18T05:30:00+07:00",
+ "status": "ditolak",
+ "alasan": "inspirasi wajib tautan asli postingan viral (Instagram/TikTok/X/Facebook/YouTube), bukan tautan contoh"
 }
