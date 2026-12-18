@@ -31,7 +31,8 @@ async function daftarTren() {
 function saring(daftar, pola = COCOK) {
   return daftar.map(t => {
     const teks = [t.kata, ...t.berita.map(b => b.judul + ' ' + b.cuplikan)].join(' ');
-    return { ...t, teks, cocok: pola.test(teks), tolak: TOLAK.test(teks) };
+    const judulCocok = t.berita.filter(b => pola.test(b.judul)).length;
+    return { ...t, teks, cocok: pola.test(t.kata) || judulCocok >= 2, tolak: TOLAK.test(teks) };  /* kata kunci tren sendiri harus relevan, atau minimal 2 judul berita */
   }).filter(t => t.cocok && !t.tolak && t.berita.length).sort((a, b) => b.volume - a.volume);
 }
 
