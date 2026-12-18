@@ -33,7 +33,8 @@ async function daftarTren() {
 async function trenX() {
   try {
     const html = await ambil('https://trends24.in/indonesia/');
-    const blok = (html.match(/<ol class="trend-card__list">([\s\S]*?)<\/ol>/) || [])[1] || '';
+    const blok = (html.match(/<ol class="trend-card__list"[^>]*>([\s\S]*?)<\/ol>/) || [])[1] || (html.match(/<ol[^>]*>([\s\S]*?)<\/ol>/) || [])[1] || '';
+    if (process.env.DEBUG_TREN) console.log(`[tren] X html ${html.length} huruf, blok ${blok.length}, contoh: ${blok.slice(0, 300).replace(/\s+/g, ' ')}`);
     return [...new Set([...blok.matchAll(/<a[^>]*>([^<]+)<\/a>/g)].map(m => unesc(m[1]).replace(/^#/, '').replace(/([a-z])([A-Z])/g, '$1 $2').trim()))].filter(x => x.length > 2).slice(0, 30);
   } catch (e) { console.log(`[tren] X: ${e.message}`); return []; }
 }
@@ -47,7 +48,8 @@ async function beritaGoogleNews(kata) {
   } catch (e) { return []; }
 }
 async function daftarTrenX(pola = COCOK) {
-  const kata = (await trenX()).filter(k => pola.test(k) && !TOLAK.test(k));
+  const mentah = await trenX(); const kata = mentah.filter(k => pola.test(k) && !TOLAK.test(k));
+  console.log(`[tren] X Indonesia mentah (${mentah.length}): ${mentah.slice(0, 15).join(', ')}`);
   const hasil = [];
   for (const k of kata.slice(0, 6)) { const berita = await beritaGoogleNews(k); if (berita.length >= 2) hasil.push({ kata: k, volume: 0, berita, asal: 'Topik yang sedang ramai di X (Twitter) Indonesia' }); }
   console.log(`[tren] X Indonesia: ${kata.length} topik relevan, ${hasil.length} punya bahan berita`);
