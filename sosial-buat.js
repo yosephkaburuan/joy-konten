@@ -196,6 +196,10 @@ async function dariIde(k, slot, jadwal) {
     x.status = 'diproses';
     if (x.format === 'tanya' && k === 'monas' && !POLA_JKT.test(x.teks) && !/\b(warga|kota|kampung|betawi|kantor|macet|komuter|ojek|bajaj|busway|halte|stasiun)\b/i.test(x.teks)) { x.status = 'ditolak'; x.alasan = 'pertanyaan Monas harus tentang kehidupan di Jakarta'; continue; }
     if (x.format === 'tanya' && x.teks && x.teks.length <= 200 && !T.TOLAK.test(x.teks)) {
+      if (T.adaAI()) {
+        const v = await T.tanyaAI(`Pertanyaan ini akan diposting ke Facebook Page "${GAYA[k].nama}" (${GAYA[k].sifat}):\n"${x.teks}"\nTolak bila pertanyaan memuat klaim fakta spesifik yang belum tentu benar (nama rute/layanan/tempat yang mungkin keliru, angka, tanggal, harga), menggiring, atau tidak sesuai karakter halaman. Pertanyaan pendapat/pengalaman umum yang akurat boleh.\nBalas JSON: {"aman":true|false,"alasan":"..."}`).catch(() => null);
+        if (!v || v.aman !== true) { x.status = 'ditolak'; x.alasan = 'pemeriksa: ' + ((v && v.alasan) || 'tidak bisa diperiksa'); console.log(`[ide] tanya ditolak: ${x.alasan}`); continue; }
+      }
       x.status = 'dipakai'; x.dipakai = hariIni;
       return tambah(k, 'ide-tanya', jadwal, { tema: k, varian: 'besar', label: k === 'monas' ? 'Warga Jakarta Jawab' : 'Ngobrol Soal Uang', judul: x.teks, isi: 'Tulis jawabanmu di kolom komentar 👇' }, `${x.teks}\n\nJawab di komentar ya 👇`, null, slot).then(() => true);
     }

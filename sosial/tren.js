@@ -150,4 +150,4 @@ async function jelasinTren({ gaya, sudah = new Set(), pola }) {
   return null;
 }
 
-module.exports = { daftarTren, saring, jelasinTren, tulisKarosel,  periksa, cekAngka, promptTren, COCOK, TOLAK, adaAI };
+module.exports = { tanyaAI, daftarTren, saring, jelasinTren, tulisKarosel,  periksa, cekAngka, promptTren, COCOK, TOLAK, adaAI };
