@@ -100,10 +100,10 @@ function periksa(hasil, t) {
 
 /* pilih tren teratas yang lolos semua pemeriksaan; mencoba sampai 4 kandidat */
 async function jelasinTren({ gaya, sudah = new Set(), pola }) {
-  if (!adaAI()) { console.log('[tren] kunci AI (GEMINI_API_KEY / GROQ_API_KEY) belum dipasang: tren dilewati'); return null; }
   const semua = await daftarTren(); console.log(`[tren] ${semua.length} tren dari Google Trends Indonesia`);
   const calon = saring(semua, pola).filter(t => !sudah.has(t.kata.toLowerCase()));
   console.log(`[tren] lolos saringan topik: ${calon.map(t => `${t.kata} (${t.volume}+)`).join('; ') || '-'}`);
+  if (!adaAI()) { console.log('[tren] kunci AI (GEMINI_API_KEY / GROQ_API_KEY) belum dipasang: tren belum bisa ditulis'); return null; }
   for (const t of calon.slice(0, 4)) {
     try {
       const hasil = await tanyaAI(promptTren(t, gaya));
