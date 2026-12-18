@@ -79,6 +79,10 @@ Tugas: buat karosel 5 slide yang MENJELASKAN kenapa topik ini ramai dan apa arti
 Aturan wajib:
 - Pakai HANYA fakta dan angka yang tertulis di bahan. Dilarang menambah angka, tanggal, nama, atau klaim lain dari pengetahuanmu.
 - Kalau bahan tidak cukup jelas, atau topik menyangkut tuduhan terhadap orang, politik, kriminal, korban, SARA, atau gosip: isi "layak": false.
+- Kalau sumber-sumber menyebut angka berbeda untuk hal yang sama, JANGAN pakai angka itu; jelaskan tanpa angka.
+- Jangan menjabarkan singkatan kecuali kepanjangannya tertulis persis di bahan.
+- Sudut pandang nasional; jangan menyebut daerah tertentu kecuali topiknya memang tentang daerah itu.
+- Jangan menyimpulkan lebih jauh dari isi bahan (tanpa "diklaim", "kemungkinan", spekulasi).
 - Tidak boleh ada ajakan membeli/menjual saham atau aset, target harga, atau janji untung.
 - Bahasa Indonesia santai tapi sopan, kalimat pendek, untuk pembaca awam. Tanpa emoji di slide.
 - Slide 1 = judul pemancing rasa ingin tahu (maks 60 huruf) + subjudul 1 kalimat. Slide 2-4 = penjelasan (judul maks 40 huruf, isi maks 220 huruf). Slide 5 = "Artinya buat kamu" (isi maks 220 huruf).
@@ -109,6 +113,14 @@ function periksa(hasil, t) {
   return salah;
 }
 
+/* pemeriksaan kedua: AI memeriksa setiap kalimat terhadap bahan (seperti redaktur pemeriksa fakta) */
+async function verifikasi(hasil, t) {
+  const bahan = t.berita.slice(0, 5).map((b, i) => `[${i + 1}] ${b.sumber}: ${b.judul}. ${b.cuplikan}`).join('\n');
+  const isi = hasil.slides.map((x, i) => `Slide ${i + 1}: ${x.judul} — ${x.isi}`).join('\n') + '\nCaption: ' + hasil.caption;
+  const v = await tanyaAI(`Kamu pemeriksa fakta yang sangat ketat. Bahan berita:\n${bahan}\n\nKonten yang akan diterbitkan:\n${isi}\n\nPeriksa setiap klaim. Tandai sebagai MASALAH bila: tidak didukung bahan, angka berbeda dari bahan, angka yang saling bertentangan ditampilkan, singkatan dijabarkan tanpa dasar di bahan, menyebut daerah/orang yang tidak relevan, atau menyesatkan. Pertanyaan untuk pembaca dan kalimat ajakan cek data resmi BUKAN masalah.\nBalas JSON: {"lolos":true|false,"masalah":["..."]}`);
+  return v && v.lolos === true && !(v.masalah || []).length ? [] : (v && v.masalah && v.masalah.length ? v.masalah : ['pemeriksa fakta tidak meloloskan']);
+}
+
 /* pilih tren teratas yang lolos semua pemeriksaan; mencoba sampai 4 kandidat */
 async function jelasinTren({ gaya, sudah = new Set(), pola }) {
   const semua = await daftarTren(); console.log(`[tren] ${semua.length} tren dari Google Trends Indonesia`);
@@ -120,6 +132,8 @@ async function jelasinTren({ gaya, sudah = new Set(), pola }) {
       const hasil = await tanyaAI(promptTren(t, gaya));
       const salah = periksa(hasil, t);
       if (salah.length) { console.log(`[tren] "${t.kata}" ditolak: ${salah.join('; ')}`); continue; }
+      const cek = await verifikasi(hasil, t);
+      if (cek.length) { console.log(`[tren] "${t.kata}" ditolak pemeriksa fakta: ${cek.slice(0, 3).join('; ')}`); continue; }
       const dipakai = (hasil.sumber_dipakai || []).map(i => t.berita[i - 1]).filter(Boolean);
       const sumber = [...new Set((dipakai.length ? dipakai : t.berita.slice(0, 2)).map(b => b.sumber))].slice(0, 3);
       return { tren: t, hasil, sumber };
