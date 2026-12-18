@@ -1,15 +1,20 @@
 # Konten otomatis Monas & Jelas Berita
 
-Dibuat oleh `sosial-buat.js`, dijadwalkan `.github/workflows/sosial-fb.yml`, ditayangkan `tayang.js` (tiap 30 menit). Tanpa wajah, tanpa tautan, maksimal 2 kiriman per Halaman per hari.
+Dibuat oleh `sosial-buat.js`, dijadwalkan `.github/workflows/sosial-fb.yml`, ditayangkan `tayang.js` (tiap 30 menit). Tanpa wajah, tanpa tautan, **5 kiriman per Halaman per hari**: 2 tetap (tabel di bawah) + 3 slot dinamis (07.05, 11.05, 15.05 WIB).
 
 | Jam (WIB) | Monas | Jelas Berita |
 |---|---|---|
 | 06.30 | Cuaca Jakarta hari ini (BMKG) | |
-| siang | | Jelasin Tren: karosel 5 slide dari Google Trends + AI (dibuat 10.05, dicoba lagi 15.05) |
 | 17.00 / 19.00 | Sen Semangat · Sel & Min Warga Jakarta Jawab · Rab Tahukah Kamu · Kam Jakarta Lagi Ramai (tren, cadangan: pertanyaan) · Jum Akhir Pekan ke Mana (17.00) · Sab Kamus Betawi | |
 | 19.30 | | Sen & Jum Waspada Bodong · Rab & Sab Kalkulator Uang · Sel, Kam, Min Ngobrol Soal Uang |
 
 Hari penting (tanggal tetap di `bank.js`, hari raya lain di `hari-penting.json`) menggantikan kiriman malam.
+
+## Slot dinamis (3 per Halaman per hari)
+Urutan sumber: (1) ide dari Hermes di `sosial/ide/` → (2) tren Google Trends Indonesia (Monas: hanya topik Jakarta) → (3) cadangan dari bank konten.
+
+### Ide dari Hermes (konten viral Instagram)
+Hermes mencari postingan yang sedang viral, lalu menyetor **topiknya saja** sebagai satu file baru di `sosial/ide/` (lihat `_CONTOH.json` dan `_CONTOH-TANYA.json`), lengkap dengan fakta dan sumber berita/situs resmi. Gambar, video, dan caption milik akun lain tidak pernah disalin: tulisan dan desain dibuat ulang oleh sistem, diperiksa dua lapis, lalu diposting. Ide yang tidak punya fakta + sumber, atau menyangkut topik terlarang, otomatis ditolak (alasan ditulis di file).
 
 ## Pengaman Jelasin Tren
 1. Hanya topik uang, harga, pekerjaan, layanan publik, perusahaan (`COCOK` di `tren.js`).

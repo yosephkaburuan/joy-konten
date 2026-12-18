@@ -1,6 +1,6 @@
 /* Generator konten otomatis Halaman Monas dan Jelas Berita (tanpa wajah, tanpa tautan).
    Menaruh kiriman di antrian-halaman.json; penayangan tetap oleh tayang.js (tiap 30 menit).
-   Maksimal 2 kiriman per Halaman per hari.
+   Maksimal 5 kiriman per Halaman per hari: 2 tetap (mode harian) + 3 dinamis (mode dinamis: ide Hermes > tren Google > cadangan).
 
    MONAS (kalender mingguan, diadaptasi dari pola Inspirasi/Interaksi/Edukasi/Viral):
      06.30 Cuaca Jakarta hari ini (BMKG)                       -> tiap hari
@@ -12,7 +12,7 @@
    Hari penting (sosial/hari-penting.json + tanggal tetap di bank.js) menggantikan kiriman malam.
 
    Pakai:  node sosial-buat.js --mode=harian        (jalan 05.40 WIB)
-           node sosial-buat.js --mode=tren          (jalan 10.05 dan 15.05 WIB)
+           node sosial-buat.js --mode=dinamis       (jalan 07.05, 11.05, 15.05 WIB; satu slot per Halaman tiap jalan)
            tambahan: --uji (tanpa gambar, tanpa menulis), --tgl=2026-12-21 (tanggal lain), --halaman=monas */
 const fs = require('fs'), path = require('path');
 const B = require('./sosial/bank');
@@ -24,7 +24,7 @@ const UJI = A.includes('--uji'), MODE = arg('mode', 'harian'), HANYA = arg('hala
 const QFILE = process.env.ANTRIAN_HALAMAN || 'antrian-halaman.json';
 const SFILE = 'sosial/status.json', HFILE = 'sosial/hari-penting.json';
 const OUT = process.env.OUT_HALAMAN || 'halaman';
-const MAKS = 2, ULANG_HARI = 60;
+const MAKS = 5, ULANG_HARI = 60;   /* 5 kiriman per Halaman per hari: 2 tetap (harian) + 3 dinamis */
 const HARI = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
 const BLN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
 
@@ -56,8 +56,8 @@ function pilih(nama, daftar, kunci = (x, i) => String(i)) {
 const milikHariIni = k => antrean.concat(baru).filter(x => x.halaman === k && x.tglPos === hariIni && x.sosial);
 const sudahAda = id => antrean.concat(baru).some(x => x.id === id);
 
-async function tambah(k, jenis, jadwal, kartu, caption, alt) {
-  const id = `${hariIni}_${k}_sosial_${jenis}`;
+async function tambah(k, jenis, jadwal, kartu, caption, alt, slot) {
+  const id = `${hariIni}_${k}_sosial_${slot || jenis}`;
   if (sudahAda(id)) { console.log(`[${k}] ${jenis}: sudah ada, dilewati`); return; }
   if (milikHariIni(k).length >= MAKS) { console.log(`[${k}] ${jenis}: kuota ${MAKS} kiriman hari ini penuh`); return; }
   const kartuList = Array.isArray(kartu) ? kartu : [kartu];
@@ -147,32 +147,100 @@ async function jbHarian() {
   return tambah(k, 'tanya', jam('19:30'), { tema: k, varian: 'besar', label: 'Ngobrol Soal Uang', judul: q, isi: 'Jawab di komentar, kita bahas jawaban paling menarik 👇' }, `${q}\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi`);
 }
 
-async function kirimTren(k, jenis, jadwal, t, label, tagar) {
+async function kirimTren(k, jenis, jadwal, t, label, tagar, slot) {
   const s = t.hasil.slides;
   const kartu = s.map((x, i) => ({ tema: k, varian: 'slide', label, nomor: i + 1, dari: s.length, judul: x.judul, isi: x.isi, sumber: 'Sumber: ' + t.sumber.join(', ') }));
   const cap = `${t.hasil.caption}\n\nSumber: ${t.sumber.join(', ')} (${tglPanjang(hariIni)}).${t.hasil.topik_saham ? '\nInformasi edukasi, bukan ajakan membeli atau menjual.' : ''}\n${tagar}`;
   status.tren[t.tren.kata.toLowerCase()] = hariIni;
-  return tambah(k, jenis, jadwal, kartu, cap, s.map(x => x.judul + '. ' + x.isi).join(' '));
+  return tambah(k, jenis, jadwal, kartu, cap, s.map(x => x.judul + '. ' + x.isi).join(' '), slot);
 }
 
-async function jbTren() {
-  const k = 'jelasberita';
-  if (milikHariIni(k).some(x => x.jenis === 'sosial-tren')) { console.log('[jelasberita] tren hari ini sudah ada'); return; }
-  for (const [kata, tgl] of Object.entries(status.tren)) if ((Date.parse(hariIni) - Date.parse(tgl)) / 864e5 > 14) delete status.tren[kata];
-  const t = await T.jelasinTren({ gaya: { nama: 'Jelas Berita', sifat: 'menjelaskan topik yang sedang ramai dengan data, untuk masyarakat umum, netral dan tidak menghakimi' }, sudah: new Set(Object.keys(status.tren)) });
-  if (!t) { console.log('[jelasberita] belum ada tren yang lolos pemeriksaan; dicoba lagi pada jadwal berikutnya'); return; }
-  return kirimTren(k, 'tren', new Date(now.getTime() + 15 * 60e3), t, 'Jelasin Tren', '#JelasBerita #TrenHariIni');
+
+
+/* ---------------- SLOT DINAMIS (3 per Halaman per hari) ----------------
+   Urutan sumber: 1) ide dari Hermes (sosial/ide.json)  2) tren Google  3) cadangan dari bank konten.
+   Ide Hermes = TOPIK viral (mis. dari Instagram) + fakta dan sumbernya. Isi dan desain selalu dibuat ulang di sini;
+   gambar/teks unggahan orang lain tidak pernah dipakai. */
+const IDIR = 'sosial/ide';
+const ide = (fs.existsSync(IDIR) ? fs.readdirSync(IDIR) : []).filter(f => f.endsWith('.json') && !f.startsWith('_')).map(f => { const x = load(path.join(IDIR, f), null); if (x) { x._berkas = f; x._ubah = JSON.stringify({ ...x, _ubah: undefined }); } return x; }).filter(Boolean);
+const GAYA = {
+  monas: { nama: 'Monas', sifat: 'halaman warga Jakarta, utilitas dan info kota, ramah dan santai' },
+  jelasberita: { nama: 'Jelas Berita', sifat: 'menjelaskan topik yang sedang ramai dengan data, untuk masyarakat umum, netral dan tidak menghakimi' }
+};
+const POLA_JKT = /\b(jakarta|dki|transjakarta|mrt|lrt|krl|jaklingko|monas|ancol|kota tua|ragunan|sudirman|thamrin|bundaran hi|ganjil genap|tol dalam kota|pemprov dki|ump dki|banjir jakarta|jabodetabek)\b/i;
+
+async function dariIde(k, slot, jadwal) {
+  const daftar = ide.filter(x => x.halaman === k && (x.status || 'baru') === 'baru').sort((a, b) => String(a.dibuat || '').localeCompare(String(b.dibuat || '')));
+  for (const x of daftar) {
+    x.status = 'diproses';
+    if (x.format === 'tanya' && x.teks && x.teks.length <= 200 && !T.TOLAK.test(x.teks)) {
+      x.status = 'dipakai'; x.dipakai = hariIni;
+      return tambah(k, 'ide-tanya', jadwal, { tema: k, varian: 'besar', label: k === 'monas' ? 'Warga Jakarta Jawab' : 'Ngobrol Soal Uang', judul: x.teks, isi: 'Tulis jawabanmu di kolom komentar 👇' }, `${x.teks}\n\nJawab di komentar ya 👇`, null, slot).then(() => true);
+    }
+    const bahan = (x.bahan || []).filter(b => b && b.isi && b.sumber);
+    if (!x.topik || !bahan.length) { x.status = 'ditolak'; x.alasan = 'topik atau bahan (fakta + sumber) kosong'; continue; }
+    if (T.TOLAK.test(x.topik + ' ' + bahan.map(b => b.isi).join(' '))) { x.status = 'ditolak'; x.alasan = 'topik terlarang (politik/kriminal/korban/SARA/gosip/olahraga)'; continue; }
+    if (!T.adaAI()) { x.status = 'baru'; console.log('[ide] kunci AI belum ada; ide menunggu'); return false; }
+    const t = { kata: x.topik, sudut: x.sudut, asal: 'Topik yang sedang viral di media sosial', berita: bahan.map(b => ({ judul: x.topik, cuplikan: b.isi, sumber: b.sumber })), teks: x.topik + ' ' + bahan.map(b => b.isi).join(' ') };
+    try {
+      const r = await T.tulisKarosel(t, GAYA[k]);
+      if (r.tolak) { x.status = 'ditolak'; x.alasan = r.tolak.join('; ').slice(0, 300); console.log(`[ide] "${x.topik}" ditolak: ${x.alasan}`); continue; }
+      x.status = 'dipakai'; x.dipakai = hariIni;
+      await kirimTren(k, 'ide', jadwal, r, k === 'monas' ? 'Jakarta Lagi Ramai' : 'Lagi Viral', k === 'monas' ? '#JakartaHariIni #Jakarta' : '#JelasBerita #LagiViral', slot);
+      return true;
+    } catch (e) { x.status = 'baru'; console.log(`[ide] "${x.topik}" gagal sementara: ${e.message}`); return false; }
+  }
+  return false;
+}
+
+async function dariTren(k, slot, jadwal) {
+  const t = await T.jelasinTren({ gaya: GAYA[k], sudah: new Set(Object.keys(status.tren)), pola: k === 'monas' ? POLA_JKT : undefined }).catch(e => { console.log(`[${k}] tren gagal: ${e.message}`); return null; });
+  if (!t) return false;
+  await kirimTren(k, 'tren', jadwal, t, k === 'monas' ? 'Jakarta Lagi Ramai' : 'Jelasin Tren', k === 'monas' ? '#JakartaHariIni #Jakarta' : '#JelasBerita #TrenHariIni', slot);
+  return true;
+}
+
+async function cadangan(k, slot, jadwal) {
+  const sudah = milikHariIni(k).map(x => x.jenis);
+  if (k === 'monas') {
+    const pilihan = ['fakta', 'tanya', 'betawi', 'semangat'].filter(j => !sudah.includes('sosial-' + j));
+    const j = pilihan[0] || 'tanya';
+    if (j === 'fakta') { const f = pilih('faktaJakarta', B.faktaJakarta); return tambah(k, 'fakta', jadwal, { tema: k, varian: 'besar', label: 'Tahukah Kamu?', judul: f.teks, sumber: 'Sumber: ' + f.sumber }, `Tahukah kamu? 🤔\n${f.teks}\n\nSudah tahu belum sebelumnya?\n\nSumber: ${f.sumber}.\n#TahukahKamu #Jakarta`, null, slot); }
+    if (j === 'betawi') { const w = pilih('betawi', B.kosakataBetawi, x => x.kata); return tambah(k, 'betawi', jadwal, { tema: k, varian: 'kata', label: 'Kamus Betawi', judul: w.kata, isi: w.arti, contoh: w.contoh }, `Kamus Betawi: "${w.kata}" = ${w.arti}.\nContoh: ${w.contoh}\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta`, null, slot); }
+    if (j === 'semangat') { const q = pilih('semangat', B.semangat); return tambah(k, 'semangat', jadwal, { tema: k, varian: 'besar', label: 'Kata Hari Ini', judul: q }, `${q}\n\nSetuju nggak, warga Jakarta?\n\n#Jakarta`, null, slot); }
+    const q = pilih('tanyaJakarta', B.tanyaJakarta); return tambah(k, 'tanya', jadwal, { tema: k, varian: 'besar', label: 'Warga Jakarta Jawab', judul: q, isi: 'Tulis jawabanmu di kolom komentar 👇' }, `${q}\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta`, null, slot);
+  }
+  const pilihan = ['kalkulator', 'bodong', 'tanya'].filter(j => !sudah.includes('sosial-' + j));
+  const j = pilihan[0] || 'tanya';
+  if (j === 'bodong') { const b = pilih('bodong', B.bodong, x => x.judul); return tambah(k, 'bodong', jadwal, { tema: k, varian: 'daftar', label: 'Waspada!', judul: b.judul, poin: b.poin, catatan: 'Ragu? Tanya dulu ke Kontak OJK 157 sebelum transfer.' }, `⚠️ ${b.judul}\n${b.poin.map(p => '• ' + p).join('\n')}\n\nSimpan dan bagikan ke keluarga.\nKamu pernah ditawari yang mirip seperti ini?\n\nSumber: imbauan OJK.\n#WaspadaInvestasiBodong`, null, slot); }
+  if (j === 'kalkulator') { const c = pilih('kalkulator', B.kalkulator, x => x.id); const h = c.hitung(); const angka = h.satuan ? `${String(h.angka).replace('.', ',')} ${h.satuan}` : rp(h.angka); return tambah(k, 'kalkulator', jadwal, { tema: k, varian: 'angka', label: 'Kalkulator Uang', judul: c.judul, angka, isi: h.kalimat, asumsi: h.asumsi, sumber: 'Hitungan Jelas Berita' }, `${c.judul} 🧮\n${h.kalimat}\n\nAsumsi: ${h.asumsi}\nAngkamu sendiri berapa?\n\n#KeuanganPribadi`, null, slot); }
+  const q = pilih('tanyaUang', B.tanyaUang); return tambah(k, 'tanya', jadwal, { tema: k, varian: 'besar', label: 'Ngobrol Soal Uang', judul: q, isi: 'Jawab di komentar 👇' }, `${q}\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang`, null, slot);
+}
+
+async function dinamis() {
+  for (const k of ['jelasberita', 'monas']) {
+    if (HANYA && HANYA !== k) continue;
+    const n = milikHariIni(k).filter(x => /_sosial_dinamis-\d$/.test(x.id)).length;
+    if (n >= 3) { console.log(`[${k}] 3 slot dinamis hari ini sudah terisi`); continue; }
+    const slot = `dinamis-${n + 1}`, jadwal = new Date(now.getTime() + (k === 'monas' ? 40 : 15) * 60e3);
+    for (const [kata, tgl] of Object.entries(status.tren)) if ((Date.parse(hariIni) - Date.parse(tgl)) / 864e5 > 14) delete status.tren[kata];
+    if (await dariIde(k, slot, jadwal)) continue;
+    if (await dariTren(k, slot, jadwal)) continue;
+    console.log(`[${k}] ${slot}: tidak ada ide/tren yang lolos, pakai cadangan`);
+    await cadangan(k, slot, jadwal);
+  }
 }
 
 (async () => {
   console.log(`[sosial] mode ${MODE}, ${tglPanjang(hariIni)}${UJI ? ' (uji)' : ''}`);
   try {
     if (MODE === 'harian') { if (!HANYA || HANYA === 'monas') await monasHarian(); if (!HANYA || HANYA === 'jelasberita') await jbHarian(); }
-    else if (MODE === 'tren') await jbTren();
+    else if (MODE === 'dinamis' || MODE === 'tren') await dinamis();
     else throw new Error('mode tidak dikenal: ' + MODE);
   } finally { await R.tutup(); }
   if (UJI) { console.log(`\n(uji) ${baru.length} kiriman, tidak ada yang disimpan`); return; }
   if (baru.length) fs.writeFileSync(QFILE, JSON.stringify(antrean.concat(baru), null, 1));
   fs.mkdirSync(path.dirname(SFILE), { recursive: true }); fs.writeFileSync(SFILE, JSON.stringify(status, null, 1));
+  for (const x of ide) if (x._ubah !== JSON.stringify({ ...x, _ubah: undefined })) { const { _berkas, _ubah, ...isi } = x; fs.writeFileSync(path.join(IDIR, _berkas), JSON.stringify(isi, null, 1)); }
   console.log(`[sosial] ${baru.length} kiriman baru masuk antrean`);
 })().catch(e => { console.error('[sosial] gagal: ' + (e.stack || e.message)); process.exitCode = 1; });

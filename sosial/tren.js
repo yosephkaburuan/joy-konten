@@ -72,11 +72,11 @@ const adaAI = () => !!(process.env.GEMINI_API_KEY || process.env.GROQ_API_KEY);
 
 function promptTren(t, gaya) {
   const bahan = t.berita.slice(0, 5).map((b, i) => `[${i + 1}] ${b.sumber}: ${b.judul}. ${b.cuplikan}`).join('\n');
-  return `Kamu redaktur Facebook Page "${gaya.nama}" (${gaya.sifat}). Topik sedang tren di Google Indonesia: "${t.kata}".
+  return `Kamu redaktur Facebook Page "${gaya.nama}" (${gaya.sifat}). ${t.asal || 'Topik sedang tren di Google Indonesia'}: "${t.kata}".
 Bahan berita (SATU-SATUNYA sumber fakta yang boleh dipakai):
 ${bahan}
 
-Tugas: buat karosel 5 slide yang MENJELASKAN kenapa topik ini ramai dan apa artinya bagi orang biasa.
+Tugas: buat karosel 5 slide yang MENJELASKAN kenapa topik ini ramai dan apa artinya bagi orang biasa.${t.sudut ? ' Sudut yang diminta: ' + t.sudut + '.' : ''}
 Aturan wajib:
 - Pakai HANYA fakta dan angka yang tertulis di bahan. Dilarang menambah angka, tanggal, nama, atau klaim lain dari pengetahuanmu.
 - Kalau bahan tidak cukup jelas, atau topik menyangkut tuduhan terhadap orang, politik, kriminal, korban, SARA, atau gosip: isi "layak": false.
@@ -122,6 +122,18 @@ async function verifikasi(hasil, t) {
   return v && v.lolos === true && !(v.masalah || []).length ? [] : (v && v.masalah && v.masalah.length ? v.masalah : ['pemeriksa fakta tidak meloloskan']);
 }
 
+/* tulis satu karosel dari satu topik (tren Google atau ide Hermes), lalu dua lapis pemeriksaan */
+async function tulisKarosel(t, gaya) {
+  const hasil = await tanyaAI(promptTren(t, gaya));
+  const salah = periksa(hasil, t);
+  if (salah.length) return { tolak: salah };
+  const cek = await verifikasi(hasil, t);
+  if (cek.length) return { tolak: ['pemeriksa fakta: ' + cek.slice(0, 3).join('; ')] };
+  const dipakai = (hasil.sumber_dipakai || []).map(i => t.berita[i - 1]).filter(Boolean);
+  const sumber = [...new Set((dipakai.length ? dipakai : t.berita.slice(0, 2)).map(b => b.sumber))].slice(0, 3);
+  return { tren: t, hasil, sumber };
+}
+
 /* pilih tren teratas yang lolos semua pemeriksaan; mencoba sampai 4 kandidat */
 async function jelasinTren({ gaya, sudah = new Set(), pola }) {
   const semua = await daftarTren(); console.log(`[tren] ${semua.length} tren dari Google Trends Indonesia`);
@@ -130,17 +142,12 @@ async function jelasinTren({ gaya, sudah = new Set(), pola }) {
   if (!adaAI()) { console.log('[tren] kunci AI (GEMINI_API_KEY / GROQ_API_KEY) belum dipasang: tren belum bisa ditulis'); return null; }
   for (const t of calon.slice(0, 4)) {
     try {
-      const hasil = await tanyaAI(promptTren(t, gaya));
-      const salah = periksa(hasil, t);
-      if (salah.length) { console.log(`[tren] "${t.kata}" ditolak: ${salah.join('; ')}`); continue; }
-      const cek = await verifikasi(hasil, t);
-      if (cek.length) { console.log(`[tren] "${t.kata}" ditolak pemeriksa fakta: ${cek.slice(0, 3).join('; ')}`); continue; }
-      const dipakai = (hasil.sumber_dipakai || []).map(i => t.berita[i - 1]).filter(Boolean);
-      const sumber = [...new Set((dipakai.length ? dipakai : t.berita.slice(0, 2)).map(b => b.sumber))].slice(0, 3);
-      return { tren: t, hasil, sumber };
+      const r = await tulisKarosel(t, gaya);
+      if (r.tolak) { console.log(`[tren] "${t.kata}" ditolak: ${r.tolak.join('; ')}`); continue; }
+      return r;
     } catch (e) { console.log(`[tren] "${t.kata}" gagal: ${e.message}`); }
   }
   return null;
 }
 
-module.exports = { daftarTren, saring, jelasinTren, periksa, cekAngka, promptTren, COCOK, TOLAK, adaAI };
+module.exports = { daftarTren, saring, jelasinTren, tulisKarosel,  periksa, cekAngka, promptTren, COCOK, TOLAK, adaAI };

@@ -1,0 +1,13 @@
+{
+ "_petunjuk": "Satu file = satu ide. Nama file bebas (mis. 2026-12-19-tarif-krl.json), file berawalan _ diabaikan. Hermes hanya MENAMBAH file baru, tidak mengubah file lama. Sistem mengisi status: dipakai / ditolak (+ alasan).",
+ "halaman": "jelasberita",
+ "topik": "Tarif KRL berbasis NIK",
+ "sudut": "apa artinya bagi penumpang harian",
+ "inspirasi": "https://www.instagram.com/p/CONTOH/ (hanya catatan asal ide, tidak pernah dipakai isinya)",
+ "bahan": [
+  { "sumber": "Kompas.com, 18 Des 2026", "isi": "Kutipan/ringkasan fakta dari berita kredibel atau situs resmi, termasuk angka persis seperti tertulis." },
+  { "sumber": "KAI Commuter (situs resmi)", "isi": "Fakta kedua." }
+ ],
+ "dibuat": "2026-12-19T06:00:00+07:00",
+ "status": "baru"
+}

@@ -2,11 +2,11 @@ name: Konten Monas & Jelas Berita (otomatis)
 on:
   schedule:
     - cron: '40 22 * * *'    # 05.40 WIB: kiriman harian Monas (cuaca + rotasi) dan Jelas Berita (malam)
-    - cron: '5 3,8 * * *'    # 10.05 dan 15.05 WIB: Jelasin Tren untuk Jelas Berita
+    - cron: '5 0,4,8 * * *'  # 07.05, 11.05, 15.05 WIB: slot dinamis (ide Hermes > tren Google > cadangan), 1 per Halaman tiap jalan
   workflow_dispatch:
     inputs:
       mode:
-        description: 'harian / tren'
+        description: 'harian / dinamis'
         default: 'harian'
       uji:
         description: 'Uji saja tanpa menyimpan? (ya / tidak)'
@@ -35,7 +35,7 @@ jobs:
         run: |
           MODE="${{ github.event.inputs.mode }}"
           if [ -z "$MODE" ]; then
-            if [ "${{ github.event.schedule }}" = "40 22 * * *" ]; then MODE=harian; else MODE=tren; fi
+            if [ "${{ github.event.schedule }}" = "40 22 * * *" ]; then MODE=harian; else MODE=dinamis; fi
           fi
           if [ "${{ github.event.inputs.uji }}" = "ya" ]; then node sosial-buat.js --mode=$MODE --uji; else node sosial-buat.js --mode=$MODE; fi
       - name: Simpan hasil
