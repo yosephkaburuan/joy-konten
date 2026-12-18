@@ -1,0 +1,48 @@
+name: Konten Monas & Jelas Berita (otomatis)
+on:
+  schedule:
+    - cron: '40 22 * * *'    # 05.40 WIB: kiriman harian Monas (cuaca + rotasi) dan Jelas Berita (malam)
+    - cron: '5 3,8 * * *'    # 10.05 dan 15.05 WIB: Jelasin Tren untuk Jelas Berita
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'harian / tren'
+        default: 'harian'
+      uji:
+        description: 'Uji saja tanpa menyimpan? (ya / tidak)'
+        default: 'tidak'
+permissions:
+  contents: write
+concurrency:
+  group: halaman-joy
+  cancel-in-progress: false
+jobs:
+  buat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pasang Playwright
+        run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - name: Buat kiriman
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          UJI_JARINGAN: '1'
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "40 22 * * *" ]; then MODE=harian; else MODE=tren; fi
+          fi
+          if [ "${{ github.event.inputs.uji }}" = "ya" ]; then node sosial-buat.js --mode=$MODE --uji; else node sosial-buat.js --mode=$MODE; fi
+      - name: Simpan hasil
+        if: always() && github.event.inputs.uji != 'ya'
+        run: |
+          git config user.name "joy-konten"
+          git config user.email "joy-konten@users.noreply.github.com"
+          git add antrian-halaman.json halaman sosial 2>/dev/null || true
+          git commit -m "Sosial: kiriman Monas & Jelas Berita $(date -u +%Y-%m-%dT%H:%MZ)" || echo "tidak ada perubahan"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 5; done

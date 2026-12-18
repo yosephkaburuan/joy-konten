@@ -1,0 +1,120 @@
+/* Mesin "Jelasin Tren": Google Trends Indonesia -> saring topik uang/layanan publik -> AI menulis karosel
+   HANYA dari cuplikan berita yang menyertai tren -> diperiksa otomatis sebelum masuk antrean.
+   Kunci AI (salah satu) di GitHub Secrets: GEMINI_API_KEY atau GROQ_API_KEY. Tanpa kunci, tren dilewati. */
+
+const RSS = ['https://trends.google.com/trending/rss?geo=ID', 'https://trends.google.co.id/trending/rss?geo=ID'];
+
+/* topik yang relevan dengan uang, harga, pekerjaan, layanan publik, perusahaan */
+const COCOK = /\b(harga|bbm|pertalite|pertamax|solar|lpg|elpiji|listrik|tarif|gaji|umr|ump|thr|pajak|pph|ppn|coretax|npwp|bansos|blt|pip|kip|pkh|bpjs|cpns|pppk|asn|bkn|pns|pensiun|pinjol|paylater|utang|hutang|kredit|cicilan|kpr|bank|bunga|bi rate|suku bunga|rupiah|dolar|kurs|emas|antam|saham|ihsg|dividen|ipo|ojk|investasi|reksadana|obligasi|sbn|ori|sukuk|inflasi|daya beli|ekonomi|phk|lowongan|kerja|promo|diskon|belanja|jsm|harbolnas|tiket|mudik|tol|kereta|krl|mrt|transjakarta|ojol|tarif ojol|beras|cabai|minyak goreng|gula|telur|pangan|subsidi|dana|gopay|ovo|shopee|tokopedia|qris|e-wallet|dompet digital|token|pulsa|tagihan|penagih|debt collector|tilang|samsat|stnk|sim|e-ktp|ktp|kk|dukcapil|haji|umrah|unilever|telkom|pln|garuda|blok|tambang|nikel|timah|batu bara|sawit|kopi|startup|bisnis|umkm)\b/i;
+
+/* topik yang tidak boleh diangkat otomatis */
+const TOLAK = /\b(korupsi|tersangka|terdakwa|ditangkap|penangkapan|polisi|polri|polda|propam|kapolri|kpk|kejaksaan|jaksa|vonis|sidang|bunuh|pembunuhan|tewas|meninggal|wafat|korban|kecelakaan|tabrak|kebakaran|gempa|banjir bandang|longsor|tsunami|cabul|pemerkosaan|asusila|narkoba|sabu|judi|judol|teroris|bom|perang|partai|pilkada|pilpres|pemilu|caleg|presiden|wakil presiden|menteri|dpr|mpr|gubernur|bupati|wali kota|demo|unjuk rasa|kerusuhan|agama|kafir|penistaan|lgbt|selingkuh|cerai|perselingkuhan|skandal|viral video|video syur|vs|liga|klasemen|skor|timnas|piala|ucl|uecl|nba|motogp|f1)\b/i;
+
+const ambil = async (u, opsi = {}) => { const r = await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0 joy-konten/1.0' }, ...opsi }); if (!r.ok) throw new Error(`HTTP ${r.status} ${u.split('?')[0]}`); return r.text(); };
+const unesc = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/<[^>]+>/g, '').trim();
+const tag = (s, t) => { const m = s.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)); return m ? unesc(m[1]) : ''; };
+
+async function daftarTren() {
+  let xml = '';
+  for (const u of RSS) { try { xml = await ambil(u); break; } catch (e) { console.log(`[tren] ${e.message}`); } }
+  if (!xml) return [];
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
+    const s = m[1];
+    const berita = [...s.matchAll(/<ht:news_item>([\s\S]*?)<\/ht:news_item>/g)].map(n => ({
+      judul: tag(n[1], 'ht:news_item_title'), cuplikan: tag(n[1], 'ht:news_item_snippet'), url: tag(n[1], 'ht:news_item_url'), sumber: tag(n[1], 'ht:news_item_source')
+    })).filter(b => b.judul);
+    const lalu = tag(s, 'ht:approx_traffic').replace(/[^0-9]/g, '');
+    return { kata: tag(s, 'title'), volume: +lalu || 0, waktu: tag(s, 'pubDate'), berita };
+  }).filter(t => t.kata);
+}
+
+function saring(daftar, pola = COCOK) {
+  return daftar.map(t => {
+    const teks = [t.kata, ...t.berita.map(b => b.judul + ' ' + b.cuplikan)].join(' ');
+    return { ...t, teks, cocok: pola.test(teks), tolak: TOLAK.test(teks) };
+  }).filter(t => t.cocok && !t.tolak && t.berita.length).sort((a, b) => b.volume - a.volume);
+}
+
+/* ---------- AI (Gemini atau Groq), keluaran wajib JSON ---------- */
+async function tanyaAI(prompt) {
+  if (process.env.GEMINI_API_KEY) {
+    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, responseMimeType: 'application/json' } })
+    });
+    const j = await r.json(); if (!r.ok) throw new Error('Gemini: ' + (j.error && j.error.message || r.status));
+    return JSON.parse(j.candidates[0].content.parts.map(p => p.text).join(''));
+  }
+  if (process.env.GROQ_API_KEY) {
+    const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + process.env.GROQ_API_KEY },
+      body: JSON.stringify({ model: process.env.GROQ_MODEL || 'llama-3.3-70b-versatile', temperature: 0.4, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: prompt }] })
+    });
+    const j = await r.json(); if (!r.ok) throw new Error('Groq: ' + (j.error && j.error.message || r.status));
+    return JSON.parse(j.choices[0].message.content);
+  }
+  return null;
+}
+const adaAI = () => !!(process.env.GEMINI_API_KEY || process.env.GROQ_API_KEY);
+
+function promptTren(t, gaya) {
+  const bahan = t.berita.slice(0, 5).map((b, i) => `[${i + 1}] ${b.sumber}: ${b.judul}. ${b.cuplikan}`).join('\n');
+  return `Kamu redaktur Facebook Page "${gaya.nama}" (${gaya.sifat}). Topik sedang tren di Google Indonesia: "${t.kata}".
+Bahan berita (SATU-SATUNYA sumber fakta yang boleh dipakai):
+${bahan}
+
+Tugas: buat karosel 5 slide yang MENJELASKAN kenapa topik ini ramai dan apa artinya bagi orang biasa.
+Aturan wajib:
+- Pakai HANYA fakta dan angka yang tertulis di bahan. Dilarang menambah angka, tanggal, nama, atau klaim lain dari pengetahuanmu.
+- Kalau bahan tidak cukup jelas, atau topik menyangkut tuduhan terhadap orang, politik, kriminal, korban, SARA, atau gosip: isi "layak": false.
+- Tidak boleh ada ajakan membeli/menjual saham atau aset, target harga, atau janji untung.
+- Bahasa Indonesia santai tapi sopan, kalimat pendek, untuk pembaca awam. Tanpa emoji di slide.
+- Slide 1 = judul pemancing rasa ingin tahu (maks 60 huruf) + subjudul 1 kalimat. Slide 2-4 = penjelasan (judul maks 40 huruf, isi maks 220 huruf). Slide 5 = "Artinya buat kamu" (isi maks 220 huruf).
+- Caption 2-4 kalimat, diakhiri satu pertanyaan sungguhan untuk pembaca (bukan "like/share jika setuju").
+Balas JSON persis: {"layak":true|false,"alasan":"...","slides":[{"judul":"...","isi":"..."} x5],"caption":"...","sumber_dipakai":[nomor bahan],"topik_saham":true|false}`;
+}
+
+/* angka di hasil AI wajib ada di bahan (pengaman dari angka karangan) */
+function cekAngka(hasil, t) {
+  const bahan = t.teks.replace(/\./g, '').replace(/,/g, '.');
+  const teks = [...hasil.slides.map(s => s.judul + ' ' + s.isi), hasil.caption].join(' ');
+  const angka = (teks.match(/\d[\d.,]*/g) || []).map(a => a.replace(/\./g, '').replace(/,/g, '.').replace(/\.$/, '')).filter(a => a.length && !/^[1-5]$/.test(a));
+  const asing = angka.filter(a => !bahan.includes(a));
+  return asing;
+}
+function periksa(hasil, t) {
+  const salah = [];
+  if (!hasil || !hasil.layak) return ['AI menilai tidak layak: ' + (hasil && hasil.alasan || 'tanpa alasan')];
+  if (!Array.isArray(hasil.slides) || hasil.slides.length !== 5) salah.push('jumlah slide bukan 5');
+  else if (hasil.slides.some(s => !s.judul || !s.isi || s.isi.length > 320 || s.judul.length > 90)) salah.push('slide kosong atau terlalu panjang');
+  if (!hasil.caption || hasil.caption.length > 900) salah.push('caption kosong/terlalu panjang');
+  if (salah.length) return salah;
+  const semua = [...hasil.slides.map(s => s.judul + ' ' + s.isi), hasil.caption].join(' ');
+  if (TOLAK.test(semua)) salah.push('memuat kata yang dilarang');
+  if (/\b(pasti (naik|untung|cuan)|wajib beli|segera beli|beli sekarang|jual sekarang|target harga|cuan besar|untung pasti)\b/i.test(semua)) salah.push('bahasa ajakan/janji untung');
+  if (/like (dan|&) share|like jika|share jika|bagikan jika/i.test(semua)) salah.push('pancingan interaksi');
+  const asing = cekAngka(hasil, t); if (asing.length) salah.push('angka tidak ada di bahan: ' + asing.slice(0, 5).join(', '));
+  return salah;
+}
+
+/* pilih tren teratas yang lolos semua pemeriksaan; mencoba sampai 4 kandidat */
+async function jelasinTren({ gaya, sudah = new Set(), pola }) {
+  if (!adaAI()) { console.log('[tren] kunci AI (GEMINI_API_KEY / GROQ_API_KEY) belum dipasang: tren dilewati'); return null; }
+  const semua = await daftarTren(); console.log(`[tren] ${semua.length} tren dari Google Trends Indonesia`);
+  const calon = saring(semua, pola).filter(t => !sudah.has(t.kata.toLowerCase()));
+  console.log(`[tren] lolos saringan topik: ${calon.map(t => `${t.kata} (${t.volume}+)`).join('; ') || '-'}`);
+  for (const t of calon.slice(0, 4)) {
+    try {
+      const hasil = await tanyaAI(promptTren(t, gaya));
+      const salah = periksa(hasil, t);
+      if (salah.length) { console.log(`[tren] "${t.kata}" ditolak: ${salah.join('; ')}`); continue; }
+      const dipakai = (hasil.sumber_dipakai || []).map(i => t.berita[i - 1]).filter(Boolean);
+      const sumber = [...new Set((dipakai.length ? dipakai : t.berita.slice(0, 2)).map(b => b.sumber))].slice(0, 3);
+      return { tren: t, hasil, sumber };
+    } catch (e) { console.log(`[tren] "${t.kata}" gagal: ${e.message}`); }
+  }
+  return null;
+}
+
+module.exports = { daftarTren, saring, jelasinTren, periksa, cekAngka, promptTren, COCOK, TOLAK, adaAI };

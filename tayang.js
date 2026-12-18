@@ -26,16 +26,18 @@ async function api(p, body, isForm) {
 }
 async function tayang(item, h, token) {
   const ids = [];
-  const fd = new FormData();
-  fd.append('source', new Blob([fs.readFileSync(item.berkas)], { type: 'image/jpeg' }), require('path').basename(item.berkas));
-  fd.append('published', 'false'); fd.append('temporary', 'false'); if (item.alt) fd.append('alt_text_custom', item.alt.slice(0, 900)); fd.append('access_token', token);
-  const f = await api(`/${h.id}/photos`, fd, true); ids.push(f.id);
+  for (const b of (item.berkasList && item.berkasList.length ? item.berkasList : [item.berkas])) {  /* berkasList = karosel beberapa gambar */
+    const fd = new FormData();
+    fd.append('source', new Blob([fs.readFileSync(b)], { type: 'image/jpeg' }), require('path').basename(b));
+    fd.append('published', 'false'); fd.append('temporary', 'false'); if (item.alt) fd.append('alt_text_custom', item.alt.slice(0, 900)); fd.append('access_token', token);
+    const f = await api(`/${h.id}/photos`, fd, true); ids.push(f.id);
+  }
   const body = { message: item.caption, access_token: token };
   ids.forEach((id, i) => { body[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id }); });
   const post = await api(`/${h.id}/feed`, body);
   return post.id;
 }
-async function komentar(item, token) { await api(`/${item.fbId}/comments`, { message: item.komentar, access_token: token }); }
+async function komentar(item, token) { if (!item.komentar) return; /* kiriman tanpa komentar pertama (mis. konten sosial tanpa tautan) */ await api(`/${item.fbId}/comments`, { message: item.komentar, access_token: token }); }
 
 (async () => {
   const q = load(), now = new Date(), jam = wib(now).getUTCHours();
@@ -58,7 +60,7 @@ async function komentar(item, token) { await api(`/${item.fbId}/comments`, { mes
     if (!UJI && now - terakhir < JEDA * 60e3) { console.log(`[${h.nama}] jeda belum cukup (${Math.round((now - terakhir) / 6e4)} menit)`); continue; }
     const item = baru[0];
     if (UJI) { console.log(`--- UJI [${h.nama}] ${item.id}\n${item.caption}\n--- komentar:\n${item.komentar}`); continue; }
-    if (!fs.existsSync(item.berkas)) { item.status = 'gagal'; item.galatTerakhir = 'berkas gambar tidak ada'; console.error(`[${h.nama}] gambar tidak ada: ${item.berkas}`); process.exitCode = 1; continue; }
+    if (![item.berkas, ...(item.berkasList || [])].every(b => fs.existsSync(b))) { item.status = 'gagal'; item.galatTerakhir = 'berkas gambar tidak ada'; console.error(`[${h.nama}] gambar tidak ada: ${item.berkas}`); process.exitCode = 1; continue; }
     console.log(`[${h.nama}] menayangkan ${item.id} (${item.jenis}); ${baru.length - 1} lagi jatuh tempo`);
     try {
       item.fbId = await tayang(item, h, token); item.status = 'tayang'; item.tayangAt = now.toISOString(); save(q);
