@@ -9319,5 +9319,35 @@
   "fbId": "739273872776036_1518014787099361",
   "tayangAt": "2026-12-19T05:41:10.953Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-19_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-19",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-19",
+  "jadwal": "2026-12-19T14:11:38.641Z",
+  "status": "baru",
+  "caption": "Gaji masuk, yang pertama kamu bayar apa?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "komentar": "",
+  "berkas": "halaman/2026-12-19/sosial-jelasberita-tanya.jpg",
+  "alt": "Gaji masuk, yang pertama kamu bayar apa?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "dibuat": "2026-12-19T13:56:38.641Z"
+ },
+ {
+  "id": "2026-12-19_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-19",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-19",
+  "jadwal": "2026-12-19T14:36:38.641Z",
+  "status": "baru",
+  "caption": "Naik MRT, KRL, atau Transjakarta? Kamu tim yang mana?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-19/sosial-monas-tanya.jpg",
+  "alt": "Naik MRT, KRL, atau Transjakarta? Kamu tim yang mana?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2026-12-19T13:56:38.641Z"
  }
 ]
