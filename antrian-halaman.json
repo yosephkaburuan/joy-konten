@@ -9328,12 +9328,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-19",
   "jadwal": "2026-12-19T14:11:38.641Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Gaji masuk, yang pertama kamu bayar apa?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
   "komentar": "",
   "berkas": "halaman/2026-12-19/sosial-jelasberita-tanya.jpg",
   "alt": "Gaji masuk, yang pertama kamu bayar apa?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
-  "dibuat": "2026-12-19T13:56:38.641Z"
+  "dibuat": "2026-12-19T13:56:38.641Z",
+  "fbId": "705420199566762_1481457784145320",
+  "tayangAt": "2026-12-19T14:41:12.117Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-19_monas_sosial_dinamis-2",
@@ -9343,11 +9346,14 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-19",
   "jadwal": "2026-12-19T14:36:38.641Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Naik MRT, KRL, atau Transjakarta? Kamu tim yang mana?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-19/sosial-monas-tanya.jpg",
   "alt": "Naik MRT, KRL, atau Transjakarta? Kamu tim yang mana?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
-  "dibuat": "2026-12-19T13:56:38.641Z"
+  "dibuat": "2026-12-19T13:56:38.641Z",
+  "fbId": "739273872776036_1518435147057325",
+  "tayangAt": "2026-12-19T14:41:12.117Z",
+  "komentar_ok": true
  }
 ]
