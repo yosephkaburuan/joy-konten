@@ -9256,12 +9256,15 @@
   "sosial": true,
   "sumberId": "sosial-betawi-2026-12-19",
   "jadwal": "2026-12-19T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Kamus Betawi hari ini: \"Aje\" = saja.\nContoh: \"Udeh, gitu aje.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-19/sosial-monas-betawi.jpg",
   "alt": "Kamus Betawi hari ini: \"Aje\" = saja.\nContoh: \"Udeh, gitu aje.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
-  "dibuat": "2026-12-19T01:39:11.479Z"
+  "dibuat": "2026-12-19T01:39:11.479Z",
+  "fbId": "739273872776036_1518296557071184",
+  "tayangAt": "2026-12-19T12:11:22.418Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-19_jelasberita_sosial_kalkulator",
