@@ -9197,5 +9197,35 @@
   "fbId": "739273872776036_1519088526991987",
   "tayangAt": "2026-12-20T05:11:09.610Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-20_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-20",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2026-12-20",
+  "jadwal": "2026-12-20T14:26:50.283Z",
+  "status": "baru",
+  "caption": "Uang Rp1 Juta 10 Tahun Lagi 🧮\nDengan inflasi 3% per tahun, daya beli Rp1.000.000 setelah 10 tahun setara sekitar Rp744.094 hari ini.\n\nAsumsi: Inflasi rata-rata 3% per tahun (asumsi, bukan prediksi).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-20/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Uang Rp1 Juta 10 Tahun Lagi 🧮\nDengan inflasi 3% per tahun, daya beli Rp1.000.000 setelah 10 tahun setara sekitar Rp744.094 hari ini.\n\nAsumsi: Inflasi rata-rata 3% per tahun (asumsi, bukan prediksi).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "dibuat": "2026-12-20T14:11:50.283Z"
+ },
+ {
+  "id": "2026-12-20_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-20",
+  "jenis": "sosial-betawi",
+  "sosial": true,
+  "sumberId": "sosial-betawi-2026-12-20",
+  "jadwal": "2026-12-20T14:51:50.283Z",
+  "status": "baru",
+  "caption": "Kamus Betawi: \"Aye\" = saya.\nContoh: \"Aye mah orang Kemayoran asli.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-20/sosial-monas-betawi.jpg",
+  "alt": "Kamus Betawi: \"Aye\" = saya.\nContoh: \"Aye mah orang Kemayoran asli.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "dibuat": "2026-12-20T14:11:50.283Z"
  }
 ]
