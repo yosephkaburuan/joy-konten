@@ -13,7 +13,8 @@
   },
   "faktaJakarta": {
    "0": "2026-12-18",
-   "1": "2026-12-19"
+   "1": "2026-12-19",
+   "10": "2026-12-20"
   },
   "kalkulator": {
    "aturan72": "2026-12-18",
@@ -33,6 +34,7 @@
   }
  },
  "tren": {
-  "nilai tukar": "2026-12-18"
+  "nilai tukar": "2026-12-18",
+  "harga bahan bakar minyak di indonesia": "2026-12-20"
  }
 }
