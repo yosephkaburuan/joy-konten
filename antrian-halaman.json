@@ -9127,12 +9127,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-20",
   "jadwal": "2026-12-20T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Satu kata untuk menggambarkan Jakarta?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-20/sosial-monas-tanya.jpg",
   "alt": "Satu kata untuk menggambarkan Jakarta?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
-  "dibuat": "2026-12-20T01:24:52.110Z"
+  "dibuat": "2026-12-20T01:24:52.110Z",
+  "fbId": "739273872776036_1519382743629232",
+  "tayangAt": "2026-12-20T12:11:14.125Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-20_jelasberita_sosial_tanya",
