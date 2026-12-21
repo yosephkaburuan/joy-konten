@@ -9,7 +9,8 @@
   },
   "bodong": {
    "5 Tanda Investasi Bodong": "2026-12-18",
-   "Cara Cek Legalitas Investasi & Pinjol": "2026-12-19"
+   "Cara Cek Legalitas Investasi & Pinjol": "2026-12-19",
+   "Ciri Pinjol Ilegal": "2026-12-21"
   },
   "faktaJakarta": {
    "0": "2026-12-18",
@@ -33,6 +34,9 @@
   "tanyaUang": {
    "0": "2026-12-19",
    "1": "2026-12-20"
+  },
+  "semangat": {
+   "0": "2026-12-21"
   }
  },
  "tren": {
