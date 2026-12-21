@@ -2014,8 +2014,11 @@
    "slide1_sorotan.png",
    "slide2_daftar.png"
   ],
-  "status": "baru",
-  "dibuat": "2026-12-21T12:07:15.719Z"
+  "status": "tayang",
+  "dibuat": "2026-12-21T12:07:15.719Z",
+  "tayangAt": "2026-12-21T13:36:58.177Z",
+  "fbId": "183161251789465_1865619588900742",
+  "komentar": true
  },
  {
   "id": "2026-12-21_sektor",
