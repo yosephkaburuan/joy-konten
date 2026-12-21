@@ -1,0 +1,76 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-21",
+ "asof": "Data per 21 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp536 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BREN",
+   "v": "−Rp518 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "18 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "BREN",
+   "v": "15 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "21 Des +Rp93 M · 20 hari +Rp2,6 T",
+   "+Rp536 M",
+   "5 hari",
+   "Harga +3,0%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "21 Des +Rp15 M · 20 hari +Rp270 M",
+   "+Rp98 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga +0,9%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "21 Des +Rp34 M · 20 hari +Rp553 M",
+   "+Rp87 M",
+   "5 hari",
+   "Harga +1,8%"
+  ],
+  [
+   "AM",
+   "AMMN Amman Mineral Internasional",
+   "21 Des −Rp969 jt · 20 hari +Rp94 M",
+   "+Rp61 M",
+   "5 hari",
+   "Harga −0,5%"
+  ],
+  [
+   "AA",
+   "AADI Adaro Andalan Indonesia",
+   "21 Des −Rp1,1 M · 20 hari −Rp530 M",
+   "+Rp57 M",
+   "5 hari",
+   "Harga +0,8%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (15 Des – 21 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}

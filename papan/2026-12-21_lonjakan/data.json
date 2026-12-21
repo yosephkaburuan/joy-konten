@@ -1,0 +1,67 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-21",
+ "asof": "Data per 21 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "COCO",
+   "v": "6,7×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBRI",
+   "v": "Rp756 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "COCO",
+   "v": "+28,1%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "FILM",
+   "v": "−6,7%"
+  }
+ ],
+ "rows": [
+  [
+   "CO",
+   "COCO Wahana Interfood Nusantara",
+   "Transaksi Rp42 M · rata-rata 19 hari Rp6,3 M",
+   "6,7×",
+   "dari rata-rata",
+   "Harga +28,1%"
+  ],
+  [
+   "RA",
+   "RATU Raharja Energi Cepu",
+   "Transaksi Rp186 M · rata-rata 19 hari Rp29 M",
+   "6,3×",
+   "dari rata-rata",
+   "Harga +4,8%"
+  ],
+  [
+   "SR",
+   "SRTG Saratoga Investama Sedaya",
+   "Transaksi Rp11 M · rata-rata 19 hari Rp4,1 M",
+   "2,8×",
+   "dari rata-rata",
+   "Harga datar +0,8%"
+  ],
+  [
+   "CY",
+   "CYBR ITSEC Asia",
+   "Transaksi Rp25 M · rata-rata 19 hari Rp9,5 M",
+   "2,6×",
+   "dari rata-rata",
+   "Harga +7,4%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 21 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 21 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}
