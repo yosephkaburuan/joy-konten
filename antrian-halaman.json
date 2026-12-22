@@ -8853,12 +8853,15 @@
   "sosial": true,
   "sumberId": "sosial-hari-penting-2026-12-22",
   "jadwal": "2026-12-22T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Selamat Hari Ibu 🇮🇩\nUntuk semua ibu yang tidak pernah libur.\n\n#Jakarta #Monas",
   "komentar": "",
   "berkas": "halaman/2026-12-22/sosial-monas-hari-penting.jpg",
   "alt": "Selamat Hari Ibu 🇮🇩\nUntuk semua ibu yang tidak pernah libur.\n\n#Jakarta #Monas",
-  "dibuat": "2026-12-22T03:30:06.799Z"
+  "dibuat": "2026-12-22T03:30:06.799Z",
+  "fbId": "739273872776036_1521385520095621",
+  "tayangAt": "2026-12-22T12:11:12.678Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-22_jelasberita_sosial_hari-penting",
