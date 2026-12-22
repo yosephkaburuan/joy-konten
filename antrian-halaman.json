@@ -8871,12 +8871,15 @@
   "sosial": true,
   "sumberId": "sosial-hari-penting-2026-12-22",
   "jadwal": "2026-12-22T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Selamat Hari Ibu\nUntuk semua ibu yang tidak pernah libur.",
   "komentar": "",
   "berkas": "halaman/2026-12-22/sosial-jelasberita-hari-penting.jpg",
   "alt": "Selamat Hari Ibu\nUntuk semua ibu yang tidak pernah libur.",
-  "dibuat": "2026-12-22T03:30:06.799Z"
+  "dibuat": "2026-12-22T03:30:06.799Z",
+  "fbId": "705420199566762_1484321037192328",
+  "tayangAt": "2026-12-22T12:41:11.308Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-22_jelasberita_sosial_dinamis-2",
