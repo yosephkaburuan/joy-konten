@@ -8916,5 +8916,35 @@
   "fbId": "739273872776036_1521178596782980",
   "tayangAt": "2026-12-22T07:11:10.076Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-22_jelasberita_sosial_dinamis-3",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-22",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-22",
+  "jadwal": "2026-12-22T15:56:13.959Z",
+  "status": "baru",
+  "caption": "Paylater: membantu atau menjerumuskan?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "komentar": "",
+  "berkas": "halaman/2026-12-22/sosial-jelasberita-tanya.jpg",
+  "alt": "Paylater: membantu atau menjerumuskan?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "dibuat": "2026-12-22T15:41:13.959Z"
+ },
+ {
+  "id": "2026-12-22_monas_sosial_dinamis-3",
+  "halaman": "monas",
+  "tglPos": "2026-12-22",
+  "jenis": "sosial-betawi",
+  "sosial": true,
+  "sumberId": "sosial-betawi-2026-12-22",
+  "jadwal": "2026-12-22T16:21:13.959Z",
+  "status": "baru",
+  "caption": "Kamus Betawi: \"Babe\" = bapak / ayah.\nContoh: \"Babe baru pulang narik.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-22/sosial-monas-betawi.jpg",
+  "alt": "Kamus Betawi: \"Babe\" = bapak / ayah.\nContoh: \"Babe baru pulang narik.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "dibuat": "2026-12-22T15:41:13.959Z"
  }
 ]
