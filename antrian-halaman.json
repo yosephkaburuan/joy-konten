@@ -8768,7 +8768,7 @@
   "sosial": true,
   "sumberId": "sosial-kalkulator-2026-12-22",
   "jadwal": "2026-12-21T17:58:00.238Z",
-  "status": "baru",
+  "status": "terlewat",
   "caption": "Nabung Rp20 Ribu Sehari 🧮\nRp20.000 × 365 hari = Rp7.300.000 dalam setahun.\n\nAsumsi: Disisihkan setiap hari tanpa bolos, belum termasuk bunga.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
   "komentar": "",
   "berkas": "halaman/2026-12-22/sosial-jelasberita-kalkulator.jpg",
@@ -8783,12 +8783,15 @@
   "sosial": true,
   "sumberId": "sosial-fakta-2026-12-22",
   "jadwal": "2026-12-21T18:23:00.238Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Tahukah kamu? 🤔\nTransjakarta mulai beroperasi pada 15 Januari 2004 dengan koridor pertama Blok M–Kota.\n\nSudah tahu belum sebelumnya?\n\nSumber: PT Transjakarta.\n#TahukahKamu #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-22/sosial-monas-fakta.jpg",
   "alt": "Tahukah kamu? 🤔\nTransjakarta mulai beroperasi pada 15 Januari 2004 dengan koridor pertama Blok M–Kota.\n\nSudah tahu belum sebelumnya?\n\nSumber: PT Transjakarta.\n#TahukahKamu #Jakarta",
-  "dibuat": "2026-12-21T17:43:00.238Z"
+  "dibuat": "2026-12-21T17:43:00.238Z",
+  "fbId": "739273872776036_1520913546809485",
+  "tayangAt": "2026-12-22T00:11:11.607Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-22_bursasaham_berita_saham-bren-harga",
