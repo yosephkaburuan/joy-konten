@@ -8826,5 +8826,50 @@
   "fbId": "183161251789465_1866194538843247",
   "tayangAt": "2026-12-22T01:11:12.130Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-22_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-22",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-22",
+  "jadwal": "2026-12-22T03:40:06.799Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Selasa, 22 Desember 2026 🌤️\nSuhu sekitar 27–31°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-22/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Selasa, 22 Desember 2026 🌤️\nSuhu sekitar 27–31°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-22T03:30:06.799Z"
+ },
+ {
+  "id": "2026-12-22_monas_sosial_hari-penting",
+  "halaman": "monas",
+  "tglPos": "2026-12-22",
+  "jenis": "sosial-hari-penting",
+  "sosial": true,
+  "sumberId": "sosial-hari-penting-2026-12-22",
+  "jadwal": "2026-12-22T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Selamat Hari Ibu 🇮🇩\nUntuk semua ibu yang tidak pernah libur.\n\n#Jakarta #Monas",
+  "komentar": "",
+  "berkas": "halaman/2026-12-22/sosial-monas-hari-penting.jpg",
+  "alt": "Selamat Hari Ibu 🇮🇩\nUntuk semua ibu yang tidak pernah libur.\n\n#Jakarta #Monas",
+  "dibuat": "2026-12-22T03:30:06.799Z"
+ },
+ {
+  "id": "2026-12-22_jelasberita_sosial_hari-penting",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-22",
+  "jenis": "sosial-hari-penting",
+  "sosial": true,
+  "sumberId": "sosial-hari-penting-2026-12-22",
+  "jadwal": "2026-12-22T12:30:00.000Z",
+  "status": "baru",
+  "caption": "Selamat Hari Ibu\nUntuk semua ibu yang tidak pernah libur.",
+  "komentar": "",
+  "berkas": "halaman/2026-12-22/sosial-jelasberita-hari-penting.jpg",
+  "alt": "Selamat Hari Ibu\nUntuk semua ibu yang tidak pernah libur.",
+  "dibuat": "2026-12-22T03:30:06.799Z"
  }
 ]
