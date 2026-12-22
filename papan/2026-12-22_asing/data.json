@@ -1,0 +1,78 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-22",
+ "asof": "Data per 22 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp571 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BREN",
+   "v": "−Rp550 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "19 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "BREN",
+   "v": "16 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "22 Des +Rp98 M · 20 hari +Rp2,3 T",
+   "+Rp571 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga +5,3%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "22 Des +Rp8,9 M · 20 hari +Rp336 M",
+   "+Rp92 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga −0,9%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "22 Des +Rp14 M · 20 hari +Rp580 M",
+   "+Rp81 M",
+   "5 hari",
+   "Harga +0,4%"
+  ],
+  [
+   "BR",
+   "BRPT Barito Pacific",
+   "22 Des +Rp51 M · 20 hari −Rp819 M",
+   "+Rp64 M",
+   "5 hari",
+   "Harga +12,9%"
+  ],
+  [
+   "IN",
+   "INKP Indah Kiat Pulp & Paper",
+   "22 Des +Rp23 M · 20 hari +Rp50 M",
+   "+Rp47 M",
+   "5 hari",
+   "8 hari beruntun",
+   "Harga −1,3%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (16 Des – 22 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
