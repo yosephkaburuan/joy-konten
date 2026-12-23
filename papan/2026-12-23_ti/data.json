@@ -1,0 +1,44 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-23",
+ "asof": "Sesi Senin, 28 Desember 2026 · data penutupan 23 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Senin, 28 Desember 2026 · data penutupan 23 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "ASII",
+   "▲ 2,4%",
+   "Beli 5.575–5.650"
+  ],
+  [
+   "BUY",
+   "TLKM",
+   "▲ 3%",
+   "Beli 2.150–2.180"
+  ],
+  [
+   "BUY",
+   "AMRT",
+   "▲ 3%",
+   "Beli 1.070–1.085"
+  ],
+  [
+   "BUY",
+   "PTRO",
+   "▲ 5,9%",
+   "Beli 2.430–2.500"
+  ],
+  [
+   "BUY",
+   "BUVA",
+   "▲ 6,8%",
+   "Beli 302–312"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}

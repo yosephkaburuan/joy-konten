@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-23",
+ "asof": "Data per 23 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "PTRO",
+   "v": "4,6×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBCA",
+   "v": "Rp581 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "PKPK",
+   "v": "+17,4%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "PACK",
+   "v": "−9,8%"
+  }
+ ],
+ "rows": [
+  [
+   "PT",
+   "PTRO Petrosea",
+   "Transaksi Rp287 M · rata-rata 19 hari Rp62 M",
+   "4,6×",
+   "dari rata-rata",
+   "Harga +6,4%"
+  ],
+  [
+   "TR",
+   "TRUK Guna Timur Raya",
+   "Transaksi Rp12 M · rata-rata 10 hari Rp3,3 M",
+   "3,8×",
+   "dari rata-rata",
+   "Harga +18,8%"
+  ],
+  [
+   "RA",
+   "RATU Raharja Energi Cepu",
+   "Transaksi Rp154 M · rata-rata 19 hari Rp47 M",
+   "3,3×",
+   "dari rata-rata",
+   "Harga +4,2%"
+  ],
+  [
+   "PK",
+   "PKPK Paragon Karya Perkasa",
+   "Transaksi Rp31 M · rata-rata 19 hari Rp9,4 M",
+   "3,3×",
+   "dari rata-rata",
+   "Harga +17,4%"
+  ],
+  [
+   "IT",
+   "ITMG Indo Tambangraya Megah",
+   "Transaksi Rp62 M · rata-rata 19 hari Rp21 M",
+   "2,9×",
+   "dari rata-rata",
+   "Harga datar 0,0%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 23 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 23 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}

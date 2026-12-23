@@ -1,0 +1,80 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-23",
+ "asof": "Data per 23 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp689 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BREN",
+   "v": "−Rp641 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "20 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "BREN",
+   "v": "17 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "23 Des +Rp135 M · 20 hari +Rp2,1 T",
+   "+Rp689 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga +4,4%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "23 Des +Rp7,6 M · 20 hari +Rp474 M",
+   "+Rp135 M",
+   "5 hari",
+   "5 hari beruntun",
+   "Harga +1,9%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "23 Des +Rp25 M · 20 hari +Rp581 M",
+   "+Rp95 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga +2,3%"
+  ],
+  [
+   "GO",
+   "GOTO GoTo Gojek Tokopedia",
+   "23 Des +Rp10 M · 20 hari +Rp44 M",
+   "+Rp54 M",
+   "5 hari",
+   "3 hari beruntun",
+   "Harga +8,7%"
+  ],
+  [
+   "IN",
+   "INKP Indah Kiat Pulp & Paper",
+   "23 Des +Rp3,9 M · 20 hari +Rp57 M",
+   "+Rp50 M",
+   "5 hari",
+   "9 hari beruntun",
+   "Harga +1,8%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (17 Des – 23 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}
