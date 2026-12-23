@@ -8668,12 +8668,15 @@
   "sosial": true,
   "sumberId": "sosial-kalkulator-2026-12-23",
   "jadwal": "2026-12-23T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Ongkos Ojek Pulang-Pergi 🧮\n2 × Rp18.000 × 22 hari kerja × 12 bulan = Rp9.504.000 setahun.\n\nAsumsi: Tarif contoh Rp18.000 sekali jalan.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
   "komentar": "",
   "berkas": "halaman/2026-12-23/sosial-jelasberita-kalkulator.jpg",
   "alt": "Ongkos Ojek Pulang-Pergi 🧮\n2 × Rp18.000 × 22 hari kerja × 12 bulan = Rp9.504.000 setahun.\n\nAsumsi: Tarif contoh Rp18.000 sekali jalan.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
-  "dibuat": "2026-12-23T02:53:05.462Z"
+  "dibuat": "2026-12-23T02:53:05.462Z",
+  "fbId": "705420199566762_1485345660423199",
+  "tayangAt": "2026-12-23T12:41:12.456Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-23_jelasberita_sosial_dinamis-1",
