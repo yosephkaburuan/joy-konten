@@ -8623,5 +8623,50 @@
   "fbId": "183161251789465_1867447998717901",
   "tayangAt": "2026-12-23T00:41:23.513Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-23_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-23",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-23",
+  "jadwal": "2026-12-23T03:03:05.462Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Rabu, 23 Desember 2026 🌤️\nSuhu sekitar 27–30°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-23/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Rabu, 23 Desember 2026 🌤️\nSuhu sekitar 27–30°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-23T02:53:05.462Z"
+ },
+ {
+  "id": "2026-12-23_monas_sosial_fakta",
+  "halaman": "monas",
+  "tglPos": "2026-12-23",
+  "jenis": "sosial-fakta",
+  "sosial": true,
+  "sumberId": "sosial-fakta-2026-12-23",
+  "jadwal": "2026-12-23T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Tahukah kamu? 🤔\nKebun Binatang Ragunan berawal dari kebun binatang di Cikini yang berdiri pada 1864, lalu pindah ke Ragunan pada 1966.\n\nSudah tahu belum sebelumnya?\n\nSumber: Taman Margasatwa Ragunan.\n#TahukahKamu #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-23/sosial-monas-fakta.jpg",
+  "alt": "Tahukah kamu? 🤔\nKebun Binatang Ragunan berawal dari kebun binatang di Cikini yang berdiri pada 1864, lalu pindah ke Ragunan pada 1966.\n\nSudah tahu belum sebelumnya?\n\nSumber: Taman Margasatwa Ragunan.\n#TahukahKamu #Jakarta",
+  "dibuat": "2026-12-23T02:53:05.462Z"
+ },
+ {
+  "id": "2026-12-23_jelasberita_sosial_kalkulator",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-23",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2026-12-23",
+  "jadwal": "2026-12-23T12:30:00.000Z",
+  "status": "baru",
+  "caption": "Ongkos Ojek Pulang-Pergi 🧮\n2 × Rp18.000 × 22 hari kerja × 12 bulan = Rp9.504.000 setahun.\n\nAsumsi: Tarif contoh Rp18.000 sekali jalan.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
+  "komentar": "",
+  "berkas": "halaman/2026-12-23/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Ongkos Ojek Pulang-Pergi 🧮\n2 × Rp18.000 × 22 hari kerja × 12 bulan = Rp9.504.000 setahun.\n\nAsumsi: Tarif contoh Rp18.000 sekali jalan.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
+  "dibuat": "2026-12-23T02:53:05.462Z"
  }
 ]
