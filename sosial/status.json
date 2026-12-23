@@ -33,7 +33,8 @@
    "0": "2026-12-18",
    "1": "2026-12-19",
    "10": "2026-12-20",
-   "11": "2026-12-22"
+   "11": "2026-12-22",
+   "12": "2026-12-23"
   },
   "betawi": {
    "Aje": "2026-12-19",
@@ -51,6 +52,7 @@
  },
  "tren": {
   "nilai tukar": "2026-12-18",
-  "harga bahan bakar minyak di indonesia": "2026-12-20"
+  "harga bahan bakar minyak di indonesia": "2026-12-20",
+  "rupiah indonesia": "2026-12-23"
  }
 }
