@@ -8453,12 +8453,15 @@
   "sosial": true,
   "sumberId": "sosial-cuaca-2026-12-24",
   "jadwal": "2026-12-24T03:04:53.116Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Cuaca Jakarta hari ini, Kamis, 24 Desember 2026 🌤️\nSuhu sekitar 25–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-24/sosial-monas-cuaca.jpg",
   "alt": "Cuaca Jakarta hari ini, Kamis, 24 Desember 2026 🌤️\nSuhu sekitar 25–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
-  "dibuat": "2026-12-24T02:54:53.116Z"
+  "dibuat": "2026-12-24T02:54:53.116Z",
+  "fbId": "739273872776036_1523123336588506",
+  "tayangAt": "2026-12-24T03:11:10.465Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-24_monas_sosial_tanya",
