@@ -8471,12 +8471,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-24",
   "jadwal": "2026-12-24T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Kalau bisa menambah satu fasilitas umum di Jakarta, kamu mau apa?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-24/sosial-monas-tanya.jpg",
   "alt": "Kalau bisa menambah satu fasilitas umum di Jakarta, kamu mau apa?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
-  "dibuat": "2026-12-24T02:54:53.116Z"
+  "dibuat": "2026-12-24T02:54:53.116Z",
+  "fbId": "739273872776036_1523503046550535",
+  "tayangAt": "2026-12-24T12:11:12.242Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-24_jelasberita_sosial_tanya",
