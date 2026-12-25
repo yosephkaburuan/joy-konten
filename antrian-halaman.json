@@ -8289,12 +8289,15 @@
   "sosial": true,
   "sumberId": "sosial-hari-penting-2026-12-25",
   "jadwal": "2026-12-25T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Selamat Hari Natal 🇮🇩\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.\n\n#Jakarta #Monas",
   "komentar": "",
   "berkas": "halaman/2026-12-25/sosial-monas-hari-penting.jpg",
   "alt": "Selamat Hari Natal 🇮🇩\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.\n\n#Jakarta #Monas",
-  "dibuat": "2026-12-25T02:45:23.793Z"
+  "dibuat": "2026-12-25T02:45:23.793Z",
+  "fbId": "739273872776036_1524598299774343",
+  "tayangAt": "2026-12-25T12:11:14.607Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-25_jelasberita_sosial_hari-penting",
