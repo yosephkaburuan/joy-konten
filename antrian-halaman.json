@@ -8262,5 +8262,50 @@
   "fbId": "183161251789465_1869957175133650",
   "tayangAt": "2026-12-25T00:41:12.429Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-25_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-25",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-25",
+  "jadwal": "2026-12-25T02:55:23.793Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Jumat, 25 Desember 2026 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-25/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Jumat, 25 Desember 2026 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-25T02:45:23.793Z"
+ },
+ {
+  "id": "2026-12-25_monas_sosial_hari-penting",
+  "halaman": "monas",
+  "tglPos": "2026-12-25",
+  "jenis": "sosial-hari-penting",
+  "sosial": true,
+  "sumberId": "sosial-hari-penting-2026-12-25",
+  "jadwal": "2026-12-25T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Selamat Hari Natal 🇮🇩\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.\n\n#Jakarta #Monas",
+  "komentar": "",
+  "berkas": "halaman/2026-12-25/sosial-monas-hari-penting.jpg",
+  "alt": "Selamat Hari Natal 🇮🇩\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.\n\n#Jakarta #Monas",
+  "dibuat": "2026-12-25T02:45:23.793Z"
+ },
+ {
+  "id": "2026-12-25_jelasberita_sosial_hari-penting",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-25",
+  "jenis": "sosial-hari-penting",
+  "sosial": true,
+  "sumberId": "sosial-hari-penting-2026-12-25",
+  "jadwal": "2026-12-25T12:30:00.000Z",
+  "status": "baru",
+  "caption": "Selamat Hari Natal\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.",
+  "komentar": "",
+  "berkas": "halaman/2026-12-25/sosial-jelasberita-hari-penting.jpg",
+  "alt": "Selamat Hari Natal\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.",
+  "dibuat": "2026-12-25T02:45:23.793Z"
  }
 ]
