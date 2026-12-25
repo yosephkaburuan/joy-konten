@@ -8307,12 +8307,15 @@
   "sosial": true,
   "sumberId": "sosial-hari-penting-2026-12-25",
   "jadwal": "2026-12-25T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Selamat Hari Natal\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.",
   "komentar": "",
   "berkas": "halaman/2026-12-25/sosial-jelasberita-hari-penting.jpg",
   "alt": "Selamat Hari Natal\nSelamat merayakan Natal bagi yang merayakan. Damai untuk kita semua.",
-  "dibuat": "2026-12-25T02:45:23.793Z"
+  "dibuat": "2026-12-25T02:45:23.793Z",
+  "fbId": "705420199566762_1487414403549658",
+  "tayangAt": "2026-12-25T12:41:12.945Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-25_jelasberita_sosial_dinamis-1",
