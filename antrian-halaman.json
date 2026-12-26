@@ -8160,5 +8160,42 @@
   "fbId": "739273872776036_1525355176365322",
   "tayangAt": "2026-12-26T06:11:18.873Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-26_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-26",
+  "jenis": "sosial-tren",
+  "sosial": true,
+  "sumberId": "sosial-tren-2026-12-26",
+  "jadwal": "2026-12-26T15:02:10.661Z",
+  "status": "baru",
+  "caption": "Isu seputar kenaikan harga bahan bakar minyak sedang ramai dibahas karena berkaitan dengan subsidi dan dampak berantai bagi masyarakat. Dewan Energi Nasional sendiri sudah membantah usulan kenaikan harga tertentu. Bagaimana cara kamu mengatur pengeluaran jika harga kebutuhan ikut berdampak?\n\nSumber: Kompas.com, detikFinance, Bisnis Indonesia Premium (Sabtu, 26 Desember 2026).\n#JelasBerita #TrenHariIni",
+  "komentar": "",
+  "berkas": "halaman/2026-12-26/sosial-jelasberita-tren-1.jpg",
+  "berkasList": [
+   "halaman/2026-12-26/sosial-jelasberita-tren-1.jpg",
+   "halaman/2026-12-26/sosial-jelasberita-tren-2.jpg",
+   "halaman/2026-12-26/sosial-jelasberita-tren-3.jpg",
+   "halaman/2026-12-26/sosial-jelasberita-tren-4.jpg",
+   "halaman/2026-12-26/sosial-jelasberita-tren-5.jpg"
+  ],
+  "alt": "Kenapa BBM Ramai?. Ramai perbincangan soal bahan bakar minyak karena ada isu kenaikan harga dan kekhawatiran anggaran subsidi di masa depan. Bantahan DEN. Dewan Energi Nasional membantah pernah mengusulkan harga Pertalite naik menjadi Rp 14.000 per liter. Kekhawatiran Subsidi. Anggaran subsidi tahun 2027 dibayangi oleh kekhawatiran terjadinya lonjakan harga pada Pertalite dan Solar. Dampak Berantai. Kenaikan harga bahan bakar minyak dapat memicu dampak berantai yang dirasakan langsung oleh masyarakat luas. Artinya buat kamu. Isu kenaikan harga dan subsidi ini membuat kita perlu bersiap menghadapi potensi dampak berantai pada biaya sehari-hari. Apa langkah yang biasa kamu lakukan saat harga kebutuhan naik?",
+  "dibuat": "2026-12-26T14:47:10.661Z"
+ },
+ {
+  "id": "2026-12-26_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-26",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-26",
+  "jadwal": "2026-12-26T15:27:10.661Z",
+  "status": "baru",
+  "caption": "Es selendang mayang atau es doger?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-26/sosial-monas-tanya.jpg",
+  "alt": "Es selendang mayang atau es doger?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2026-12-26T14:47:10.661Z"
  }
 ]
