@@ -8072,12 +8072,15 @@
   "sosial": true,
   "sumberId": "sosial-cuaca-2026-12-26",
   "jadwal": "2026-12-26T02:47:32.076Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Cuaca Jakarta hari ini, Sabtu, 26 Desember 2026 🌤️\nSuhu sekitar 27–30°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-26/sosial-monas-cuaca.jpg",
   "alt": "Cuaca Jakarta hari ini, Sabtu, 26 Desember 2026 🌤️\nSuhu sekitar 27–30°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
-  "dibuat": "2026-12-26T02:37:32.076Z"
+  "dibuat": "2026-12-26T02:37:32.076Z",
+  "fbId": "739273872776036_1525232043044302",
+  "tayangAt": "2026-12-26T03:11:24.253Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-26_monas_sosial_betawi",
