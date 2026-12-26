@@ -8090,12 +8090,15 @@
   "sosial": true,
   "sumberId": "sosial-betawi-2026-12-26",
   "jadwal": "2026-12-26T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Kamus Betawi hari ini: \"Cepek\" = 100 (biasanya Rp100).\nContoh: \"Permen cepek dapet dua.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-26/sosial-monas-betawi.jpg",
   "alt": "Kamus Betawi hari ini: \"Cepek\" = 100 (biasanya Rp100).\nContoh: \"Permen cepek dapet dua.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
-  "dibuat": "2026-12-26T02:37:32.076Z"
+  "dibuat": "2026-12-26T02:37:32.076Z",
+  "fbId": "739273872776036_1525604253007081",
+  "tayangAt": "2026-12-26T12:11:13.096Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-26_jelasberita_sosial_kalkulator",
