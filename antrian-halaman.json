@@ -7857,5 +7857,50 @@
   "berkas": "halaman/2026-12-26/sosial-monas-tanya.jpg",
   "alt": "Es selendang mayang atau es doger?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "dibuat": "2026-12-26T14:47:10.661Z"
+ },
+ {
+  "id": "2026-12-27_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-27",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-27",
+  "jadwal": "2026-12-27T02:03:34.857Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Minggu, 27 Desember 2026 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-27/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Minggu, 27 Desember 2026 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-27T01:53:34.857Z"
+ },
+ {
+  "id": "2026-12-27_monas_sosial_tanya",
+  "halaman": "monas",
+  "tglPos": "2026-12-27",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-27",
+  "jadwal": "2026-12-27T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Lebih suka Jakarta waktu mudik Lebaran (sepi) atau waktu biasa (ramai)?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-27/sosial-monas-tanya.jpg",
+  "alt": "Lebih suka Jakarta waktu mudik Lebaran (sepi) atau waktu biasa (ramai)?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2026-12-27T01:53:34.857Z"
+ },
+ {
+  "id": "2026-12-27_jelasberita_sosial_tanya",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-27",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-27",
+  "jadwal": "2026-12-27T12:30:00.000Z",
+  "status": "baru",
+  "caption": "Kalau harga BBM naik, pengeluaran apa yang kamu kurangi duluan?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-27/sosial-jelasberita-tanya.jpg",
+  "alt": "Kalau harga BBM naik, pengeluaran apa yang kamu kurangi duluan?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
+  "dibuat": "2026-12-27T01:53:34.857Z"
  }
 ]
