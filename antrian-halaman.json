@@ -7954,5 +7954,35 @@
   "fbId": "739273872776036_1526324702935036",
   "tayangAt": "2026-12-27T05:41:11.351Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-27_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-27",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2026-12-27",
+  "jadwal": "2026-12-27T15:27:12.095Z",
+  "status": "baru",
+  "caption": "Sebungkus Rokok Rp35 Ribu Sehari 🧮\nRp35.000 × 365 hari = Rp12.775.000 setahun.\n\nAsumsi: Satu bungkus per hari, harga tetap.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-27/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Sebungkus Rokok Rp35 Ribu Sehari 🧮\nRp35.000 × 365 hari = Rp12.775.000 setahun.\n\nAsumsi: Satu bungkus per hari, harga tetap.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "dibuat": "2026-12-27T15:12:12.095Z"
+ },
+ {
+  "id": "2026-12-27_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-27",
+  "jenis": "sosial-betawi",
+  "sosial": true,
+  "sumberId": "sosial-betawi-2026-12-27",
+  "jadwal": "2026-12-27T15:52:12.095Z",
+  "status": "baru",
+  "caption": "Kamus Betawi: \"Demen\" = suka.\nContoh: \"Aye demen banget sama soto Betawi.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-27/sosial-monas-betawi.jpg",
+  "alt": "Kamus Betawi: \"Demen\" = suka.\nContoh: \"Aye demen banget sama soto Betawi.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
+  "dibuat": "2026-12-27T15:12:12.095Z"
  }
 ]
