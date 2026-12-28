@@ -6605,5 +6605,50 @@
   "fbId": "183161251789465_1873436418119059",
   "tayangAt": "2026-12-28T00:41:12.894Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-28_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-28",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-28",
+  "jadwal": "2026-12-28T02:31:45.879Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Senin, 28 Desember 2026 🌤️\nSuhu sekitar 27–31°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-28/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Senin, 28 Desember 2026 🌤️\nSuhu sekitar 27–31°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-28T02:21:45.879Z"
+ },
+ {
+  "id": "2026-12-28_monas_sosial_semangat",
+  "halaman": "monas",
+  "tglPos": "2026-12-28",
+  "jenis": "sosial-semangat",
+  "sosial": true,
+  "sumberId": "sosial-semangat-2026-12-28",
+  "jadwal": "2026-12-28T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Macet itu pasti. Menyerah itu pilihan.\n\nSemangat untuk minggu ini, warga Jakarta! 💪\nApa satu target kecilmu minggu ini?\n\n#SemangatSenin #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-28/sosial-monas-semangat.jpg",
+  "alt": "Macet itu pasti. Menyerah itu pilihan.\n\nSemangat untuk minggu ini, warga Jakarta! 💪\nApa satu target kecilmu minggu ini?\n\n#SemangatSenin #Jakarta",
+  "dibuat": "2026-12-28T02:21:45.879Z"
+ },
+ {
+  "id": "2026-12-28_jelasberita_sosial_bodong",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-28",
+  "jenis": "sosial-bodong",
+  "sosial": true,
+  "sumberId": "sosial-bodong-2026-12-28",
+  "jadwal": "2026-12-28T12:30:00.000Z",
+  "status": "baru",
+  "caption": "⚠️ Modus Penipuan yang Sering Terjadi\n• Undangan pernikahan atau \"foto paket\" berbentuk file aplikasi (APK)\n• Mengaku petugas bank dan meminta kode OTP\n• Tawaran kerja paruh waktu: like dan follow dibayar\n• Grup \"mentor saham\" yang menjanjikan pasti cuan\n• Hadiah undian yang minta biaya administrasi dulu\n\nSimpan postingan ini dan bagikan ke keluarga yang sering dapat tawaran \"untung pasti\".\nKamu pernah ditawari yang mirip seperti ini?\n\nSumber: imbauan OJK.\n#WaspadaInvestasiBodong #CekLegalitas",
+  "komentar": "",
+  "berkas": "halaman/2026-12-28/sosial-jelasberita-bodong.jpg",
+  "alt": "⚠️ Modus Penipuan yang Sering Terjadi\n• Undangan pernikahan atau \"foto paket\" berbentuk file aplikasi (APK)\n• Mengaku petugas bank dan meminta kode OTP\n• Tawaran kerja paruh waktu: like dan follow dibayar\n• Grup \"mentor saham\" yang menjanjikan pasti cuan\n• Hadiah undian yang minta biaya administrasi dulu\n\nSimpan postingan ini dan bagikan ke keluarga yang sering dapat tawaran \"untung pasti\".\nKamu pernah ditawari yang mirip seperti ini?\n\nSumber: imbauan OJK.\n#WaspadaInvestasiBodong #CekLegalitas",
+  "dibuat": "2026-12-28T02:21:45.879Z"
  }
 ]
