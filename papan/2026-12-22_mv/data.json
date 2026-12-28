@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-22",
+ "asof": "Data per 22 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "BRPT",
+   "Investor perorangan",
+   "Menambah 40,86 miliar lbr · ≈ Rp24,5 T",
+   "▲ Tambah",
+   "16 Des"
+  ],
+  [
+   "NSSS",
+   "PT SAMUEL INTERNATIONAL",
+   "Menambah 850,0 jt lbr · ≈ Rp514 M",
+   "▲ Tambah",
+   "17 Des"
+  ],
+  [
+   "MAPI",
+   "SAMUDRA (INVESTMENT) PTE.LTD",
+   "Mengurangi 520,9 jt lbr · ≈ Rp469 M",
+   "▼ Kurang",
+   "22 Des"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+11 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
