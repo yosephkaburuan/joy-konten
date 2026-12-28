@@ -1,0 +1,79 @@
+{
+ "board": "asing",
+ "judul": "Arus Asing Saham",
+ "iso": "2026-12-28",
+ "asof": "Data per 28 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang dibeli atau dijual asing dalam 5 hari bursa terakhir.",
+ "cards": [
+  {
+   "l": "NET BELI TERBESAR",
+   "n": "BBCA",
+   "v": "+Rp992 M"
+  },
+  {
+   "l": "NET JUAL TERBESAR",
+   "n": "BREN",
+   "v": "−Rp632 M"
+  },
+  {
+   "l": "BELI BERUNTUN",
+   "n": "INDF",
+   "v": "21 hari"
+  },
+  {
+   "l": "JUAL BERUNTUN",
+   "n": "BREN",
+   "v": "18 hari"
+  }
+ ],
+ "rows": [
+  [
+   "BB",
+   "BBCA Bank Central Asia",
+   "28 Des +Rp268 M · 20 hari +Rp2,1 T",
+   "+Rp992 M",
+   "5 hari",
+   "5 hari beruntun",
+   "Harga +7,1%"
+  ],
+  [
+   "BM",
+   "BMRI Bank Mandiri (Persero)",
+   "28 Des +Rp97 M · 20 hari −Rp507 M",
+   "+Rp149 M",
+   "5 hari",
+   "Harga +5,6%"
+  ],
+  [
+   "TL",
+   "TLKM Telkom Indonesia (Persero)",
+   "28 Des +Rp10 M · 20 hari +Rp539 M",
+   "+Rp114 M",
+   "5 hari",
+   "6 hari beruntun",
+   "Harga +1,4%"
+  ],
+  [
+   "AS",
+   "ASII Astra International",
+   "28 Des +Rp21 M · 20 hari +Rp562 M",
+   "+Rp83 M",
+   "5 hari",
+   "4 hari beruntun",
+   "Harga +1,8%"
+  ],
+  [
+   "PW",
+   "PWON Pakuwon Jati",
+   "28 Des +Rp10 M · 20 hari +Rp112 M",
+   "+Rp41 M",
+   "5 hari",
+   "10 hari beruntun",
+   "Harga +2,6%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Net beli",
+ "note": "Net beli asing terbesar dalam 5 hari bursa terakhir (18 Des – 28 Des 2026). Net asing = lembar net × harga penutupan (estimasi). Hanya saham dengan transaksi rata-rata ≥ Rp5 M per hari. Bukan ajakan membeli atau menjual."
+}

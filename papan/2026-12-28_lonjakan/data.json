@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-28",
+ "asof": "Data per 28 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "PICO",
+   "v": "7,8×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBRI",
+   "v": "Rp568 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "FILM",
+   "v": "+15,4%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "INET",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "PI",
+   "PICO Pelangi Indah Canindo",
+   "Transaksi Rp19 M · rata-rata 19 hari Rp2,4 M",
+   "7,8×",
+   "dari rata-rata",
+   "Harga +5,3%"
+  ],
+  [
+   "RA",
+   "RATU Raharja Energi Cepu",
+   "Transaksi Rp255 M · rata-rata 19 hari Rp55 M",
+   "4,6×",
+   "dari rata-rata",
+   "Harga datar −0,3%"
+  ],
+  [
+   "BU",
+   "BUKA Bukalapak.com",
+   "Transaksi Rp16 M · rata-rata 19 hari Rp3,5 M",
+   "4,5×",
+   "dari rata-rata",
+   "Harga datar +1,1%"
+  ],
+  [
+   "DO",
+   "DOID BUMA Internasional Grup",
+   "Transaksi Rp82 M · rata-rata 19 hari Rp19 M",
+   "4,3×",
+   "dari rata-rata",
+   "Harga +2,8%"
+  ],
+  [
+   "FI",
+   "FILM MD Entertainment",
+   "Transaksi Rp57 M · rata-rata 19 hari Rp14 M",
+   "4,1×",
+   "dari rata-rata",
+   "Harga +15,4%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "Nilai transaksi 28 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bukan ajakan membeli atau menjual."
+}
