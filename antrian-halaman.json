@@ -6614,12 +6614,15 @@
   "sosial": true,
   "sumberId": "sosial-cuaca-2026-12-28",
   "jadwal": "2026-12-28T02:31:45.879Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Cuaca Jakarta hari ini, Senin, 28 Desember 2026 🌤️\nSuhu sekitar 27–31°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-28/sosial-monas-cuaca.jpg",
   "alt": "Cuaca Jakarta hari ini, Senin, 28 Desember 2026 🌤️\nSuhu sekitar 27–31°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
-  "dibuat": "2026-12-28T02:21:45.879Z"
+  "dibuat": "2026-12-28T02:21:45.879Z",
+  "fbId": "739273872776036_1527263412841165",
+  "tayangAt": "2026-12-28T02:41:12.463Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-28_monas_sosial_semangat",
