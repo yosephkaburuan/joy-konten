@@ -1,0 +1,77 @@
+{
+ "board": "kg",
+ "judul": "Konglo Market Board",
+ "iso": "2026-12-29",
+ "asof": "Data per 29 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Pergerakan grup, saham unggulan, dan arus asing.",
+ "cards": [
+  {
+   "l": "TERKUAT",
+   "n": "Kresna",
+   "v": "+0,63%"
+  },
+  {
+   "l": "TERLEMAH",
+   "n": "Adaro / Thohir",
+   "v": "−6,67%"
+  },
+  {
+   "l": "KAPITALISASI",
+   "n": "Salim Group",
+   "v": "Rp896,6 T"
+  },
+  {
+   "l": "ASING MASUK",
+   "n": "Djarum / Hartono",
+   "v": "+Rp140,6 M"
+  }
+ ],
+ "rows": [
+  [
+   "Kresna",
+   "6 emiten",
+   "+0,63%",
+   "+Rp17 jt"
+  ],
+  [
+   "Lippo Group",
+   "8 emiten",
+   "+0,23%",
+   "−Rp1 M"
+  ],
+  [
+   "Mayapada / Tahir",
+   "4 emiten",
+   "0,00%",
+   "−Rp34 jt"
+  ],
+  [
+   "Triputra / TP Rachmat",
+   "3 emiten",
+   "−0,46%",
+   "−Rp1,8 M"
+  ],
+  [
+   "Panin Group",
+   "3 emiten",
+   "−0,50%",
+   "−Rp170 jt"
+  ],
+  [
+   "Salim Group",
+   "12 emiten",
+   "−0,59%",
+   "−Rp13,9 M"
+  ],
+  [
+   "MNC Group",
+   "8 emiten",
+   "−0,67%",
+   "−Rp953 jt"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": "7 grup dengan kenaikan 1 hari tertinggi (minimal 3 saham). Rata-rata sederhana, bukan indeks resmi. Skor = rata-rata Skor JOY saham anggota. Wajah bulat = ilustrasi AI tokoh yang umum dikaitkan dengan grup, bukan foto resmi."
+}
