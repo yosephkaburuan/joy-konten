@@ -6167,12 +6167,15 @@
   "sosial": true,
   "sumberId": "sosial-kalkulator-2026-12-29",
   "jadwal": "2026-12-28T19:01:39.648Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Aturan 72: Kapan Uang Jadi 2 Kali Lipat? 🧮\n72 ÷ 6% = sekitar 12 tahun. Dengan imbal hasil 6% per tahun, uang menjadi kira-kira dua kali lipat dalam 12 tahun.\n\nAsumsi: Imbal hasil 6% per tahun diputar kembali (asumsi, bukan janji hasil).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
   "komentar": "",
   "berkas": "halaman/2026-12-29/sosial-jelasberita-kalkulator.jpg",
   "alt": "Aturan 72: Kapan Uang Jadi 2 Kali Lipat? 🧮\n72 ÷ 6% = sekitar 12 tahun. Dengan imbal hasil 6% per tahun, uang menjadi kira-kira dua kali lipat dalam 12 tahun.\n\nAsumsi: Imbal hasil 6% per tahun diputar kembali (asumsi, bukan janji hasil).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
-  "dibuat": "2026-12-28T18:46:39.648Z"
+  "dibuat": "2026-12-28T18:46:39.648Z",
+  "fbId": "705420199566762_1491061979851567",
+  "tayangAt": "2026-12-29T00:11:12.042Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-29_monas_sosial_dinamis-1",
@@ -6182,11 +6185,28 @@
   "sosial": true,
   "sumberId": "sosial-fakta-2026-12-29",
   "jadwal": "2026-12-28T19:26:39.648Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Tahukah kamu? 🤔\nMRT Jakarta rute Lebak Bulus–Bundaran HI mulai beroperasi komersial pada 1 April 2019. Ini MRT pertama di Indonesia.\n\nSudah tahu belum sebelumnya?\n\nSumber: PT MRT Jakarta.\n#TahukahKamu #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-29/sosial-monas-fakta.jpg",
   "alt": "Tahukah kamu? 🤔\nMRT Jakarta rute Lebak Bulus–Bundaran HI mulai beroperasi komersial pada 1 April 2019. Ini MRT pertama di Indonesia.\n\nSudah tahu belum sebelumnya?\n\nSumber: PT MRT Jakarta.\n#TahukahKamu #Jakarta",
-  "dibuat": "2026-12-28T18:46:39.648Z"
+  "dibuat": "2026-12-28T18:46:39.648Z",
+  "fbId": "739273872776036_1528186882748818",
+  "tayangAt": "2026-12-29T00:11:12.042Z",
+  "komentar_ok": true
+ },
+ {
+  "id": "2026-12-29_bursasaham_berita_saham-smgr-bisnis-valuasi",
+  "halaman": "bursasaham",
+  "tglPos": "2026-12-29",
+  "jenis": "berita",
+  "sumberId": "berita-saham-smgr-bisnis-valuasi",
+  "jadwal": "2026-12-29T00:16:00.000Z",
+  "status": "baru",
+  "caption": "📰 Saham SMGR (Semen Indonesia): Pendapatan -2,60% pada 2025, Bagaimana Harga dan Valuasinya?\n\nPendapatan Semen Indonesia (SMGR) pada 2025 tercatat Rp35,24 T, dibanding Rp36,19 T pada 2024. Perubahannya -2,60% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 28 Desember 2026, saham SMGR ditutup Rp1.370 (-1,80%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.\n\nTerbit 29 Desember 2026 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #SMGR\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-smgr-bisnis-valuasi?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-smgr-bisnis-valuasi\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "berkas": "halaman/2026-12-29/berita-saham-smgr-bisnis-valuasi.jpg",
+  "alt": "Saham SMGR (Semen Indonesia): Pendapatan -2,60% pada 2025, Bagaimana Harga dan Valuasinya?. Pendapatan Semen Indonesia (SMGR) pada 2025 tercatat Rp35,24 T, dibanding Rp36,19 T pada 2024. Perubahannya -2,60% berdasarkan dua tahun penuh yang tersedia di JOY. Pada 28 Desember 2026, saham SMGR ditutup Rp1.370 (-1,80%). Perubahan harga harian tidak sama dengan perubahan harga tahunan.",
+  "dibuat": "2026-12-29T00:11:10.294Z"
  }
 ]
