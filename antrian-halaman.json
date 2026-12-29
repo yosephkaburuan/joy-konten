@@ -6211,5 +6211,50 @@
   "fbId": "183161251789465_1874740004655367",
   "tayangAt": "2026-12-29T00:41:23.568Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-29_monas_sosial_cuaca",
+  "halaman": "monas",
+  "tglPos": "2026-12-29",
+  "jenis": "sosial-cuaca",
+  "sosial": true,
+  "sumberId": "sosial-cuaca-2026-12-29",
+  "jadwal": "2026-12-29T04:34:41.924Z",
+  "status": "baru",
+  "caption": "Cuaca Jakarta hari ini, Selasa, 29 Desember 2026 🌤️\nSuhu sekitar 27–30°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-29/sosial-monas-cuaca.jpg",
+  "alt": "Cuaca Jakarta hari ini, Selasa, 29 Desember 2026 🌤️\nSuhu sekitar 27–30°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
+  "dibuat": "2026-12-29T04:24:41.924Z"
+ },
+ {
+  "id": "2026-12-29_monas_sosial_tanya",
+  "halaman": "monas",
+  "tglPos": "2026-12-29",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-29",
+  "jadwal": "2026-12-29T12:00:00.000Z",
+  "status": "baru",
+  "caption": "Taman kota favoritmu buat jalan pagi?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-29/sosial-monas-tanya.jpg",
+  "alt": "Taman kota favoritmu buat jalan pagi?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2026-12-29T04:24:41.924Z"
+ },
+ {
+  "id": "2026-12-29_jelasberita_sosial_tanya",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-29",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2026-12-29",
+  "jadwal": "2026-12-29T12:30:00.000Z",
+  "status": "baru",
+  "caption": "Pilih rumah kecil dekat kantor atau rumah besar jauh dari kantor?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-29/sosial-jelasberita-tanya.jpg",
+  "alt": "Pilih rumah kecil dekat kantor atau rumah besar jauh dari kantor?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
+  "dibuat": "2026-12-29T04:24:41.924Z"
  }
 ]
