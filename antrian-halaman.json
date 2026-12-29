@@ -6238,12 +6238,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-29",
   "jadwal": "2026-12-29T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Taman kota favoritmu buat jalan pagi?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-29/sosial-monas-tanya.jpg",
   "alt": "Taman kota favoritmu buat jalan pagi?\n\nJawab di komentar, kita lihat jawaban terbanyak 😄\n\n#WargaJakarta #Jakarta",
-  "dibuat": "2026-12-29T04:24:41.924Z"
+  "dibuat": "2026-12-29T04:24:41.924Z",
+  "fbId": "739273872776036_1528662126034627",
+  "tayangAt": "2026-12-29T12:11:14.646Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-29_jelasberita_sosial_tanya",
