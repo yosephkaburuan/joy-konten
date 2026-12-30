@@ -1,0 +1,35 @@
+{
+ "board": "mv",
+ "judul": "Ownership Moves",
+ "iso": "2026-12-28",
+ "asof": "Data per 28 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Perubahan kepemilikan ≥5% terbaru yang signifikan.",
+ "cards": [],
+ "rows": [
+  [
+   "MAPI",
+   "SAMUDRA (INVESTMENT) PTE.LTD",
+   "Mengurangi 520,9 jt lbr · ≈ Rp469 M",
+   "▼ Kurang",
+   "22 Des"
+  ],
+  [
+   "SOHO",
+   "PT SOHO GLOBAL INVESTMENT",
+   "Menambah 294,3 jt lbr · ≈ Rp319 M",
+   "▲ Tambah",
+   "28 Des"
+  ],
+  [
+   "SOHO",
+   "TIBERIAS 96 PTY LTD",
+   "Mengurangi 294,3 jt lbr · ≈ Rp319 M",
+   "▼ Kurang",
+   "28 Des"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "Perubahan",
+ "note": "+6 kejadian masuk/keluar daftar ≥5% ada di papan lengkap (belum tentu jual-beli)."
+}
