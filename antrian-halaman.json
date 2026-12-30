@@ -6226,12 +6226,15 @@
   "sosial": true,
   "sumberId": "sosial-fakta-2026-12-30",
   "jadwal": "2026-12-30T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Tahukah kamu? 🤔\nMasjid Istiqlal dirancang oleh arsitek Frederich Silaban, yang beragama Kristen Protestan. Lokasinya berhadapan dengan Gereja Katedral.\n\nSudah tahu belum sebelumnya?\n\nSumber: Masjid Istiqlal.\n#TahukahKamu #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-30/sosial-monas-fakta.jpg",
   "alt": "Tahukah kamu? 🤔\nMasjid Istiqlal dirancang oleh arsitek Frederich Silaban, yang beragama Kristen Protestan. Lokasinya berhadapan dengan Gereja Katedral.\n\nSudah tahu belum sebelumnya?\n\nSumber: Masjid Istiqlal.\n#TahukahKamu #Jakarta",
-  "dibuat": "2026-12-30T02:59:03.119Z"
+  "dibuat": "2026-12-30T02:59:03.119Z",
+  "fbId": "739273872776036_1529726159261557",
+  "tayangAt": "2026-12-30T12:11:23.426Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-30_jelasberita_sosial_kalkulator",
