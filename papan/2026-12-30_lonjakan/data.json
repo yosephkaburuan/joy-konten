@@ -1,0 +1,75 @@
+{
+ "board": "lonjakan",
+ "judul": "Lonjakan Transaksi",
+ "iso": "2026-12-30",
+ "asof": "Data per 30 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Saham yang transaksinya jauh di atas rata-rata.",
+ "cards": [
+  {
+   "l": "LONJAKAN TERBESAR",
+   "n": "MGLV",
+   "v": "4,5×"
+  },
+  {
+   "l": "TRANSAKSI TERBESAR",
+   "n": "BBRI",
+   "v": "Rp843 M"
+  },
+  {
+   "l": "NAIK TERTINGGI",
+   "n": "BIKE",
+   "v": "+24,3%"
+  },
+  {
+   "l": "TURUN TERDALAM",
+   "n": "SRTG",
+   "v": "−6,9%"
+  }
+ ],
+ "rows": [
+  [
+   "MG",
+   "MGLV Panca Anugrah Wisesa",
+   "Transaksi Rp16 M · rata-rata 19 hari Rp3,6 M",
+   "4,5×",
+   "dari rata-rata",
+   "Harga +4,3%"
+  ],
+  [
+   "SI",
+   "SIDO Industri Jamu dan Farmasi Sido Muncul",
+   "Transaksi Rp17 M · rata-rata 19 hari Rp4,2 M",
+   "4,1×",
+   "dari rata-rata",
+   "Harga +5,3%"
+  ],
+  [
+   "IR",
+   "IRSX Folago Global Nusantara",
+   "Transaksi Rp54 M · rata-rata 19 hari Rp13 M",
+   "4,0×",
+   "dari rata-rata",
+   "Harga +9,4%"
+  ],
+  [
+   "TP",
+   "TPIA Chandra Asri Pacific",
+   "Transaksi Rp331 M · rata-rata 19 hari Rp98 M",
+   "3,4×",
+   "dari rata-rata",
+   "Harga +11,5%"
+  ],
+  [
+   "TA",
+   "TAPG Triputra Agro Persada",
+   "Transaksi Rp33 M · rata-rata 19 hari Rp11 M",
+   "2,9×",
+   "dari rata-rata",
+   "Harga +6,2%"
+  ]
+ ],
+ "secHead": "LONJAKAN TRANSAKSI · 30 DES",
+ "selTab": "",
+ "note": "Nilai transaksi 30 Des 2026 dibanding rata-rata hari bursa sebelumnya (≥2,5× dan ≥ Rp10 M). Transaksi ramai tidak menunjukkan arah harga; \"harga datar\" berarti perubahan harian di bawah 1,5%. Bila lonjakan sedikit, daftar dilengkapi saham dengan nilai transaksi terbesar. Bukan ajakan membeli atau menjual."
+}

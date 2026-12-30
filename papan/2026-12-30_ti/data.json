@@ -1,0 +1,43 @@
+{
+ "board": "ti",
+ "judul": "Trading Idea JOY",
+ "iso": "2026-12-30",
+ "asof": "Sesi Jumat, 1 Januari 2027 · data penutupan 30 Des 2026",
+ "site": "https://saham.ijoy.co.id/",
+ "sub": "Sesi Jumat, 1 Januari 2027 · data penutupan 30 Des 2026",
+ "cards": [],
+ "rows": [
+  [
+   "BUY",
+   "BBCA",
+   "▲ 2,3%",
+   "Beli 5.975–6.050"
+  ],
+  [
+   "BUY",
+   "TAPG",
+   "▲ 2,9%",
+   "Beli 1.780–1.805"
+  ],
+  [
+   "BUY",
+   "TLKM",
+   "▲ 3%",
+   "Beli 2.140–2.170"
+  ],
+  [
+   "BUY",
+   "TPIA",
+   "▲ 5,4%",
+   "Beli 1.320–1.355"
+  ],
+  [
+   "SPEC",
+   "NCKL",
+   "▲ 2,4%"
+  ]
+ ],
+ "secHead": "",
+ "selTab": "",
+ "note": ""
+}
