@@ -6022,5 +6022,35 @@
   "fbId": "739273872776036_1530558125845027",
   "tayangAt": "2026-12-31T06:41:10.312Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2026-12-31_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2026-12-31",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2026-12-31",
+  "jadwal": "2026-12-31T16:23:28.554Z",
+  "status": "baru",
+  "caption": "Uang Rp1 Juta 10 Tahun Lagi 🧮\nDengan inflasi 3% per tahun, daya beli Rp1.000.000 setelah 10 tahun setara sekitar Rp744.094 hari ini.\n\nAsumsi: Inflasi rata-rata 3% per tahun (asumsi, bukan prediksi).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2026-12-31/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Uang Rp1 Juta 10 Tahun Lagi 🧮\nDengan inflasi 3% per tahun, daya beli Rp1.000.000 setelah 10 tahun setara sekitar Rp744.094 hari ini.\n\nAsumsi: Inflasi rata-rata 3% per tahun (asumsi, bukan prediksi).\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "dibuat": "2026-12-31T16:08:28.554Z"
+ },
+ {
+  "id": "2026-12-31_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2026-12-31",
+  "jenis": "sosial-fakta",
+  "sosial": true,
+  "sumberId": "sosial-fakta-2026-12-31",
+  "jadwal": "2026-12-31T16:48:28.554Z",
+  "status": "baru",
+  "caption": "Tahukah kamu? 🤔\nGereja Katedral Jakarta yang bergaya neo-gotik diresmikan pada 1901.\n\nSudah tahu belum sebelumnya?\n\nSumber: Gereja Katedral Jakarta.\n#TahukahKamu #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2026-12-31/sosial-monas-fakta.jpg",
+  "alt": "Tahukah kamu? 🤔\nGereja Katedral Jakarta yang bergaya neo-gotik diresmikan pada 1901.\n\nSudah tahu belum sebelumnya?\n\nSumber: Gereja Katedral Jakarta.\n#TahukahKamu #Jakarta",
+  "dibuat": "2026-12-31T16:08:28.554Z"
  }
 ]
