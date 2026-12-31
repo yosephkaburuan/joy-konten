@@ -5945,12 +5945,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-31",
   "jadwal": "2026-12-31T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Bajaj, ojek, atau jalan kaki buat jarak dekat?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2026-12-31/sosial-monas-tanya.jpg",
   "alt": "Bajaj, ojek, atau jalan kaki buat jarak dekat?\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
-  "dibuat": "2026-12-31T03:01:05.465Z"
+  "dibuat": "2026-12-31T03:01:05.465Z",
+  "fbId": "739273872776036_1530802719153901",
+  "tayangAt": "2026-12-31T12:11:07.701Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-31_jelasberita_sosial_tanya",
