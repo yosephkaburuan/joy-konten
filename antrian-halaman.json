@@ -5963,12 +5963,15 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2026-12-31",
   "jadwal": "2026-12-31T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Arisan masih relevan nggak buat nabung zaman sekarang?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
   "komentar": "",
   "berkas": "halaman/2026-12-31/sosial-jelasberita-tanya.jpg",
   "alt": "Arisan masih relevan nggak buat nabung zaman sekarang?\n\nNggak ada jawaban salah, ceritakan versimu di komentar 👇\n\n#NgobrolUang #KeuanganPribadi",
-  "dibuat": "2026-12-31T03:01:05.465Z"
+  "dibuat": "2026-12-31T03:01:05.465Z",
+  "fbId": "705420199566762_1493608389596926",
+  "tayangAt": "2026-12-31T12:41:13.943Z",
+  "komentar_ok": true
  },
  {
   "id": "2026-12-31_jelasberita_sosial_dinamis-1",
