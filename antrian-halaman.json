@@ -5517,12 +5517,15 @@
   "sosial": true,
   "sumberId": "sosial-cuaca-2027-01-01",
   "jadwal": "2027-01-01T03:21:17.698Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Cuaca Jakarta hari ini, Jumat, 1 Januari 2027 🌤️\nSuhu sekitar 26–30°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2027-01-01/sosial-monas-cuaca.jpg",
   "alt": "Cuaca Jakarta hari ini, Jumat, 1 Januari 2027 🌤️\nSuhu sekitar 26–30°C.\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
-  "dibuat": "2027-01-01T03:11:17.698Z"
+  "dibuat": "2027-01-01T03:11:17.698Z",
+  "fbId": "739273872776036_1531640442403462",
+  "tayangAt": "2027-01-01T03:41:08.422Z",
+  "komentar_ok": true
  },
  {
   "id": "2027-01-01_monas_sosial_hari-penting",
