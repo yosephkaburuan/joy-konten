@@ -5556,5 +5556,42 @@
   "berkas": "halaman/2027-01-01/sosial-jelasberita-hari-penting.jpg",
   "alt": "Selamat Tahun Baru\nLembaran baru, semangat baru. Semoga tahun ini lebih baik untuk kita semua.",
   "dibuat": "2027-01-01T03:11:17.698Z"
+ },
+ {
+  "id": "2027-01-01_jelasberita_sosial_dinamis-1",
+  "halaman": "jelasberita",
+  "tglPos": "2027-01-01",
+  "jenis": "sosial-tren",
+  "sosial": true,
+  "sumberId": "sosial-tren-2027-01-01",
+  "jadwal": "2027-01-01T06:14:32.594Z",
+  "status": "baru",
+  "caption": "Pencarian mengenai cara memeriksa status bantuan sosial dari pemerintah sedang banyak dilakukan secara online. Proses pengecekan ini bisa dilakukan sendiri menggunakan data kependudukan lewat gawai. Apakah kamu sudah mencoba memeriksa status bantuan sosial secara mandiri?\n\nSumber: detikcom, Liputan6.com, Suara.com (Jumat, 1 Januari 2027).\n#JelasBerita #TrenHariIni",
+  "komentar": "",
+  "berkas": "halaman/2027-01-01/sosial-jelasberita-tren-1.jpg",
+  "berkasList": [
+   "halaman/2027-01-01/sosial-jelasberita-tren-1.jpg",
+   "halaman/2027-01-01/sosial-jelasberita-tren-2.jpg",
+   "halaman/2027-01-01/sosial-jelasberita-tren-3.jpg",
+   "halaman/2027-01-01/sosial-jelasberita-tren-4.jpg",
+   "halaman/2027-01-01/sosial-jelasberita-tren-5.jpg"
+  ],
+  "alt": "Ramai Cek Bansos. Banyak yang mencari cara untuk melihat status penerima bantuan sosial. Pakai NIK. Pengecekan bantuan Program Keluarga Harapan dan Bantuan Pangan Non Tunai dapat dilakukan menggunakan nomor induk kependudukan. Lewat HP. Masyarakat bisa memeriksa status penerima bantuan dari Kementerian Sosial secara online menggunakan gawai. Cek Desil. Selain status bantuan, pengecekan juga mencakup informasi desil secara online melalui situs resmi. Artinya buat kamu. Kamu bisa memeriksa sendiri status kepesertaan bantuan sosial secara mandiri melalui internet menggunakan perangkat yang kamu miliki.",
+  "dibuat": "2027-01-01T05:59:32.594Z"
+ },
+ {
+  "id": "2027-01-01_monas_sosial_dinamis-1",
+  "halaman": "monas",
+  "tglPos": "2027-01-01",
+  "jenis": "sosial-fakta",
+  "sosial": true,
+  "sumberId": "sosial-fakta-2027-01-01",
+  "jadwal": "2027-01-01T06:39:32.594Z",
+  "status": "baru",
+  "caption": "Tahukah kamu? 🤔\nMuseum Fatahillah di Kota Tua dulunya adalah Balai Kota Batavia, yang selesai dibangun pada 1710.\n\nSudah tahu belum sebelumnya?\n\nSumber: Museum Sejarah Jakarta.\n#TahukahKamu #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2027-01-01/sosial-monas-fakta.jpg",
+  "alt": "Tahukah kamu? 🤔\nMuseum Fatahillah di Kota Tua dulunya adalah Balai Kota Batavia, yang selesai dibangun pada 1710.\n\nSudah tahu belum sebelumnya?\n\nSumber: Museum Sejarah Jakarta.\n#TahukahKamu #Jakarta",
+  "dibuat": "2027-01-01T05:59:32.594Z"
  }
 ]
