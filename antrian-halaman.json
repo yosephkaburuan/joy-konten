@@ -5605,5 +5605,35 @@
   "fbId": "739273872776036_1531797755721064",
   "tayangAt": "2027-01-01T06:41:07.555Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2027-01-01_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2027-01-01",
+  "jenis": "sosial-kalkulator",
+  "sosial": true,
+  "sumberId": "sosial-kalkulator-2027-01-01",
+  "jadwal": "2027-01-01T16:44:14.702Z",
+  "status": "baru",
+  "caption": "Kopi Rp25 Ribu Tiap Hari Kerja 🧮\nRp25.000 × 22 hari kerja × 12 bulan = Rp6.600.000 setahun.\n\nAsumsi: 22 hari kerja per bulan.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "komentar": "",
+  "berkas": "halaman/2027-01-01/sosial-jelasberita-kalkulator.jpg",
+  "alt": "Kopi Rp25 Ribu Tiap Hari Kerja 🧮\nRp25.000 × 22 hari kerja × 12 bulan = Rp6.600.000 setahun.\n\nAsumsi: 22 hari kerja per bulan.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
+  "dibuat": "2027-01-01T16:29:14.702Z"
+ },
+ {
+  "id": "2027-01-01_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2027-01-01",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2027-01-01",
+  "jadwal": "2027-01-01T17:09:14.702Z",
+  "status": "baru",
+  "caption": "Pernah naik ke puncak Monas? Ceritain dong.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2027-01-01/sosial-monas-tanya.jpg",
+  "alt": "Pernah naik ke puncak Monas? Ceritain dong.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2027-01-01T16:29:14.702Z"
  }
 ]
