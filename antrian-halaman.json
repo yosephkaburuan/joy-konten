@@ -5553,12 +5553,15 @@
   "sosial": true,
   "sumberId": "sosial-hari-penting-2027-01-01",
   "jadwal": "2027-01-01T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Selamat Tahun Baru\nLembaran baru, semangat baru. Semoga tahun ini lebih baik untuk kita semua.",
   "komentar": "",
   "berkas": "halaman/2027-01-01/sosial-jelasberita-hari-penting.jpg",
   "alt": "Selamat Tahun Baru\nLembaran baru, semangat baru. Semoga tahun ini lebih baik untuk kita semua.",
-  "dibuat": "2027-01-01T03:11:17.698Z"
+  "dibuat": "2027-01-01T03:11:17.698Z",
+  "fbId": "705420199566762_1494832429474522",
+  "tayangAt": "2027-01-01T12:41:07.907Z",
+  "komentar_ok": true
  },
  {
   "id": "2027-01-01_jelasberita_sosial_dinamis-1",
