@@ -4982,12 +4982,15 @@
   "sosial": true,
   "sumberId": "sosial-betawi-2027-01-02",
   "jadwal": "2027-01-02T12:00:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Kamus Betawi hari ini: \"Gocap\" = 50 (biasanya Rp50.000 atau Rp50).\nContoh: \"Ongkosnya gocap aja, Bang.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
   "komentar": "",
   "berkas": "halaman/2027-01-02/sosial-monas-betawi.jpg",
   "alt": "Kamus Betawi hari ini: \"Gocap\" = 50 (biasanya Rp50.000 atau Rp50).\nContoh: \"Ongkosnya gocap aja, Bang.\"\n\nCoba bikin kalimat pakai kata ini di komentar 😄\n\n#Betawi #Jakarta",
-  "dibuat": "2027-01-02T02:54:19.723Z"
+  "dibuat": "2027-01-02T02:54:19.723Z",
+  "fbId": "739273872776036_1533036445597195",
+  "tayangAt": "2027-01-02T12:11:08.241Z",
+  "komentar_ok": true
  },
  {
   "id": "2027-01-02_jelasberita_sosial_kalkulator",
