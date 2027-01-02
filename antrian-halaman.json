@@ -5000,12 +5000,15 @@
   "sosial": true,
   "sumberId": "sosial-kalkulator-2027-01-02",
   "jadwal": "2027-01-02T12:30:00.000Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Nabung Rp20 Ribu Sehari 🧮\nRp20.000 × 365 hari = Rp7.300.000 dalam setahun.\n\nAsumsi: Disisihkan setiap hari tanpa bolos, belum termasuk bunga.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
   "komentar": "",
   "berkas": "halaman/2027-01-02/sosial-jelasberita-kalkulator.jpg",
   "alt": "Nabung Rp20 Ribu Sehari 🧮\nRp20.000 × 365 hari = Rp7.300.000 dalam setahun.\n\nAsumsi: Disisihkan setiap hari tanpa bolos, belum termasuk bunga.\nAngkamu sendiri berapa? Tulis di komentar.\n\n#KeuanganPribadi #MelekFinansial",
-  "dibuat": "2027-01-02T02:54:19.723Z"
+  "dibuat": "2027-01-02T02:54:19.723Z",
+  "fbId": "705420199566762_1495834092707689",
+  "tayangAt": "2027-01-02T12:41:09.860Z",
+  "komentar_ok": true
  },
  {
   "id": "2027-01-02_jelasberita_sosial_dinamis-1",
