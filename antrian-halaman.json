@@ -4917,7 +4917,7 @@
   "sosial": true,
   "sumberId": "sosial-kalkulator-2027-01-01",
   "jadwal": "2027-01-01T16:44:14.702Z",
-  "status": "baru",
+  "status": "terlewat",
   "caption": "Kopi Rp25 Ribu Tiap Hari Kerja 🧮\nRp25.000 × 22 hari kerja × 12 bulan = Rp6.600.000 setahun.\n\nAsumsi: 22 hari kerja per bulan.\nAngkamu sendiri berapa?\n\n#KeuanganPribadi",
   "komentar": "",
   "berkas": "halaman/2027-01-01/sosial-jelasberita-kalkulator.jpg",
@@ -4932,11 +4932,25 @@
   "sosial": true,
   "sumberId": "sosial-tanya-2027-01-01",
   "jadwal": "2027-01-01T17:09:14.702Z",
-  "status": "baru",
+  "status": "terlewat",
   "caption": "Pernah naik ke puncak Monas? Ceritain dong.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2027-01-01/sosial-monas-tanya.jpg",
   "alt": "Pernah naik ke puncak Monas? Ceritain dong.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
   "dibuat": "2027-01-01T16:29:14.702Z"
+ },
+ {
+  "id": "2027-01-02_bursasaham_berita_saham-cuan-kepemilikan-asing",
+  "halaman": "bursasaham",
+  "tglPos": "2027-01-02",
+  "jenis": "berita",
+  "sumberId": "berita-saham-cuan-kepemilikan-asing",
+  "jadwal": "2027-01-02T00:16:00.000Z",
+  "status": "baru",
+  "caption": "📰 Porsi Asing di Saham CUAN Turun ke 67,57% (KSEI 30 Nov 2026): Siapa Pemegang Terbesar Petrindo Jaya Kreasi?\n\nData kepemilikan KSEI mencatat porsi investor asing di Petrindo Jaya Kreasi (CUAN) turun 0,23 poin, dari 67,80% (30 Oktober 2026) menjadi 67,57% (30 November 2026). Di pasar, asing mencatat net jual Rp55,3 M dalam 20 hari sampai 30 Desember 2026. Pemegang saham terbesar CUAN menurut KSEI 30 November\n\nTerbit 2 Januari 2027 di iJOY Media. Berita lengkap ada di komentar pertama 👇\n\nSumber: data BEI, KSEI, dan laporan keuangan emiten; diolah iJOY Media / JOY Capital Market.\n\n#BeritaSaham #SahamIndonesia #CUAN\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "komentar": "Baca berita lengkapnya: https://www.ijoy.co.id/berita/saham-cuan-kepemilikan-asing?utm_source=facebook&utm_medium=social&utm_campaign=berita&utm_content=bursasaham_saham-cuan-kepemilikan-asing\n\nData dan edukasi, bukan ajakan membeli atau menjual.",
+  "berkas": "halaman/2027-01-02/berita-saham-cuan-kepemilikan-asing.jpg",
+  "alt": "Porsi Asing di Saham CUAN Turun ke 67,57% (KSEI 30 Nov 2026): Siapa Pemegang Terbesar Petrindo Jaya Kreasi?. Data kepemilikan KSEI mencatat porsi investor asing di Petrindo Jaya Kreasi (CUAN) turun 0,23 poin, dari 67,80% (30 Oktober 2026) menjadi 67,57% (30 November 2026). Di pasar, asing mencatat net jual Rp55,3 M dalam 20 hari sampai 30 Desember 2026. Pemegang saham terbesar CUAN menurut KSEI 30 November",
+  "dibuat": "2027-01-02T00:11:10.996Z"
  }
 ]
