@@ -9,7 +9,7 @@
   },
   "bodong": {
    "5 Tanda Investasi Bodong": "2026-12-30",
-   "Cara Cek Legalitas Investasi & Pinjol": "2026-12-19",
+   "Cara Cek Legalitas Investasi & Pinjol": "2027-01-02",
    "Ciri Pinjol Ilegal": "2026-12-21",
    "Kalau Sudah Terlanjur Kena Penipuan": "2026-12-22",
    "Kode OTP: Rahasia Paling Penting": "2026-12-23",
@@ -25,6 +25,7 @@
    "6": "2026-12-30",
    "7": "2026-12-31",
    "8": "2027-01-01",
+   "9": "2027-01-02",
    "10": "2026-12-20",
    "11": "2026-12-21",
    "12": "2026-12-22",
@@ -82,7 +83,6 @@
   }
  },
  "tren": {
-  "nilai tukar": "2026-12-18",
   "harga bahan bakar minyak di indonesia": "2026-12-20",
   "rupiah indonesia": "2026-12-23",
   "utang pemerintah": "2026-12-24",
