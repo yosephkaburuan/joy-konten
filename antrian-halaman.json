@@ -4964,12 +4964,15 @@
   "sosial": true,
   "sumberId": "sosial-cuaca-2027-01-02",
   "jadwal": "2027-01-02T03:04:19.723Z",
-  "status": "baru",
+  "status": "tayang",
   "caption": "Cuaca Jakarta hari ini, Sabtu, 2 Januari 2027 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
   "komentar": "",
   "berkas": "halaman/2027-01-02/sosial-monas-cuaca.jpg",
   "alt": "Cuaca Jakarta hari ini, Sabtu, 2 Januari 2027 🌤️\nSuhu sekitar 26–29°C, ada potensi hujan. Jangan lupa payung!\n\nDi daerahmu sekarang cuacanya gimana?\n\nSumber: prakiraan BMKG untuk Gambir, Jakarta Pusat.\n#CuacaJakarta #Jakarta",
-  "dibuat": "2027-01-02T02:54:19.723Z"
+  "dibuat": "2027-01-02T02:54:19.723Z",
+  "fbId": "739273872776036_1532682192299287",
+  "tayangAt": "2027-01-02T03:11:10.934Z",
+  "komentar_ok": true
  },
  {
   "id": "2027-01-02_monas_sosial_betawi",
