@@ -5045,5 +5045,35 @@
   "fbId": "739273872776036_1532796778954495",
   "tayangAt": "2027-01-02T06:11:09.565Z",
   "komentar_ok": true
+ },
+ {
+  "id": "2027-01-02_jelasberita_sosial_dinamis-2",
+  "halaman": "jelasberita",
+  "tglPos": "2027-01-02",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2027-01-02",
+  "jadwal": "2027-01-02T15:28:27.837Z",
+  "status": "baru",
+  "caption": "Satu kebiasaan keuangan yang mau kamu ubah tahun depan?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "komentar": "",
+  "berkas": "halaman/2027-01-02/sosial-jelasberita-tanya.jpg",
+  "alt": "Satu kebiasaan keuangan yang mau kamu ubah tahun depan?\n\nCeritakan versimu di komentar 👇\n\n#NgobrolUang",
+  "dibuat": "2027-01-02T15:13:27.837Z"
+ },
+ {
+  "id": "2027-01-02_monas_sosial_dinamis-2",
+  "halaman": "monas",
+  "tglPos": "2027-01-02",
+  "jenis": "sosial-tanya",
+  "sosial": true,
+  "sumberId": "sosial-tanya-2027-01-02",
+  "jadwal": "2027-01-02T15:53:27.837Z",
+  "status": "baru",
+  "caption": "Sebutkan satu jalan di Jakarta yang paling bikin kamu sabar.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "komentar": "",
+  "berkas": "halaman/2027-01-02/sosial-monas-tanya.jpg",
+  "alt": "Sebutkan satu jalan di Jakarta yang paling bikin kamu sabar.\n\nJawab di komentar ya 😄\n\n#WargaJakarta #Jakarta",
+  "dibuat": "2027-01-02T15:13:27.837Z"
  }
 ]
